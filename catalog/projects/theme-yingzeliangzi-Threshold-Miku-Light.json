@@ -1,0 +1,13 @@
+{
+  "id": "theme-yingzeliangzi-Threshold-Miku-Light",
+  "kind": "theme",
+  "name": "Threshold-Miku-Light",
+  "repository": "yingzeliangzi/Threshold-Miku-Light",
+  "revision": "2f951ad61470fb4bee7b76cb818a4d53020d85dc",
+  "texts": [
+    "A light, glassy Hatsune Miku theme for the Steam client: Miku teal accents, anime artwork backgrounds and readable text everywhere (library, game pages, downloads, friends & chat, settings, dialogs and menus)."
+  ],
+  "native": {},
+  "extraction": "official-skin-config",
+  "source": "https://steambrew.app/api/v2"
+}

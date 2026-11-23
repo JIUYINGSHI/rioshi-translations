@@ -1,11 +1,14 @@
 {
-  "Enter the name you'd like to display instead:": "Digite o nome que você gostaria de exibir:",
+  "Enter the name you'd like to display instead:": "Digite o nome que você deseja exibir no lugar:",
   "Game Renamer": "Renomeador de jogos",
-  "No custom names yet — right-click a game and choose Rename to add one.": "Ainda não há nomes personalizados – clique com o botão direito em um jogo e escolha Renomear para adicionar um.",
+  "No custom names yet — right-click a game and choose Set custom name… to add one.": "Nenhum nome personalizado ainda — clique com o botão direito em um jogo e escolha “Definir nome personalizado…”.",
   "Options": "Opções",
+  "Rename \"{name}\"": "Renomear “{name}”",
   "Rename different games in the Steam library": "Renomeie diferentes jogos na biblioteca Steam",
+  "Rename: \"{name}\"": "Renomear: “{name}”",
   "Save": "Salvar",
-  "Sets Steam's sort-as field when you rename a game. Turn off to stop affecting library sort order.": "Define o campo de classificação do Steam quando você renomeia um jogo. Desative para parar de afetar a ordem de classificação da biblioteca.",
-  "Sort library by custom name": "Classifique a biblioteca por nome personalizado",
-  "Your renames (": "Suas renomeações ("
+  "Set custom name…": "Definir nome personalizado…",
+  "Sets Steam's sort-as field when you rename a game. Turn off to stop affecting library sort order.": "Define o campo de ordenação do Steam ao renomear um jogo. Desative para não afetar mais a ordem da biblioteca.",
+  "Sort library by custom name": "Ordenar biblioteca por nome personalizado",
+  "Your renames ({count})": "Seus jogos renomeados ({count})"
 }

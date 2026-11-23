@@ -312,7 +312,7 @@ const MILLENNIUM_IS_CLIENT_MODULE = true;
         name: "English",
         full: true,
         path: "locales/en.json",
-        entries: 2103,
+        entries: 2209,
         status: "source-text"
       },
       {
@@ -320,42 +320,42 @@ const MILLENNIUM_IS_CLIENT_MODULE = true;
         name: "\u7B80\u4F53\u4E2D\u6587",
         full: true,
         path: "locales/zh-CN.json",
-        entries: 1914,
+        entries: 1919,
         status: "partial-catalog-coverage"
       },
       {
         id: "es",
         name: "Espa\xF1ol",
         path: "locales/es.json",
-        entries: 1897,
+        entries: 1902,
         status: "partial-catalog-coverage"
       },
       {
         id: "fr",
         name: "Fran\xE7ais",
         path: "locales/fr.json",
-        entries: 1891,
+        entries: 1896,
         status: "partial-catalog-coverage"
       },
       {
         id: "de",
         name: "Deutsch",
         path: "locales/de.json",
-        entries: 1891,
+        entries: 1896,
         status: "partial-catalog-coverage"
       },
       {
         id: "pt-BR",
         name: "Portugu\xEAs (Brasil)",
         path: "locales/pt-BR.json",
-        entries: 1891,
+        entries: 1896,
         status: "partial-catalog-coverage"
       },
       {
         id: "ja",
         name: "\u65E5\u672C\u8A9E",
         path: "locales/ja.json",
-        entries: 1891,
+        entries: 1896,
         status: "partial-catalog-coverage"
       }
     ]

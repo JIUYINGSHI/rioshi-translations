@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-16T09:02:06.188Z",
+  "fetchedAt": "2026-11-23T10:20:30.326Z",
   "sources": {
     "themes": "https://steambrew.app/api/v2",
     "plugins": "https://steambrew.app/api/v1/plugins/"
@@ -40,10 +40,10 @@
       "kind": "theme",
       "name": "Adwaita",
       "repository": "tkashkin/Adwaita-for-Steam",
-      "revision": "1e92107a51f6ed53c59c38646444c9eb3a52b030",
+      "revision": "e119cbdcdec6cd868a9c4afa47e6a5d6d348f342",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
-      "extracted": 83
+      "extracted": 81
     },
     {
       "id": "theme-MapleAtMorning-OldSteam-Theme",
@@ -70,10 +70,10 @@
       "kind": "theme",
       "name": "Minimal Dark",
       "repository": "SaiyajinK/Minimal-Dark-for-Steam",
-      "revision": "42e303a18ebaffeb000430a4be1751cf42cf80d0",
+      "revision": "f1aac6b588a3a859e1a4b3823c0d53ffcbfc8e2f",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
-      "extracted": 481
+      "extracted": 486
     },
     {
       "id": "theme-shdwmtr-simply-dark",
@@ -94,7 +94,7 @@
       "kind": "theme",
       "name": "TsukushiAria",
       "repository": "1739321142/TsukushiAria-theme",
-      "revision": "2704fdf37ca2ec9a978c0ced17be7ed231eb983b",
+      "revision": "9910933b9fd38fb700fd7d08e111d83245e3e61b",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "extracted": 1
@@ -162,11 +162,11 @@
       "kind": "theme",
       "name": "Material",
       "repository": "kuska1/Material-Theme",
-      "revision": "7783919ac4a54d7b46e9da870eb81adbf8e5bd8b",
+      "revision": "114522b6db129a6f87eb4eb89195ef277656ac20",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "rootColorSource": {
-        "url": "https://raw.githubusercontent.com/kuska1/Material-Theme/7783919ac4a54d7b46e9da870eb81adbf8e5bd8b/css/main/root-colors.css",
+        "url": "https://raw.githubusercontent.com/kuska1/Material-Theme/114522b6db129a6f87eb4eb89195ef277656ac20/css/main/root-colors.css",
         "sha256": "3e25d02e057a2faeac241f1897658ff31030abd5d90fcf2f226db2efb4ef1916"
       },
       "extracted": 188
@@ -176,7 +176,7 @@
       "kind": "theme",
       "name": "Metro by Rose",
       "repository": "RoseTheFlower/MetroSteam",
-      "revision": "1ef6c143827aadcafde2bc7eeae224f491228b4a",
+      "revision": "4e71ca7cf0b494e7dff6eeb4c4d3a75979d1db7d",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "extracted": 1
@@ -196,11 +196,11 @@
       "kind": "theme",
       "name": "Zehn",
       "repository": "yurisuika/Zehn",
-      "revision": "29a7c5a34f0648ed85305a377255a8e27f9f0f5f",
+      "revision": "2b1102c30cf1cd4a083be1fab1a8eb52b1e1eb94",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "rootColorSource": {
-        "url": "https://raw.githubusercontent.com/yurisuika/Zehn/29a7c5a34f0648ed85305a377255a8e27f9f0f5f/option/colors.css",
+        "url": "https://raw.githubusercontent.com/yurisuika/Zehn/2b1102c30cf1cd4a083be1fab1a8eb52b1e1eb94/option/colors.css",
         "sha256": "f8aac85563d6127e11875289d5a2f7efae662eac4bd4ce6a1c529df0645fc105"
       },
       "extracted": 89
@@ -230,7 +230,7 @@
       "kind": "theme",
       "name": "Windows 95",
       "repository": "ricewind012/win95-themes",
-      "revision": "2a2fcdf9a5bd403088a89fb4ef6e33fa355aebf6",
+      "revision": "ed1bffcc4429d2cbcd3eadef90ca49a8b2d623cf",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "extracted": 10
@@ -288,11 +288,11 @@
       "kind": "theme",
       "name": "Glass Dusk",
       "repository": "Yareli0i/glass-dusk",
-      "revision": "ca1a44514d99cd188c6432a0ba203a5678ac7b04",
+      "revision": "21eeba47981051ade3db5b49cb28795633a039eb",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "rootColorSource": {
-        "url": "https://raw.githubusercontent.com/Yareli0i/glass-dusk/ca1a44514d99cd188c6432a0ba203a5678ac7b04/css/root.css",
+        "url": "https://raw.githubusercontent.com/Yareli0i/glass-dusk/21eeba47981051ade3db5b49cb28795633a039eb/css/root.css",
         "sha256": "ad2c4f48b1c934c87d862be6cb3f41469b009393eaaf7e7e5df1364cb7eea406"
       },
       "extracted": 124
@@ -310,6 +310,54 @@
         "sha256": "d28a84a32e2c330e86c84d7a1874b1dd62e3c3ef88bf55ed11dc0f1175845385"
       },
       "extracted": 109
+    },
+    {
+      "id": "theme-NVHT-Steam-Enhanced",
+      "kind": "theme",
+      "name": "Steam Enhanced",
+      "repository": "NVHT/Steam-Enhanced",
+      "revision": "1e24ab9519167ec62a878202e88f7b0a57aade93",
+      "extraction": "official-skin-config",
+      "source": "https://steambrew.app/api/v2",
+      "rootColorSource": {
+        "url": "https://raw.githubusercontent.com/NVHT/Steam-Enhanced/1e24ab9519167ec62a878202e88f7b0a57aade93/core/colors.css",
+        "sha256": "26318313ca2fa6dda33720fea7ce5fa029d2e8b5cef5c9fb8b652ee0996f4e9b"
+      },
+      "extracted": 79
+    },
+    {
+      "id": "theme-yingzeliangzi-Threshold-Miku-Light",
+      "kind": "theme",
+      "name": "Threshold-Miku-Light",
+      "repository": "yingzeliangzi/Threshold-Miku-Light",
+      "revision": "2f951ad61470fb4bee7b76cb818a4d53020d85dc",
+      "extraction": "official-skin-config",
+      "source": "https://steambrew.app/api/v2",
+      "extracted": 1
+    },
+    {
+      "id": "theme-sluhtie-graphite-steam",
+      "kind": "theme",
+      "name": "Graphite",
+      "repository": "sluhtie/graphite-steam",
+      "revision": "9bd4b2cee2c318d776fe0140d62f9a364a338323",
+      "extraction": "official-skin-config",
+      "source": "https://steambrew.app/api/v2",
+      "rootColorSource": {
+        "url": "https://raw.githubusercontent.com/sluhtie/graphite-steam/9bd4b2cee2c318d776fe0140d62f9a364a338323/colors.css",
+        "sha256": "667ba9212e7aa2604f798ebd342def3f1a48027ef96323c28518853ae52588de"
+      },
+      "extracted": 37
+    },
+    {
+      "id": "theme-Plyxen-steam-rice",
+      "kind": "theme",
+      "name": "steam-rice",
+      "repository": "Plyxen/steam-rice",
+      "revision": "dcbce435292a74c1f8a4be72df0500c56462fbf3",
+      "extraction": "official-skin-config",
+      "source": "https://steambrew.app/api/v2",
+      "extracted": 38
     },
     {
       "id": "plugin-SaiyajinK-Easy-Restart-Reload-for-Steam",
@@ -344,14 +392,14 @@
       "kind": "plugin",
       "name": "Game Renamer",
       "repository": "Inceptofn/Steam-GameRenamer-Plugin",
-      "revision": "f24a9eeeac350bf6ede9baa4af289e9d4d1cedef",
+      "revision": "bd99fd9e22e25dc4c41eda2958420b48e6154325",
       "extraction": "manifest-and-static-ui",
       "archive": {
-        "url": "https://codeload.github.com/Inceptofn/Steam-GameRenamer-Plugin/zip/f24a9eeeac350bf6ede9baa4af289e9d4d1cedef",
-        "sha256": "a9ca832fe368a3207e9d1b0ab3546ee7055f3a015aec97bc03cfc0d3dae642cd",
+        "url": "https://codeload.github.com/Inceptofn/Steam-GameRenamer-Plugin/zip/bd99fd9e22e25dc4c41eda2958420b48e6154325",
+        "sha256": "5f13581dadbd5dc305c3754116b73218bfd72987fb24362863dba2b312481eeb",
         "localeFiles": []
       },
-      "extracted": 9
+      "extracted": 12
     },
     {
       "id": "plugin-BossSloth-SteamHunter-plugin",
@@ -669,11 +717,11 @@
       "kind": "plugin",
       "name": "Sortium",
       "repository": "SalvadorCorreia/Sortium",
-      "revision": "e475a3ac5dd6dd8adbc34a7c67124f9635c7e433",
+      "revision": "bca6204514f25f3ced64ab146beb9f53aa4c66b1",
       "extraction": "manifest-and-static-ui",
       "archive": {
-        "url": "https://codeload.github.com/SalvadorCorreia/Sortium/zip/e475a3ac5dd6dd8adbc34a7c67124f9635c7e433",
-        "sha256": "31f2258f0fdce4e326d8e8075b7153d76457258dd72d505e42ab53e8b9fb1ebf",
+        "url": "https://codeload.github.com/SalvadorCorreia/Sortium/zip/bca6204514f25f3ced64ab146beb9f53aa4c66b1",
+        "sha256": "d93465260135d6de1b5033ce83f28fadcbbe8aa8cdae751d86adc7c80416cd55",
         "localeFiles": []
       },
       "extracted": 26
@@ -836,8 +884,8 @@
     }
   ],
   "counts": {
-    "themes": 27,
+    "themes": 31,
     "plugins": 37,
-    "extracted": 2286
+    "extracted": 2447
   }
 }

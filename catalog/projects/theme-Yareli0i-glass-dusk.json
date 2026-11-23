@@ -3,7 +3,7 @@
   "kind": "theme",
   "name": "Glass Dusk",
   "repository": "Yareli0i/glass-dusk",
-  "revision": "ca1a44514d99cd188c6432a0ba203a5678ac7b04",
+  "revision": "21eeba47981051ade3db5b49cb28795633a039eb",
   "texts": [
     "A bar under the greeting: every game played in the last two weeks, as wide as its share of the hours and in its own colours. Point at a part to see the game and its hours; a click opens it.",
     "A small line under each number: installed, in how many games, average completion, drives.",
@@ -134,7 +134,7 @@
   "extraction": "official-skin-config",
   "source": "https://steambrew.app/api/v2",
   "rootColorSource": {
-    "url": "https://raw.githubusercontent.com/Yareli0i/glass-dusk/ca1a44514d99cd188c6432a0ba203a5678ac7b04/css/root.css",
+    "url": "https://raw.githubusercontent.com/Yareli0i/glass-dusk/21eeba47981051ade3db5b49cb28795633a039eb/css/root.css",
     "sha256": "ad2c4f48b1c934c87d862be6cb3f41469b009393eaaf7e7e5df1364cb7eea406"
   }
 }

@@ -1,11 +1,14 @@
 {
-  "Enter the name you'd like to display instead:": "Geben Sie den Namen ein, den Sie stattdessen anzeigen möchten:",
+  "Enter the name you'd like to display instead:": "Gib den Namen ein, der stattdessen angezeigt werden soll:",
   "Game Renamer": "Spielumbenennung",
-  "No custom names yet — right-click a game and choose Rename to add one.": "Noch keine benutzerdefinierten Namen – klicken Sie mit der rechten Maustaste auf ein Spiel und wählen Sie „Umbenennen“, um eines hinzuzufügen.",
+  "No custom names yet — right-click a game and choose Set custom name… to add one.": "Noch keine benutzerdefinierten Namen – rechtsklicke auf ein Spiel und wähle „Benutzerdefinierten Namen festlegen…“.",
   "Options": "Optionen",
+  "Rename \"{name}\"": "„{name}“ umbenennen",
   "Rename different games in the Steam library": "Benennen Sie verschiedene Spiele in der Steam-Bibliothek um",
+  "Rename: \"{name}\"": "Umbenennen: „{name}“",
   "Save": "Speichern",
-  "Sets Steam's sort-as field when you rename a game. Turn off to stop affecting library sort order.": "Legt das Sortierfeld von Steam fest, wenn Sie ein Spiel umbenennen. Deaktivieren Sie diese Option, um die Sortierreihenfolge der Bibliothek nicht mehr zu beeinflussen.",
-  "Sort library by custom name": "Sortieren Sie die Bibliothek nach benutzerdefiniertem Namen",
-  "Your renames (": "Ihre Umbenennungen ("
+  "Set custom name…": "Benutzerdefinierten Namen festlegen…",
+  "Sets Steam's sort-as field when you rename a game. Turn off to stop affecting library sort order.": "Legt beim Umbenennen eines Spiels das Steam-Sortierfeld fest. Deaktivieren, um die Sortierreihenfolge der Bibliothek nicht mehr zu beeinflussen.",
+  "Sort library by custom name": "Bibliothek nach benutzerdefiniertem Namen sortieren",
+  "Your renames ({count})": "Deine Umbenennungen ({count})"
 }

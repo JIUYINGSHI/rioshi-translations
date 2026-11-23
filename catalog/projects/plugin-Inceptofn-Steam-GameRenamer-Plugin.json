@@ -3,23 +3,99 @@
   "kind": "plugin",
   "name": "Game Renamer",
   "repository": "Inceptofn/Steam-GameRenamer-Plugin",
-  "revision": "f24a9eeeac350bf6ede9baa4af289e9d4d1cedef",
+  "revision": "bd99fd9e22e25dc4c41eda2958420b48e6154325",
   "texts": [
     "Enter the name you'd like to display instead:",
     "Game Renamer",
-    "No custom names yet — right-click a game and choose Rename to add one.",
+    "No custom names yet — right-click a game and choose Set custom name… to add one.",
     "Options",
+    "Rename \"{name}\"",
     "Rename different games in the Steam library",
+    "Rename: \"{name}\"",
     "Save",
+    "Set custom name…",
     "Sets Steam's sort-as field when you rename a game. Turn off to stop affecting library sort order.",
     "Sort library by custom name",
-    "Your renames ("
+    "Your renames ({count})"
   ],
-  "native": {},
+  "native": {
+    "zh-CN": {
+      "Rename \"{name}\"": "重命名“{name}”",
+      "Enter the name you'd like to display instead:": "输入您想要显示的名称：",
+      "Save": "保存",
+      "Rename: \"{name}\"": "重命名：“{name}”",
+      "Set custom name…": "设置自定义名称…",
+      "Options": "选项",
+      "Sort library by custom name": "按自定义名称排序库",
+      "Sets Steam's sort-as field when you rename a game. Turn off to stop affecting library sort order.": "重命名游戏时设置 Steam 的排序字段。关闭此选项可停止影响库的排序顺序。",
+      "Your renames ({count})": "您的重命名 ({count})",
+      "No custom names yet — right-click a game and choose Set custom name… to add one.": "尚无自定义名称——右键单击游戏并选择“设置自定义名称…”即可添加。"
+    },
+    "ja": {
+      "Rename \"{name}\"": "「{name}」の名前を変更",
+      "Enter the name you'd like to display instead:": "代わりに表示する名前を入力してください：",
+      "Save": "保存",
+      "Rename: \"{name}\"": "名前を変更：「{name}」",
+      "Set custom name…": "カスタム名を設定…",
+      "Options": "オプション",
+      "Sort library by custom name": "カスタム名でライブラリを並べ替え",
+      "Sets Steam's sort-as field when you rename a game. Turn off to stop affecting library sort order.": "ゲーム名を変更すると Steam の並べ替えフィールドも設定します。オフにするとライブラリの並び順に影響しなくなります。",
+      "Your renames ({count})": "変更した名前 ({count})",
+      "No custom names yet — right-click a game and choose Set custom name… to add one.": "カスタム名はまだありません——ゲームを右クリックし、「カスタム名を設定…」を選択して追加します。"
+    },
+    "de": {
+      "Rename \"{name}\"": "„{name}“ umbenennen",
+      "Enter the name you'd like to display instead:": "Gib den Namen ein, der stattdessen angezeigt werden soll:",
+      "Save": "Speichern",
+      "Rename: \"{name}\"": "Umbenennen: „{name}“",
+      "Set custom name…": "Benutzerdefinierten Namen festlegen…",
+      "Options": "Optionen",
+      "Sort library by custom name": "Bibliothek nach benutzerdefiniertem Namen sortieren",
+      "Sets Steam's sort-as field when you rename a game. Turn off to stop affecting library sort order.": "Legt beim Umbenennen eines Spiels das Steam-Sortierfeld fest. Deaktivieren, um die Sortierreihenfolge der Bibliothek nicht mehr zu beeinflussen.",
+      "Your renames ({count})": "Deine Umbenennungen ({count})",
+      "No custom names yet — right-click a game and choose Set custom name… to add one.": "Noch keine benutzerdefinierten Namen – rechtsklicke auf ein Spiel und wähle „Benutzerdefinierten Namen festlegen…“."
+    },
+    "es": {
+      "Rename \"{name}\"": "Cambiar el nombre de «{name}»",
+      "Enter the name you'd like to display instead:": "Introduce el nombre que quieres mostrar en su lugar:",
+      "Save": "Guardar",
+      "Rename: \"{name}\"": "Cambiar nombre: «{name}»",
+      "Set custom name…": "Establecer nombre personalizado…",
+      "Options": "Opciones",
+      "Sort library by custom name": "Ordenar la biblioteca por nombre personalizado",
+      "Sets Steam's sort-as field when you rename a game. Turn off to stop affecting library sort order.": "Establece el campo de ordenación de Steam al cambiar el nombre de un juego. Desactívalo para dejar de modificar el orden de la biblioteca.",
+      "Your renames ({count})": "Tus cambios de nombre ({count})",
+      "No custom names yet — right-click a game and choose Set custom name… to add one.": "Aún no hay nombres personalizados. Haz clic derecho en un juego y elige «Establecer nombre personalizado…» para añadir uno."
+    },
+    "fr": {
+      "Rename \"{name}\"": "Renommer « {name} »",
+      "Enter the name you'd like to display instead:": "Écrivez le nom que vous souhaitez afficher à la place :",
+      "Save": "Enregistrer",
+      "Rename: \"{name}\"": "Renommer : « {name} »",
+      "Set custom name…": "Définir un nom personnalisé…",
+      "Options": "Options",
+      "Sort library by custom name": "Trier la bibliothèque par nom personnalisé",
+      "Sets Steam's sort-as field when you rename a game. Turn off to stop affecting library sort order.": "Définit le champ de tri de Steam lorsque vous renommez un jeu. Désactivez cette option pour ne plus modifier l’ordre de la bibliothèque.",
+      "Your renames ({count})": "Vos renommages ({count})",
+      "No custom names yet — right-click a game and choose Set custom name… to add one.": "Aucun nom personnalisé pour le moment — faites un clic droit sur un jeu et choisissez « Définir un nom personnalisé… » pour en ajouter un."
+    },
+    "pt-BR": {
+      "Rename \"{name}\"": "Renomear “{name}”",
+      "Enter the name you'd like to display instead:": "Digite o nome que você deseja exibir no lugar:",
+      "Save": "Salvar",
+      "Rename: \"{name}\"": "Renomear: “{name}”",
+      "Set custom name…": "Definir nome personalizado…",
+      "Options": "Opções",
+      "Sort library by custom name": "Ordenar biblioteca por nome personalizado",
+      "Sets Steam's sort-as field when you rename a game. Turn off to stop affecting library sort order.": "Define o campo de ordenação do Steam ao renomear um jogo. Desative para não afetar mais a ordem da biblioteca.",
+      "Your renames ({count})": "Seus jogos renomeados ({count})",
+      "No custom names yet — right-click a game and choose Set custom name… to add one.": "Nenhum nome personalizado ainda — clique com o botão direito em um jogo e escolha “Definir nome personalizado…”."
+    }
+  },
   "extraction": "manifest-and-static-ui",
   "archive": {
-    "url": "https://codeload.github.com/Inceptofn/Steam-GameRenamer-Plugin/zip/f24a9eeeac350bf6ede9baa4af289e9d4d1cedef",
-    "sha256": "a9ca832fe368a3207e9d1b0ab3546ee7055f3a015aec97bc03cfc0d3dae642cd",
+    "url": "https://codeload.github.com/Inceptofn/Steam-GameRenamer-Plugin/zip/bd99fd9e22e25dc4c41eda2958420b48e6154325",
+    "sha256": "5f13581dadbd5dc305c3754116b73218bfd72987fb24362863dba2b312481eeb",
     "localeFiles": []
   }
 }

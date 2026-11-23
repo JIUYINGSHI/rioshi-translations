@@ -1,8 +1,8 @@
 # Millennium catalog translation coverage
 
-Official inventory fetched: 2026-11-16T09:02:06.188Z
+Official inventory fetched: 2026-11-23T10:20:30.326Z
 
-Themes: 27; plugins: 37.
+Themes: 31; plugins: 37.
 
 Coverage counts refer to statically extracted display texts, not a claim that every runtime screen was inspected. Machine drafts require human review. Configuration IDs are not changed.
 
@@ -16,7 +16,7 @@ Coverage counts refer to statically extracted display texts, not a claim that ev
 | [Gratitude - Gifted Games Reminder](https://github.com/BlythT/Gratitude-Millennium-Plugin) | plugin | 32 | 24 | 24 | 24 | 24 | 24 | 24 |
 | [Extendium](https://github.com/BossSloth/Extendium) | plugin | 67 | 67 | 67 | 67 | 67 | 67 | 67 |
 | [Achievement Groups](https://github.com/BossSloth/SteamHunter-plugin) | plugin | 36 | 36 | 36 | 36 | 36 | 36 | 36 |
-| [Game Renamer](https://github.com/Inceptofn/Steam-GameRenamer-Plugin) | plugin | 9 | 9 | 9 | 9 | 9 | 9 | 9 |
+| [Game Renamer](https://github.com/Inceptofn/Steam-GameRenamer-Plugin) | plugin | 12 | 12 | 12 | 12 | 12 | 12 | 12 |
 | [CSWatch Plugin](https://github.com/Leon135/cswatch-plugin) | plugin | 2 | 2 | 2 | 2 | 2 | 2 | 2 |
 | [Easy Restart / Reload for Steam](https://github.com/SaiyajinK/Easy-Restart-Reload-for-Steam) | plugin | 19 | 19 | 19 | 19 | 19 | 19 | 19 |
 | [Sortium](https://github.com/SalvadorCorreia/Sortium) | plugin | 26 | 22 | 22 | 22 | 22 | 22 | 22 |
@@ -50,9 +50,11 @@ Coverage counts refer to statically extracted display texts, not a claim that ev
 | [BlueArchive](https://github.com/EugeneXXXie/blueArchiveSteamSkin) | theme | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | [SteamUI-GoldenEra](https://github.com/Jonius7/SteamUI-GoldenEra) | theme | 46 | 46 | 46 | 46 | 46 | 46 | 46 |
 | [OldSteam](https://github.com/MapleAtMorning/OldSteam-Theme) | theme | 13 | 13 | 13 | 13 | 13 | 13 | 13 |
+| [Steam Enhanced](https://github.com/NVHT/Steam-Enhanced) | theme | 79 | 20 | 20 | 20 | 20 | 20 | 20 |
 | [ATOMS](https://github.com/Plaer1/ATOMS) | theme | 20 | 11 | 11 | 11 | 11 | 11 | 11 |
+| [steam-rice](https://github.com/Plyxen/steam-rice) | theme | 38 | 14 | 14 | 14 | 14 | 14 | 14 |
 | [Metro by Rose](https://github.com/RoseTheFlower/MetroSteam) | theme | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| [Minimal Dark](https://github.com/SaiyajinK/Minimal-Dark-for-Steam) | theme | 481 | 467 | 467 | 467 | 467 | 467 | 467 |
+| [Minimal Dark](https://github.com/SaiyajinK/Minimal-Dark-for-Steam) | theme | 486 | 466 | 466 | 466 | 466 | 466 | 466 |
 | [Aero XP](https://github.com/Sennanon87/AeroXP) | theme | 68 | 68 | 68 | 68 | 68 | 68 | 68 |
 | [SpaceTheme for Steam](https://github.com/SpaceTheme/Steam) | theme | 154 | 142 | 142 | 142 | 142 | 142 | 142 |
 | [Glass Dusk](https://github.com/Yareli0i/glass-dusk) | theme | 124 | 72 | 72 | 72 | 72 | 72 | 72 |
@@ -69,16 +71,18 @@ Coverage counts refer to statically extracted display texts, not a claim that ev
 | [Juxtematic](https://github.com/ricewind012/juxtematic) | theme | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | [Windows 95](https://github.com/ricewind012/win95-themes) | theme | 10 | 10 | 10 | 10 | 10 | 10 | 10 |
 | [Simple Dark.](https://github.com/shdwmtr/simply-dark) | theme | 23 | 23 | 23 | 23 | 23 | 23 | 23 |
-| [Adwaita](https://github.com/tkashkin/Adwaita-for-Steam) | theme | 83 | 83 | 83 | 83 | 83 | 83 | 83 |
+| [Graphite](https://github.com/sluhtie/graphite-steam) | theme | 37 | 12 | 12 | 12 | 12 | 12 | 12 |
+| [Adwaita](https://github.com/tkashkin/Adwaita-for-Steam) | theme | 81 | 81 | 81 | 81 | 81 | 81 | 81 |
+| [Threshold-Miku-Light](https://github.com/yingzeliangzi/Threshold-Miku-Light) | theme | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [leimu](https://github.com/yufengOvO/steam-leimu) | theme | 12 | 12 | 12 | 12 | 12 | 12 | 12 |
 | [Zehn](https://github.com/yurisuika/Zehn) | theme | 89 | 89 | 89 | 89 | 89 | 89 | 89 |
 
 ## Per-language totals
 
-- en: 2103/2103, 0 missing; 0 machine draft entries.
-- zh-CN: 1771/2103, 332 missing; 1739 machine draft entries.
-- es: 1778/2103, 325 missing; 1752 machine draft entries.
-- fr: 1771/2103, 332 missing; 1794 machine draft entries.
-- de: 1771/2103, 332 missing; 1793 machine draft entries.
-- pt-BR: 1771/2103, 332 missing; 1794 machine draft entries.
-- ja: 1771/2103, 332 missing; 1789 machine draft entries.
+- en: 2209/2209, 0 missing; 0 machine draft entries.
+- zh-CN: 1773/2209, 436 missing; 1739 machine draft entries.
+- es: 1780/2209, 429 missing; 1752 machine draft entries.
+- fr: 1773/2209, 436 missing; 1794 machine draft entries.
+- de: 1773/2209, 436 missing; 1793 machine draft entries.
+- pt-BR: 1773/2209, 436 missing; 1794 machine draft entries.
+- ja: 1773/2209, 436 missing; 1789 machine draft entries.

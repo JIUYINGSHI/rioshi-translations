@@ -3,9 +3,10 @@
   "kind": "theme",
   "name": "Glass Dusk",
   "repository": "Yareli0i/glass-dusk",
-  "revision": "21eeba47981051ade3db5b49cb28795633a039eb",
+  "revision": "edf6b3154bd37dcbc2aaad4a34e234a276d29e87",
   "texts": [
     "A bar under the greeting: every game played in the last two weeks, as wide as its share of the hours and in its own colours. Point at a part to see the game and its hours; a click opens it.",
+    "A button on the game list's edge tucks the list away to a thin strip, and brings it back. Remembered between sessions.",
     "A small line under each number: installed, in how many games, average completion, drives.",
     "Accent colour",
     "Accent style",
@@ -32,13 +33,16 @@
     "Denser",
     "Dusk",
     "English",
+    "Español",
     "Every game in the library, installed or not.",
     "Fixed",
     "Flowing",
     "Français",
+    "Friends list side",
     "Game Overview, browser and toolbar: smoked glass or Steam's own.",
     "Game art",
     "Game list side",
+    "Game list: hide button",
     "Game page: collection tags",
     "Games with every achievement unlocked.",
     "Games you have never started.",
@@ -61,6 +65,7 @@
     "How strongly the game art shows through.",
     "Installed",
     "Instant",
+    "Italiano",
     "Left",
     "Left alone on the library, Steam becomes the art of the game in view, with its logo, the time and the date; the first move brings everything back. Never while something is downloading or a video is playing.",
     "Library",
@@ -123,6 +128,7 @@
     "What's New shelf",
     "When idle",
     "Where the Continue card and the recently played row take their games: only what is installed on this machine, or everything in the library.",
+    "Where the Friends Panel plugin docks your friends list, if you use it.",
     "Where the game list sits.",
     "Whole library",
     "Your game list beside the store and other web pages of the main window: off, pinned there, coming out when you point at the window's edge, or a rail of your last games' covers that opens into the list.",
@@ -134,7 +140,7 @@
   "extraction": "official-skin-config",
   "source": "https://steambrew.app/api/v2",
   "rootColorSource": {
-    "url": "https://raw.githubusercontent.com/Yareli0i/glass-dusk/21eeba47981051ade3db5b49cb28795633a039eb/css/root.css",
+    "url": "https://raw.githubusercontent.com/Yareli0i/glass-dusk/edf6b3154bd37dcbc2aaad4a34e234a276d29e87/css/root.css",
     "sha256": "ad2c4f48b1c934c87d862be6cb3f41469b009393eaaf7e7e5df1364cb7eea406"
   }
 }

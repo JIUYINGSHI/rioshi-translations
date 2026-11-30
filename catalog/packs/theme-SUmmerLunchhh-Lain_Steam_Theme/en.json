@@ -1,0 +1,12 @@
+{
+  "A Serial Experiments Lain themed Steam client skin. Based on blueArchiveSteamSkin.": "A Serial Experiments Lain themed Steam client skin. Based on blueArchiveSteamSkin.",
+  "Effects": "Effects",
+  "Full": "Full",
+  "Off": "Off",
+  "Off / Subtle / Full. Subtle adds a light CRT texture plus text-decode on hover; Full adds heavier scanlines, a fast refresh band, the occasional signal jolt and drawing menu borders. Pick Subtle if you are unsure.": "Off / Subtle / Full. Subtle adds a light CRT texture plus text-decode on hover; Full adds heavier scanlines, a fast refresh band, the occasional signal jolt and drawing menu borders. Pick Subtle if you are unsure.",
+  "Sound (hum / hover / click)": "Sound (hum / hover / click)",
+  "Subtle": "Subtle",
+  "Synthesised CRT hum and UI clicks, generated with WebAudio - no audio files involved. Starts after your first click. Turn off if you want silence.": "Synthesised CRT hum and UI clicks, generated with WebAudio - no audio files involved. Starts after your first click. Turn off if you want silence.",
+  "no": "no",
+  "yes": "yes"
+}

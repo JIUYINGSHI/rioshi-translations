@@ -1,0 +1,22 @@
+{
+  "id": "theme-SUmmerLunchhh-Lain_Steam_Theme",
+  "kind": "theme",
+  "name": "Lain",
+  "repository": "SUmmerLunchhh/Lain_Steam_Theme",
+  "revision": "e579becee8914ef5864dab1594fe230d24e54f0b",
+  "texts": [
+    "A Serial Experiments Lain themed Steam client skin. Based on blueArchiveSteamSkin.",
+    "Effects",
+    "Full",
+    "Off",
+    "Off / Subtle / Full. Subtle adds a light CRT texture plus text-decode on hover; Full adds heavier scanlines, a fast refresh band, the occasional signal jolt and drawing menu borders. Pick Subtle if you are unsure.",
+    "Sound (hum / hover / click)",
+    "Subtle",
+    "Synthesised CRT hum and UI clicks, generated with WebAudio - no audio files involved. Starts after your first click. Turn off if you want silence.",
+    "no",
+    "yes"
+  ],
+  "native": {},
+  "extraction": "official-skin-config",
+  "source": "https://steambrew.app/api/v2"
+}

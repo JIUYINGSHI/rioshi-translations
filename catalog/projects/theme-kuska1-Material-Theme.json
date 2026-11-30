@@ -3,7 +3,7 @@
   "kind": "theme",
   "name": "Material",
   "repository": "kuska1/Material-Theme",
-  "revision": "114522b6db129a6f87eb4eb89195ef277656ac20",
+  "revision": "0773d675851369f1bae2277749787079f2b9cea8",
   "texts": [
     " - Show Balance in menu after Hover?",
     " - Show Balance near name after hover?",
@@ -119,11 +119,13 @@
     "Library",
     "Library Slide In Animation",
     "Light",
-    "Line Font",
     "Little Rotate",
     "Loading Style",
-    "Make all profiles in default Steam theme.",
-    "Make store header always visible.",
+    "Makes all profiles in default Steam theme.",
+    "Makes balance changes more noticeable.",
+    "Makes store header always visible.",
+    "Market",
+    "Market History Balance Indication",
     "Material Design",
     "Matugen",
     "Menu Style",
@@ -198,7 +200,7 @@
   "extraction": "official-skin-config",
   "source": "https://steambrew.app/api/v2",
   "rootColorSource": {
-    "url": "https://raw.githubusercontent.com/kuska1/Material-Theme/114522b6db129a6f87eb4eb89195ef277656ac20/css/main/root-colors.css",
+    "url": "https://raw.githubusercontent.com/kuska1/Material-Theme/0773d675851369f1bae2277749787079f2b9cea8/css/main/root-colors.css",
     "sha256": "3e25d02e057a2faeac241f1897658ff31030abd5d90fcf2f226db2efb4ef1916"
   }
 }

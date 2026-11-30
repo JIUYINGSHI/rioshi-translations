@@ -3,9 +3,18 @@
   "kind": "theme",
   "name": "UltraWide",
   "repository": "guyonphone/UltraWide",
-  "revision": "c246f651756aba275b30b2c74c5acfc4c62c5d6a",
+  "revision": "93fd489a8a0157350caf034d64a0895bb939d320",
   "texts": [
-    "An ultrawide-focused Steam Store redesign with a three-lane homepage, expanded app pages, deterministic purchase placement, a React-safe in-page customer review browser with pinned controls, mouse gutters, natural page scroll chaining, paint-safe toggleable review graphs, strict app/home runtime isolation, and early cold-start loading feedback."
+    "A responsive Steam Store with compact recommendation shelves, optional four-column browsing, seasonal banner sizing and expanded game pages.",
+    "Compact seasonal banners",
+    "Four-column recommendations",
+    "Measure recommendation loading",
+    "Reduce the height of seasonal promotions on wide Store windows.",
+    "Show a local feed timing panel and save a report for batches 5, 25 and 50. Enable before starting a signed-in session.",
+    "Store homepage",
+    "Use four columns in the recommendation feed when the Store window is at least 4200 CSS pixels wide.",
+    "no",
+    "yes"
   ],
   "native": {},
   "extraction": "official-skin-config",

@@ -1,0 +1,13 @@
+{
+  "id": "theme-Blade04208-xbox360-blades",
+  "kind": "theme",
+  "name": "Xbox 360 Blades",
+  "repository": "Blade04208/xbox360-blades",
+  "revision": "c3132afb760b4b2f3d023625551851e052399d64",
+  "texts": [
+    "Jump In to 2010 again"
+  ],
+  "native": {},
+  "extraction": "official-skin-config",
+  "source": "https://steambrew.app/api/v2"
+}

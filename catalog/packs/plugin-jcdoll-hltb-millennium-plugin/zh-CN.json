@@ -5,7 +5,6 @@
   "Cache": "缓存",
   "Cache Statistics": "缓存统计",
   "Changes apply immediately": "更改立即生效",
-  "Changes apply on next page load": "更改适用于下一页加载",
   "Clear": "清除",
   "Clear Cache": "清除缓存",
   "Completionist": "完美主义者",
@@ -24,6 +23,7 @@
   "Sidebar end": "侧边栏结束",
   "Sidebar start": "侧边栏开始",
   "Store View": "商店视图",
+  "Top of page": "页面顶部",
   "Vertical Offset (px)": "Vertical Offset (px)",
   "View Stats": "查看统计数据"
 }

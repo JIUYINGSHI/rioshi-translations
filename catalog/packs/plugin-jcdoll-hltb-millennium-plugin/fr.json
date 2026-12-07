@@ -5,7 +5,6 @@
   "Cache": "Cache",
   "Cache Statistics": "Statistiques du cache",
   "Changes apply immediately": "Les modifications s'appliquent immédiatement",
-  "Changes apply on next page load": "Les modifications s'appliquent au prochain chargement de la page",
   "Clear": "Effacer",
   "Clear Cache": "Vider le cache",
   "Completionist": "Finaliste",
@@ -24,6 +23,7 @@
   "Sidebar end": "Fin de la barre latérale",
   "Sidebar start": "Début de la barre latérale",
   "Store View": "Vue du magasin",
+  "Top of page": "Haut de page",
   "Vertical Offset (px)": "Décalage vertical (px)",
   "View Stats": "Afficher les statistiques"
 }

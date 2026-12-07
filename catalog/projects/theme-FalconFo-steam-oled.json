@@ -1,0 +1,13 @@
+{
+  "id": "theme-FalconFo-steam-oled",
+  "kind": "theme",
+  "name": "STEAM OLED",
+  "repository": "FalconFo/steam-oled",
+  "revision": "1b92c101539dbe150f2134d09c2f1f439a40368e",
+  "texts": [
+    "A true-black OLED theme with Steam's familiar layout, customizable styling, and optional library tools: a Play Next queue, game picker, personal notes, recent-game banner, and release countdowns."
+  ],
+  "native": {},
+  "extraction": "official-skin-config",
+  "source": "https://steambrew.app/api/v2"
+}

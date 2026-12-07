@@ -3,7 +3,7 @@
   "kind": "theme",
   "name": "Material",
   "repository": "kuska1/Material-Theme",
-  "revision": "0773d675851369f1bae2277749787079f2b9cea8",
+  "revision": "a5b21f41b207464478a5462dcc23a1fe7a900b54",
   "texts": [
     " - Show Balance in menu after Hover?",
     " - Show Balance near name after hover?",
@@ -77,6 +77,8 @@
     "Enable slide in animation in library.",
     "Enable/Disable blur effects in some places.",
     "Enabled",
+    "Experimental Material-Theme Settings Modal.",
+    "Experimental Settings Variant",
     "Expressive",
     "Extended",
     "Extra",
@@ -200,7 +202,7 @@
   "extraction": "official-skin-config",
   "source": "https://steambrew.app/api/v2",
   "rootColorSource": {
-    "url": "https://raw.githubusercontent.com/kuska1/Material-Theme/0773d675851369f1bae2277749787079f2b9cea8/css/main/root-colors.css",
+    "url": "https://raw.githubusercontent.com/kuska1/Material-Theme/a5b21f41b207464478a5462dcc23a1fe7a900b54/css/main/root-colors.css",
     "sha256": "3e25d02e057a2faeac241f1897658ff31030abd5d90fcf2f226db2efb4ef1916"
   }
 }

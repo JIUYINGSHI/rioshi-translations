@@ -3,7 +3,7 @@
   "kind": "plugin",
   "name": "HLTB for Steam",
   "repository": "jcdoll/hltb-millennium-plugin",
-  "revision": "7decc0a06bb26b365a779c9d1a85195834c940e1",
+  "revision": "845f1e91425978208b6570b29c314873db05e636",
   "texts": [
     "Achievements",
     "Align to Bottom",
@@ -11,7 +11,7 @@
     "Cache",
     "Cache Statistics",
     "Changes apply immediately",
-    "Changes apply on next page load",
+    "Changing position reloads the open Store game page. Other changes apply on the next page load.",
     "Clear",
     "Clear Cache",
     "Completionist",
@@ -30,14 +30,15 @@
     "Sidebar end",
     "Sidebar start",
     "Store View",
+    "Top of page",
     "Vertical Offset (px)",
     "View Stats"
   ],
   "native": {},
   "extraction": "manifest-and-static-ui",
   "archive": {
-    "url": "https://codeload.github.com/jcdoll/hltb-millennium-plugin/zip/7decc0a06bb26b365a779c9d1a85195834c940e1",
-    "sha256": "0edd1bf068315df95d15ff280ed83fccd5c36a367b19f92e8057031f0beddc17",
+    "url": "https://codeload.github.com/jcdoll/hltb-millennium-plugin/zip/845f1e91425978208b6570b29c314873db05e636",
+    "sha256": "4ec1d9a932b97adce7bb0a164a9dbb2901ef978df9cada7c5c462e19a7ad1265",
     "localeFiles": []
   }
 }

@@ -3,9 +3,9 @@
   "kind": "theme",
   "name": "Xbox 360 Blades",
   "repository": "OHHIM/Steam360-Blades",
-  "revision": "0af25fa8d56a201b2eab53020966a81654de84d5",
+  "revision": "0db0251048b088ca448d2bac576c36e42f0c5020",
   "texts": [
-    "A moving background behind the blades, rebuilt from the original dashboard's own animation. Works with both Light and Dark.",
+    "A moving background behind the blades, in the desktop client and Big Picture, rebuilt from the original dashboard's own animation. Works with both Light and Dark.",
     "All games",
     "Animated background",
     "Background",
@@ -23,7 +23,7 @@
     "Separate window",
     "Steam Settings window",
     "The classic 2005 Xbox 360 Blades dashboard for Steam, in both the desktop client and Big Picture Mode, with Xbox 360 interface sounds.",
-    "The dashboard skin behind and on the blades in the desktop (non Big Picture) client, rebuilt from the original Xbox 360 dashboard files. Light: the standard skin. Dark: the dark skin (dark blades, tabs and side wings).",
+    "The dashboard skin behind and on the blades, in the desktop client and Big Picture, rebuilt from the original Xbox 360 dashboard files. Light: the standard skin. Dark: the dark skin (dark blades, tabs and side wings).",
     "What the third blade shows in the desktop (non Big Picture) client."
   ],
   "native": {},

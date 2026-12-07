@@ -11,6 +11,7 @@
   "Auto Replace": "自动替换",
   "Auto check and replace grids": "自动检查和更换网格",
   "Avoids crashes for some users": "避免某些用户崩溃",
+  "Cancel": "取消",
   "Clear SGDB ID": "清除 SGDB ID",
   "Comma separated": "逗号分隔",
   "Disable WEBP support": "禁用 WEBP 支持",
@@ -35,6 +36,7 @@
   "Logo": "标志",
   "Logos": "标志",
   "Make the hero image fill the header width instead of ~1/3 of it (helps on ultrawide/4K monitors)": "让英雄图像填充标题宽度，而不是大约 1/3（对超宽/4K 显示器有帮助）",
+  "No": "否",
   "No app selected.": "未选择应用程序。",
   "On startup, automatically try to apply grid images from SGDB to all applications not yet customized (not recommended for bigger libraries)": "启动时，自动尝试将 SGDB 中的网格图像应用到所有尚未自定义的应用程序（不建议用于较大的库）",
   "Open": "打开",
@@ -69,5 +71,6 @@
   "When replacing all grid images, skip these apps (separate by semicolon)": "替换所有网格图像时，跳过这些应用程序（以分号分隔）",
   "Wide Grid": "宽网格",
   "Wide Grids": "宽网格",
-  "Your SteamGridDB API key": "您的 SteamGridDB API 密钥"
+  "Your SteamGridDB API key": "您的 SteamGridDB API 密钥",
+  "of": "的"
 }

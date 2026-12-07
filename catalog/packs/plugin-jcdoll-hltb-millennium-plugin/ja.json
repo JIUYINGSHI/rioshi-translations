@@ -5,7 +5,6 @@
   "Cache": "キャッシュ",
   "Cache Statistics": "キャッシュ統計",
   "Changes apply immediately": "変更はすぐに適用されます",
-  "Changes apply on next page load": "変更は次のページの読み込み時に適用されます",
   "Clear": "クリア",
   "Clear Cache": "キャッシュを消去",
   "Completionist": "完全主義者",
@@ -24,6 +23,7 @@
   "Sidebar end": "サイドバーの終わり",
   "Sidebar start": "サイドバーの開始",
   "Store View": "ストアビュー",
+  "Top of page": "ページの先頭へ",
   "Vertical Offset (px)": "垂直オフセット (px)",
   "View Stats": "統計の表示"
 }

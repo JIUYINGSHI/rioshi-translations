@@ -1,8 +1,8 @@
 # Millennium catalog translation coverage
 
-Official inventory fetched: 2026-11-30T11:07:59.170Z
+Official inventory fetched: 2026-12-07T11:00:18.940Z
 
-Themes: 36; plugins: 37.
+Themes: 39; plugins: 37.
 
 Coverage counts refer to statically extracted display texts, not a claim that every runtime screen was inspected. Machine drafts require human review. Configuration IDs are not changed.
 
@@ -25,14 +25,14 @@ Coverage counts refer to statically extracted display texts, not a claim that ev
 | [Leetify Extension](https://github.com/TOR968/leetify-extension) | plugin | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
 | [ProtonDB Library Badges](https://github.com/Yohlo/protondb-library-badges) | plugin | 23 | 23 | 23 | 23 | 23 | 23 | 23 |
 | [FaceIt Stats](https://github.com/alowave/millennium-faceit-stats) | plugin | 2 | 2 | 2 | 2 | 2 | 2 | 2 |
-| [RSS feed in whats new](https://github.com/diemonic1/RSS-feed-in-whats-new) | plugin | 15 | 15 | 15 | 15 | 15 | 15 | 15 |
+| [RSS feed in whats new](https://github.com/diemonic1/RSS-feed-in-whats-new) | plugin | 16 | 15 | 15 | 15 | 15 | 15 | 15 |
 | [Window Styler (DWMX)](https://github.com/ejalxndr/dwmx) | plugin | 2 | 2 | 2 | 2 | 2 | 2 | 2 |
-| [HLTB for Steam](https://github.com/jcdoll/hltb-millennium-plugin) | plugin | 27 | 27 | 27 | 27 | 27 | 27 | 27 |
+| [HLTB for Steam](https://github.com/jcdoll/hltb-millennium-plugin) | plugin | 28 | 27 | 27 | 27 | 27 | 27 | 27 |
 | [Fullscreen Notifications Fix](https://github.com/k0d13/steam-fullscreen-notifications-fix) | plugin | 2 | 2 | 2 | 2 | 2 | 2 | 2 |
 | [Non-Steam Playtimes](https://github.com/k0d13/steam-non-steam-playtimes) | plugin | 6 | 6 | 6 | 6 | 6 | 6 | 6 |
 | [Size on Disk](https://github.com/k0d13/steam-size-on-disk) | plugin | 7 | 7 | 7 | 7 | 7 | 7 | 7 |
 | [Collections+](https://github.com/luthor112/steam-collections-plus) | plugin | 49 | 49 | 49 | 49 | 49 | 49 | 49 |
-| [Easy SteamGrid](https://github.com/luthor112/steam-easygrid) | plugin | 71 | 71 | 71 | 71 | 71 | 71 | 71 |
+| [Easy SteamGrid](https://github.com/luthor112/steam-easygrid) | plugin | 104 | 74 | 74 | 74 | 74 | 74 | 74 |
 | [Steam Librarian](https://github.com/luthor112/steam-librarian) | plugin | 44 | 44 | 44 | 44 | 44 | 44 | 44 |
 | [Custom Logo Position](https://github.com/luthor112/steam-logo-pos) | plugin | 10 | 10 | 10 | 10 | 10 | 10 | 10 |
 | [Taskbar Download progress](https://github.com/luthor112/steam-taskbar-progress) | plugin | 2 | 2 | 2 | 2 | 2 | 2 | 2 |
@@ -47,36 +47,39 @@ Coverage counts refer to statically extracted display texts, not a claim that ev
 | [UWP & XBOX Library Sync](https://github.com/xwxfox/millennium-uwp-library-sync) | plugin | 28 | 28 | 28 | 28 | 28 | 28 | 28 |
 | [TsukushiAria](https://github.com/1739321142/TsukushiAria-theme) | theme | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | [PlayStation 5](https://github.com/Blackhagwag/PlayStation-5-Theme) | theme | 86 | 14 | 14 | 14 | 14 | 14 | 14 |
-| [Xbox 360 Blades](https://github.com/Blade04208/xbox360-blades) | theme | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Xbox 360 Blades](https://github.com/Blade04208/xbox360-blades) | theme | 26 | 2 | 2 | 2 | 2 | 2 | 2 |
 | [Steam 2.0 modular](https://github.com/Br1Rol2/Steam2.0-modular) | theme | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | [BlueArchive](https://github.com/EugeneXXXie/blueArchiveSteamSkin) | theme | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| [STEAM OLED](https://github.com/FalconFo/steam-oled) | theme | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Lumina](https://github.com/Fisnetia/lumina) | theme | 59 | 7 | 7 | 7 | 7 | 7 | 7 |
 | [SteamUI-GoldenEra](https://github.com/Jonius7/SteamUI-GoldenEra) | theme | 46 | 46 | 46 | 46 | 46 | 46 | 46 |
 | [OldSteam](https://github.com/MapleAtMorning/OldSteam-Theme) | theme | 13 | 13 | 13 | 13 | 13 | 13 | 13 |
 | [Steam Enhanced](https://github.com/NVHT/Steam-Enhanced) | theme | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Neon in the woods](https://github.com/NotKuromi/NeonInTheWoods) | theme | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Xbox 360 Blades](https://github.com/OHHIM/Steam360-Blades) | theme | 20 | 4 | 4 | 4 | 4 | 4 | 4 |
 | [ATOMS](https://github.com/Plaer1/ATOMS) | theme | 20 | 11 | 11 | 11 | 11 | 11 | 11 |
+| [LCARS](https://github.com/Plaer1/LCARS) | theme | 46 | 4 | 4 | 4 | 4 | 4 | 4 |
 | [steam-rice](https://github.com/Plyxen/steam-rice) | theme | 62 | 16 | 16 | 16 | 16 | 16 | 16 |
 | [Metro by Rose](https://github.com/RoseTheFlower/MetroSteam) | theme | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | [Lain](https://github.com/SUmmerLunchhh/Lain_Steam_Theme) | theme | 10 | 3 | 3 | 3 | 3 | 3 | 3 |
 | [Minimal Dark](https://github.com/SaiyajinK/Minimal-Dark-for-Steam) | theme | 488 | 465 | 465 | 465 | 465 | 465 | 465 |
 | [Aero XP](https://github.com/Sennanon87/AeroXP) | theme | 68 | 68 | 68 | 68 | 68 | 68 | 68 |
 | [SpaceTheme for Steam](https://github.com/SpaceTheme/Steam) | theme | 154 | 142 | 142 | 142 | 142 | 142 | 142 |
-| [Glass Dusk](https://github.com/Yareli0i/glass-dusk) | theme | 130 | 72 | 72 | 72 | 72 | 72 | 72 |
+| [Glass Dusk](https://github.com/Yareli0i/glass-dusk) | theme | 135 | 75 | 75 | 75 | 75 | 75 | 75 |
 | [umi-asanagi-theme](https://github.com/aaeriih/umi-asanagi-theme) | theme | 12 | 12 | 12 | 12 | 12 | 12 | 12 |
 | [NEVKO-UI](https://github.com/dotFelixan/NEVKO-UI) | theme | 168 | 42 | 42 | 42 | 42 | 42 | 42 |
 | [Classic Steam Library](https://github.com/eyedine2/Classic-Steam-Library) | theme | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
 | [UltraWide](https://github.com/guyonphone/UltraWide) | theme | 10 | 2 | 2 | 2 | 2 | 2 | 2 |
 | [Aika](https://github.com/hatewxb/Aika) | theme | 109 | 11 | 11 | 11 | 11 | 11 | 11 |
 | [Mont Black](https://github.com/iBedro/MontBlack) | theme | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| [Material](https://github.com/kuska1/Material-Theme) | theme | 190 | 185 | 185 | 185 | 185 | 185 | 185 |
+| [Material](https://github.com/kuska1/Material-Theme) | theme | 192 | 185 | 185 | 185 | 185 | 185 | 185 |
 | [no more whats new](https://github.com/lil-fluff/no-more-whats-new) | theme | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | [QOL Toggles Steam](https://github.com/madmaxgrey/QOL-Toggles-Steam) | theme | 27 | 27 | 27 | 27 | 27 | 27 | 27 |
 | [Microsoft Office 2007 Styled Theme](https://github.com/ricewind012/aerothemesteam) | theme | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | [Juxtematic](https://github.com/ricewind012/juxtematic) | theme | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | [Windows 95](https://github.com/ricewind012/win95-themes) | theme | 10 | 10 | 10 | 10 | 10 | 10 | 10 |
 | [Simple Dark.](https://github.com/shdwmtr/simply-dark) | theme | 23 | 23 | 23 | 23 | 23 | 23 | 23 |
-| [Graphite](https://github.com/sluhtie/graphite-steam) | theme | 48 | 13 | 13 | 13 | 13 | 13 | 13 |
+| [Graphite](https://github.com/sluhtie/graphite-steam) | theme | 55 | 14 | 14 | 14 | 14 | 14 | 14 |
 | [Adwaita](https://github.com/tkashkin/Adwaita-for-Steam) | theme | 81 | 81 | 81 | 81 | 81 | 81 | 81 |
 | [Threshold-Miku-Light](https://github.com/yingzeliangzi/Threshold-Miku-Light) | theme | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [leimu](https://github.com/yufengOvO/steam-leimu) | theme | 12 | 12 | 12 | 12 | 12 | 12 | 12 |
@@ -84,10 +87,10 @@ Coverage counts refer to statically extracted display texts, not a claim that ev
 
 ## Per-language totals
 
-- en: 2288/2288, 0 missing; 0 machine draft entries.
-- zh-CN: 1768/2288, 520 missing; 1739 machine draft entries.
-- es: 1775/2288, 513 missing; 1752 machine draft entries.
-- fr: 1768/2288, 520 missing; 1794 machine draft entries.
-- de: 1768/2288, 520 missing; 1793 machine draft entries.
-- pt-BR: 1768/2288, 520 missing; 1794 machine draft entries.
-- ja: 1768/2288, 520 missing; 1789 machine draft entries.
+- en: 2440/2440, 0 missing; 0 machine draft entries.
+- zh-CN: 1767/2440, 673 missing; 1739 machine draft entries.
+- es: 1774/2440, 666 missing; 1752 machine draft entries.
+- fr: 1767/2440, 673 missing; 1794 machine draft entries.
+- de: 1767/2440, 673 missing; 1793 machine draft entries.
+- pt-BR: 1767/2440, 673 missing; 1794 machine draft entries.
+- ja: 1767/2440, 673 missing; 1789 machine draft entries.

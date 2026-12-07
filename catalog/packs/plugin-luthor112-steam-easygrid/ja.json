@@ -11,6 +11,7 @@
   "Auto Replace": "自動置換",
   "Auto check and replace grids": "グリッドの自動チェックと置換",
   "Avoids crashes for some users": "一部のユーザーのクラッシュを回避します",
+  "Cancel": "キャンセル",
   "Clear SGDB ID": "SGDB ID のクリア",
   "Comma separated": "カンマ区切り",
   "Disable WEBP support": "WEBP サポートを無効にする",
@@ -35,6 +36,7 @@
   "Logo": "ロゴ",
   "Logos": "ロゴ",
   "Make the hero image fill the header width instead of ~1/3 of it (helps on ultrawide/4K monitors)": "ヒーロー画像がヘッダーの幅の最大 1/3 ではなく、幅いっぱいになるようにします (ウルトラワイド/4K モニターで役立ちます)。",
+  "No": "いいえ",
   "No app selected.": "アプリが選択されていません。",
   "On startup, automatically try to apply grid images from SGDB to all applications not yet customized (not recommended for bigger libraries)": "起動時に、まだカスタマイズされていないすべてのアプリケーションに SGDB からグリッド イメージを自動的に適用しようとします (大きなライブラリには推奨されません)。",
   "Open": "開く",
@@ -69,5 +71,6 @@
   "When replacing all grid images, skip these apps (separate by semicolon)": "すべてのグリッド画像を置き換える場合、これらのアプリをスキップします（セミコロンで区切ります）",
   "Wide Grid": "ワイドグリッド",
   "Wide Grids": "ワイドグリッド",
-  "Your SteamGridDB API key": "SteamGridDB API キー"
+  "Your SteamGridDB API key": "SteamGridDB API キー",
+  "of": "の"
 }

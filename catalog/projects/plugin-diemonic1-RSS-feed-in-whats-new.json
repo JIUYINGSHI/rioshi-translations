@@ -3,12 +3,13 @@
   "kind": "plugin",
   "name": "RSS feed in whats new",
   "repository": "diemonic1/RSS-feed-in-whats-new",
-  "revision": "dbce337c1e847021d8007f11d385254526e96766",
+  "revision": "e290bc5dd01d59cb2014db2274f9359f7609cd38",
   "texts": [
     "A plugin for adding RSS news to whats new block in Steam",
     "Deutsch (gamestar) - https://www.gamestar.de/news/rss/news.rss",
     "Deutsch (ign) - https://de.ign.com/feed.xml",
     "English (ign) - http://feeds.feedburner.com/ign/games-all",
+    "English (kotaku) - https://kotaku.com/rss",
     "Français (gameblog) - https://www.gameblog.fr/rssmap/rss_all.xml",
     "Français (ign) - https://fr.ign.com/news.xml",
     "Italian (ign) - https://it.ign.com/news.xml",
@@ -24,8 +25,8 @@
   "native": {},
   "extraction": "manifest-and-static-ui",
   "archive": {
-    "url": "https://codeload.github.com/diemonic1/RSS-feed-in-whats-new/zip/dbce337c1e847021d8007f11d385254526e96766",
-    "sha256": "dd241d90d7231370f9c48bed7dea8687a2b6d0a36d88ef5424c8f376cc7fe15a",
+    "url": "https://codeload.github.com/diemonic1/RSS-feed-in-whats-new/zip/e290bc5dd01d59cb2014db2274f9359f7609cd38",
+    "sha256": "1e837d42cdb2f66a4cb46626ece96e85a23c06a0e4e97133c6c085b63a0f7c69",
     "localeFiles": []
   }
 }

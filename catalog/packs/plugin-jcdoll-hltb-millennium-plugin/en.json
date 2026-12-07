@@ -5,7 +5,7 @@
   "Cache": "Cache",
   "Cache Statistics": "Cache Statistics",
   "Changes apply immediately": "Changes apply immediately",
-  "Changes apply on next page load": "Changes apply on next page load",
+  "Changing position reloads the open Store game page. Other changes apply on the next page load.": "Changing position reloads the open Store game page. Other changes apply on the next page load.",
   "Clear": "Clear",
   "Clear Cache": "Clear Cache",
   "Completionist": "Completionist",
@@ -24,6 +24,7 @@
   "Sidebar end": "Sidebar end",
   "Sidebar start": "Sidebar start",
   "Store View": "Store View",
+  "Top of page": "Top of page",
   "Vertical Offset (px)": "Vertical Offset (px)",
   "View Stats": "View Stats"
 }

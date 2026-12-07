@@ -3,7 +3,7 @@
   "kind": "theme",
   "name": "Glass Dusk",
   "repository": "Yareli0i/glass-dusk",
-  "revision": "edf6b3154bd37dcbc2aaad4a34e234a276d29e87",
+  "revision": "290f77a187e0ab0dd0b3dec8a2e8e056c5d9e38b",
   "texts": [
     "A bar under the greeting: every game played in the last two weeks, as wide as its share of the hours and in its own colours. Point at a part to see the game and its hours; a click opens it.",
     "A button on the game list's edge tucks the list away to a thin strip, and brings it back. Remembered between sessions.",
@@ -35,6 +35,7 @@
     "English",
     "Español",
     "Every game in the library, installed or not.",
+    "Fade",
     "Fixed",
     "Flowing",
     "Français",
@@ -43,6 +44,7 @@
     "Game art",
     "Game list side",
     "Game list: hide button",
+    "Game page: art edge",
     "Game page: collection tags",
     "Games with every achievement unlocked.",
     "Games you have never started.",
@@ -92,6 +94,7 @@
     "Recently played shelf",
     "Recently played: preview",
     "Right",
+    "Sharp",
     "Sharper",
     "Sheerer",
     "Show",
@@ -101,6 +104,7 @@
     "Softer",
     "Solid",
     "Space taken in Steam's library folders, in GB.",
+    "Square",
     "Steam",
     "Steam's",
     "Steam's What's New shelf on the library home.",
@@ -111,6 +115,7 @@
     "Text the theme draws itself: home header, Big Picture chip, dates.",
     "The account chooser when Steam starts (Who's playing?): the art of the game you played last, the covers of your own games drifting past, the art of your games one after another, plain dusk or Steam's wall of covers, each with the theme's glass, or Steam's own look. It shows only if Steam asks which account to use.",
     "The balance in the top bar. Blurred, it shows when you point at it.",
+    "The bottom of a game's art on its page: fading into the glass, or a clean line above the bar.",
     "The collections a game is in, shown at the top right of its art on the game page, as Steam does. A click opens the collection.",
     "The focused game's numbers under the carousel, beside Steam's own label: time played, last played, achievements.",
     "The row of recently played games under the Continue card.",
@@ -140,7 +145,7 @@
   "extraction": "official-skin-config",
   "source": "https://steambrew.app/api/v2",
   "rootColorSource": {
-    "url": "https://raw.githubusercontent.com/Yareli0i/glass-dusk/edf6b3154bd37dcbc2aaad4a34e234a276d29e87/css/root.css",
+    "url": "https://raw.githubusercontent.com/Yareli0i/glass-dusk/290f77a187e0ab0dd0b3dec8a2e8e056c5d9e38b/css/root.css",
     "sha256": "ad2c4f48b1c934c87d862be6cb3f41469b009393eaaf7e7e5df1364cb7eea406"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T11:07:59.170Z",
+  "fetchedAt": "2026-12-07T11:00:18.940Z",
   "sources": {
     "themes": "https://steambrew.app/api/v2",
     "plugins": "https://steambrew.app/api/v1/plugins/"
@@ -30,7 +30,7 @@
       "kind": "theme",
       "name": "ATOMS",
       "repository": "Plaer1/ATOMS",
-      "revision": "45406b137d9673e77dfd2e482165daf3a498cd4d",
+      "revision": "de2b6201ad535ff0ce85c74591d582b3a11f6f68",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "extracted": 20
@@ -162,14 +162,14 @@
       "kind": "theme",
       "name": "Material",
       "repository": "kuska1/Material-Theme",
-      "revision": "0773d675851369f1bae2277749787079f2b9cea8",
+      "revision": "a5b21f41b207464478a5462dcc23a1fe7a900b54",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "rootColorSource": {
-        "url": "https://raw.githubusercontent.com/kuska1/Material-Theme/0773d675851369f1bae2277749787079f2b9cea8/css/main/root-colors.css",
+        "url": "https://raw.githubusercontent.com/kuska1/Material-Theme/a5b21f41b207464478a5462dcc23a1fe7a900b54/css/main/root-colors.css",
         "sha256": "3e25d02e057a2faeac241f1897658ff31030abd5d90fcf2f226db2efb4ef1916"
       },
-      "extracted": 190
+      "extracted": 192
     },
     {
       "id": "theme-RoseTheFlower-MetroSteam",
@@ -230,7 +230,7 @@
       "kind": "theme",
       "name": "Windows 95",
       "repository": "ricewind012/win95-themes",
-      "revision": "ed1bffcc4429d2cbcd3eadef90ca49a8b2d623cf",
+      "revision": "c8a51414270c25af027c3d75ddd2f24afdbf8a9f",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "extracted": 10
@@ -288,14 +288,14 @@
       "kind": "theme",
       "name": "Glass Dusk",
       "repository": "Yareli0i/glass-dusk",
-      "revision": "edf6b3154bd37dcbc2aaad4a34e234a276d29e87",
+      "revision": "290f77a187e0ab0dd0b3dec8a2e8e056c5d9e38b",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "rootColorSource": {
-        "url": "https://raw.githubusercontent.com/Yareli0i/glass-dusk/edf6b3154bd37dcbc2aaad4a34e234a276d29e87/css/root.css",
+        "url": "https://raw.githubusercontent.com/Yareli0i/glass-dusk/290f77a187e0ab0dd0b3dec8a2e8e056c5d9e38b/css/root.css",
         "sha256": "ad2c4f48b1c934c87d862be6cb3f41469b009393eaaf7e7e5df1364cb7eea406"
       },
-      "extracted": 130
+      "extracted": 135
     },
     {
       "id": "theme-hatewxb-Aika",
@@ -316,7 +316,7 @@
       "kind": "theme",
       "name": "Steam Enhanced",
       "repository": "NVHT/Steam-Enhanced",
-      "revision": "3a52386aeb3d8a82bf87aca4b85965a4e0ef11da",
+      "revision": "eff8209dd0590d22350e79a241787e630a3f850c",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "extracted": 1
@@ -336,14 +336,14 @@
       "kind": "theme",
       "name": "Graphite",
       "repository": "sluhtie/graphite-steam",
-      "revision": "adfcd5029ea843cde4ef14f21d348566f40d2afe",
+      "revision": "7708fd57d44dcbd4dfb816abe7b92bb51b3ecf92",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "rootColorSource": {
-        "url": "https://raw.githubusercontent.com/sluhtie/graphite-steam/adfcd5029ea843cde4ef14f21d348566f40d2afe/colors.css",
+        "url": "https://raw.githubusercontent.com/sluhtie/graphite-steam/7708fd57d44dcbd4dfb816abe7b92bb51b3ecf92/colors.css",
         "sha256": "667ba9212e7aa2604f798ebd342def3f1a48027ef96323c28518853ae52588de"
       },
-      "extracted": 48
+      "extracted": 55
     },
     {
       "id": "theme-Plyxen-steam-rice",
@@ -360,7 +360,7 @@
       "kind": "theme",
       "name": "Lain",
       "repository": "SUmmerLunchhh/Lain_Steam_Theme",
-      "revision": "e579becee8914ef5864dab1594fe230d24e54f0b",
+      "revision": "20f5ddf09bac79e686991993d2f71c7c610c6b86",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "extracted": 10
@@ -370,7 +370,7 @@
       "kind": "theme",
       "name": "Neon in the woods",
       "repository": "NotKuromi/NeonInTheWoods",
-      "revision": "4e23b6e7c6d73bf59bea00098a3ac60e510da17a",
+      "revision": "00769992cbeed35c5790777b71404320778b3ccb",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "extracted": 1
@@ -380,17 +380,17 @@
       "kind": "theme",
       "name": "Xbox 360 Blades",
       "repository": "Blade04208/xbox360-blades",
-      "revision": "c3132afb760b4b2f3d023625551851e052399d64",
+      "revision": "90c6453e7baeb676a1023d00d99e30fd66ef91e1",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
-      "extracted": 1
+      "extracted": 26
     },
     {
       "id": "theme-OHHIM-Steam360-Blades",
       "kind": "theme",
       "name": "Xbox 360 Blades",
       "repository": "OHHIM/Steam360-Blades",
-      "revision": "0af25fa8d56a201b2eab53020966a81654de84d5",
+      "revision": "0db0251048b088ca448d2bac576c36e42f0c5020",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "extracted": 20
@@ -408,6 +408,40 @@
         "sha256": "de7d60fa4187b27b5fc7999e219a1a44dcb0d7bc2fe7a088f12926e18acac33b"
       },
       "extracted": 86
+    },
+    {
+      "id": "theme-Plaer1-LCARS",
+      "kind": "theme",
+      "name": "LCARS",
+      "repository": "Plaer1/LCARS",
+      "revision": "34dd972b1290b9d69717a40edef11647e83a6d01",
+      "extraction": "official-skin-config",
+      "source": "https://steambrew.app/api/v2",
+      "extracted": 46
+    },
+    {
+      "id": "theme-FalconFo-steam-oled",
+      "kind": "theme",
+      "name": "STEAM OLED",
+      "repository": "FalconFo/steam-oled",
+      "revision": "1b92c101539dbe150f2134d09c2f1f439a40368e",
+      "extraction": "official-skin-config",
+      "source": "https://steambrew.app/api/v2",
+      "extracted": 1
+    },
+    {
+      "id": "theme-Fisnetia-lumina",
+      "kind": "theme",
+      "name": "Lumina",
+      "repository": "Fisnetia/lumina",
+      "revision": "3c78157b906737be5046a9f4b0cb5868b148f63d",
+      "extraction": "official-skin-config",
+      "source": "https://steambrew.app/api/v2",
+      "rootColorSource": {
+        "url": "https://raw.githubusercontent.com/Fisnetia/lumina/3c78157b906737be5046a9f4b0cb5868b148f63d/css/root-colors.css",
+        "sha256": "6828f164fd253c05727b6c6387455f9e05a3e86f613a31be95c786862c3d0459"
+      },
+      "extracted": 59
     },
     {
       "id": "plugin-SaiyajinK-Easy-Restart-Reload-for-Steam",
@@ -428,14 +462,14 @@
       "kind": "plugin",
       "name": "RSS feed in whats new",
       "repository": "diemonic1/RSS-feed-in-whats-new",
-      "revision": "dbce337c1e847021d8007f11d385254526e96766",
+      "revision": "e290bc5dd01d59cb2014db2274f9359f7609cd38",
       "extraction": "manifest-and-static-ui",
       "archive": {
-        "url": "https://codeload.github.com/diemonic1/RSS-feed-in-whats-new/zip/dbce337c1e847021d8007f11d385254526e96766",
-        "sha256": "dd241d90d7231370f9c48bed7dea8687a2b6d0a36d88ef5424c8f376cc7fe15a",
+        "url": "https://codeload.github.com/diemonic1/RSS-feed-in-whats-new/zip/e290bc5dd01d59cb2014db2274f9359f7609cd38",
+        "sha256": "1e837d42cdb2f66a4cb46626ece96e85a23c06a0e4e97133c6c085b63a0f7c69",
         "localeFiles": []
       },
-      "extracted": 15
+      "extracted": 16
     },
     {
       "id": "plugin-Inceptofn-Steam-GameRenamer-Plugin",
@@ -613,14 +647,14 @@
       "kind": "plugin",
       "name": "HLTB for Steam",
       "repository": "jcdoll/hltb-millennium-plugin",
-      "revision": "7decc0a06bb26b365a779c9d1a85195834c940e1",
+      "revision": "845f1e91425978208b6570b29c314873db05e636",
       "extraction": "manifest-and-static-ui",
       "archive": {
-        "url": "https://codeload.github.com/jcdoll/hltb-millennium-plugin/zip/7decc0a06bb26b365a779c9d1a85195834c940e1",
-        "sha256": "0edd1bf068315df95d15ff280ed83fccd5c36a367b19f92e8057031f0beddc17",
+        "url": "https://codeload.github.com/jcdoll/hltb-millennium-plugin/zip/845f1e91425978208b6570b29c314873db05e636",
+        "sha256": "4ec1d9a932b97adce7bb0a164a9dbb2901ef978df9cada7c5c462e19a7ad1265",
         "localeFiles": []
       },
-      "extracted": 27
+      "extracted": 28
     },
     {
       "id": "plugin-TOR968-leetify-extension",
@@ -825,14 +859,14 @@
       "kind": "plugin",
       "name": "Easy SteamGrid",
       "repository": "luthor112/steam-easygrid",
-      "revision": "3be3c47ec244d722393be79a6868c35688672c22",
+      "revision": "0f4acb60b674f571608fee971e5c58b5fd0f1cc5",
       "extraction": "manifest-and-static-ui",
       "archive": {
-        "url": "https://codeload.github.com/luthor112/steam-easygrid/zip/3be3c47ec244d722393be79a6868c35688672c22",
-        "sha256": "201e0a25cd190ad8774f8f8f476f4277ae51d2570dc1162d06f1d9b0467c3036",
+        "url": "https://codeload.github.com/luthor112/steam-easygrid/zip/0f4acb60b674f571608fee971e5c58b5fd0f1cc5",
+        "sha256": "e9cb9a8ea0bae73e3e4f2bef4bb19541511726ad8221e0084eb9cc690f03e479",
         "localeFiles": []
       },
-      "extracted": 71
+      "extracted": 104
     },
     {
       "id": "plugin-BlafKing-steam-global-launch-options",
@@ -934,8 +968,8 @@
     }
   ],
   "counts": {
-    "themes": 36,
+    "themes": 39,
     "plugins": 37,
-    "extracted": 2541
+    "extracted": 2721
   }
 }

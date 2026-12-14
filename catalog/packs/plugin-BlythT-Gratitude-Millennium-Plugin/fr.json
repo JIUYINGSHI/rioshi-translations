@@ -1,26 +1,4 @@
 {
-  "Allow": "Autoriser",
-  "Cancel": "Annuler",
-  "Clear Scraped Caches": "Effacer les caches grattés",
-  "Deny": "Refuser",
-  "Display Name": "Nom d'affichage",
-  "Fetch Friends": "Aller chercher des amis",
-  "Game": "Jeu",
-  "Gift History": "Histoire des cadeaux",
-  "Gift History not initialized! Please visit the Store page and come back.": "L'historique des cadeaux n'est pas initialisé ! Veuillez visiter la page du magasin et revenir.",
-  "Gifted": "Doué",
-  "Gifted By": "Offert par",
-  "Gifted On": "Offert le",
   "Gratitude": "Gratitude",
-  "Gratitude - Gifted Games Reminder": "Gratitude - Rappel des jeux surdoués",
-  "Manual giver entry": "Saisie manuelle du donneur",
-  "Missing something?": "Il manque quelque chose ?",
-  "Newly gifted games might not be detected: try visiting the store or restarting steam before checking your library": "Les jeux nouvellement offerts peuvent ne pas être détectés : essayez de visiter le magasin ou de redémarrer Steam avant de vérifier votre bibliothèque.",
-  "Notes": "Remarques",
-  "Scraped Caches": "Caches grattés",
-  "Show Steam links": "Afficher les liens Steam",
-  "Show and edit profile links and IDs.": "Afficher et modifier les liens et les identifiants de profil.",
-  "Steam Profile URL / ID": "URL/ID du profil Steam",
-  "This plugin needs to store your Steam license history (acquisition dates and sources) and friends list locally to function. Your data never leaves your computer.": "Ce plugin doit stocker localement votre historique de licence Steam (dates d'acquisition et sources) et votre liste d'amis pour fonctionner. Vos données ne quittent jamais votre ordinateur.",
-  "Your Data": "Vos données"
+  "Gratitude - Gifted Games Reminder": "Gratitude - Rappel des jeux surdoués"
 }

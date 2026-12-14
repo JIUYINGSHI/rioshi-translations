@@ -1,4 +1,7 @@
 {
   "Display the Steam download status on the Windows taskbar": "Display the Steam download status on the Windows taskbar",
-  "Taskbar Download progress": "Taskbar Download progress"
+  "May solve download completion detection problems": "May solve download completion detection problems",
+  "Taskbar Download progress": "Taskbar Download progress",
+  "This should not happen...": "This should not happen...",
+  "Treat missing downloads as completed": "Treat missing downloads as completed"
 }

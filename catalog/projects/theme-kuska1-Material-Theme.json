@@ -3,7 +3,7 @@
   "kind": "theme",
   "name": "Material",
   "repository": "kuska1/Material-Theme",
-  "revision": "a5b21f41b207464478a5462dcc23a1fe7a900b54",
+  "revision": "345ea6e02fdec5d0f08c6481a6c12a288ab31a56",
   "texts": [
     " - Show Balance in menu after Hover?",
     " - Show Balance near name after hover?",
@@ -202,7 +202,7 @@
   "extraction": "official-skin-config",
   "source": "https://steambrew.app/api/v2",
   "rootColorSource": {
-    "url": "https://raw.githubusercontent.com/kuska1/Material-Theme/a5b21f41b207464478a5462dcc23a1fe7a900b54/css/main/root-colors.css",
+    "url": "https://raw.githubusercontent.com/kuska1/Material-Theme/345ea6e02fdec5d0f08c6481a6c12a288ab31a56/css/main/root-colors.css",
     "sha256": "3e25d02e057a2faeac241f1897658ff31030abd5d90fcf2f226db2efb4ef1916"
   }
 }

@@ -1,26 +1,4 @@
 {
-  "Allow": "Permitir",
-  "Cancel": "Cancelar",
-  "Clear Scraped Caches": "Borrar cachés raspados",
-  "Deny": "Negar",
-  "Display Name": "Nombre para mostrar",
-  "Fetch Friends": "buscar amigos",
-  "Game": "游戏",
-  "Gift History": "Historial de regalos",
-  "Gift History not initialized! Please visit the Store page and come back.": "¡Historial de regalos no inicializado! Visita la página de la Tienda y regresa.",
-  "Gifted": "superdotado",
-  "Gifted By": "Dotado por",
-  "Gifted On": "Dotado en",
   "Gratitude": "Gratitud",
-  "Gratitude - Gifted Games Reminder": "Gratitud - Recordatorio de juegos para superdotados",
-  "Manual giver entry": "Entrada manual del donante",
-  "Missing something?": "¿Te falta algo?",
-  "Newly gifted games might not be detected: try visiting the store or restarting steam before checking your library": "Es posible que no se detecten los juegos recién regalados: intenta visitar la tienda o reiniciar Steam antes de consultar tu biblioteca.",
-  "Notes": "Notas",
-  "Scraped Caches": "Cachés raspados",
-  "Show Steam links": "Mostrar enlaces de Steam",
-  "Show and edit profile links and IDs.": "Mostrar y editar enlaces e ID de perfil.",
-  "Steam Profile URL / ID": "URL/ID del perfil de Steam",
-  "This plugin needs to store your Steam license history (acquisition dates and sources) and friends list locally to function. Your data never leaves your computer.": "Este complemento necesita almacenar su historial de licencias de Steam (fechas y fuentes de adquisición) y su lista de amigos localmente para funcionar. Tus datos nunca salen de tu computadora.",
-  "Your Data": "Tus datos"
+  "Gratitude - Gifted Games Reminder": "Gratitud - Recordatorio de juegos para superdotados"
 }

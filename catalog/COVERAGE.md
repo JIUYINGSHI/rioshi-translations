@@ -1,6 +1,6 @@
 # Millennium catalog translation coverage
 
-Official inventory fetched: 2026-12-07T11:00:18.940Z
+Official inventory fetched: 2026-12-14T16:53:59.408Z
 
 Themes: 39; plugins: 37.
 
@@ -13,13 +13,13 @@ Coverage counts refer to statically extracted display texts, not a claim that ev
 | [Dota 2 Stats](https://github.com/BambooFury/Dota-Stats) | plugin | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
 | [Global Launch Options](https://github.com/BlafKing/steam-global-launch-options) | plugin | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
 | [Proton Universal Prefix](https://github.com/BlafKing/steam-proton-universal) | plugin | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Gratitude - Gifted Games Reminder](https://github.com/BlythT/Gratitude-Millennium-Plugin) | plugin | 32 | 24 | 24 | 24 | 24 | 24 | 24 |
+| [Gratitude - Gifted Games Reminder](https://github.com/BlythT/Gratitude-Millennium-Plugin) | plugin | 3 | 2 | 2 | 2 | 2 | 2 | 2 |
 | [Extendium](https://github.com/BossSloth/Extendium) | plugin | 67 | 67 | 67 | 67 | 67 | 67 | 67 |
 | [Achievement Groups](https://github.com/BossSloth/SteamHunter-plugin) | plugin | 36 | 36 | 36 | 36 | 36 | 36 | 36 |
 | [Game Renamer](https://github.com/Inceptofn/Steam-GameRenamer-Plugin) | plugin | 12 | 12 | 12 | 12 | 12 | 12 | 12 |
 | [CSWatch Plugin](https://github.com/Leon135/cswatch-plugin) | plugin | 2 | 2 | 2 | 2 | 2 | 2 | 2 |
 | [Easy Restart / Reload for Steam](https://github.com/SaiyajinK/Easy-Restart-Reload-for-Steam) | plugin | 19 | 19 | 19 | 19 | 19 | 19 | 19 |
-| [Sortium](https://github.com/SalvadorCorreia/Sortium) | plugin | 26 | 22 | 22 | 22 | 22 | 22 | 22 |
+| [Sortium](https://github.com/SalvadorCorreia/Sortium) | plugin | 29 | 22 | 22 | 22 | 22 | 22 | 22 |
 | [CS2 Profile Stats](https://github.com/Shightrox/millennium-cs2-profile-stats) | plugin | 23 | 23 | 23 | 23 | 23 | 23 | 23 |
 | [CSStats.gg Extension](https://github.com/TOR968/csstats-extension) | plugin | 6 | 6 | 6 | 6 | 6 | 6 | 6 |
 | [Leetify Extension](https://github.com/TOR968/leetify-extension) | plugin | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
@@ -30,12 +30,12 @@ Coverage counts refer to statically extracted display texts, not a claim that ev
 | [HLTB for Steam](https://github.com/jcdoll/hltb-millennium-plugin) | plugin | 28 | 27 | 27 | 27 | 27 | 27 | 27 |
 | [Fullscreen Notifications Fix](https://github.com/k0d13/steam-fullscreen-notifications-fix) | plugin | 2 | 2 | 2 | 2 | 2 | 2 | 2 |
 | [Non-Steam Playtimes](https://github.com/k0d13/steam-non-steam-playtimes) | plugin | 6 | 6 | 6 | 6 | 6 | 6 | 6 |
-| [Size on Disk](https://github.com/k0d13/steam-size-on-disk) | plugin | 7 | 7 | 7 | 7 | 7 | 7 | 7 |
+| [Size on Disk](https://github.com/k0d13/steam-size-on-disk) | plugin | 12 | 8 | 8 | 8 | 8 | 8 | 8 |
 | [Collections+](https://github.com/luthor112/steam-collections-plus) | plugin | 49 | 49 | 49 | 49 | 49 | 49 | 49 |
 | [Easy SteamGrid](https://github.com/luthor112/steam-easygrid) | plugin | 104 | 74 | 74 | 74 | 74 | 74 | 74 |
 | [Steam Librarian](https://github.com/luthor112/steam-librarian) | plugin | 44 | 44 | 44 | 44 | 44 | 44 | 44 |
 | [Custom Logo Position](https://github.com/luthor112/steam-logo-pos) | plugin | 10 | 10 | 10 | 10 | 10 | 10 | 10 |
-| [Taskbar Download progress](https://github.com/luthor112/steam-taskbar-progress) | plugin | 2 | 2 | 2 | 2 | 2 | 2 | 2 |
+| [Taskbar Download progress](https://github.com/luthor112/steam-taskbar-progress) | plugin | 5 | 3 | 3 | 3 | 3 | 3 | 3 |
 | [ProtonDB Status](https://github.com/nyakuoff/protondb-badge) | plugin | 3 | 3 | 3 | 3 | 3 | 3 | 3 |
 | [Microsoft Office 2007 Styled Theme plugin](https://github.com/ricewind012/aerothemesteam) | plugin | 18 | 18 | 18 | 18 | 18 | 18 | 18 |
 | [Browser History](https://github.com/ricewind012/steam-browser-history) | plugin | 3 | 3 | 3 | 3 | 3 | 3 | 3 |
@@ -62,7 +62,7 @@ Coverage counts refer to statically extracted display texts, not a claim that ev
 | [steam-rice](https://github.com/Plyxen/steam-rice) | theme | 62 | 16 | 16 | 16 | 16 | 16 | 16 |
 | [Metro by Rose](https://github.com/RoseTheFlower/MetroSteam) | theme | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | [Lain](https://github.com/SUmmerLunchhh/Lain_Steam_Theme) | theme | 10 | 3 | 3 | 3 | 3 | 3 | 3 |
-| [Minimal Dark](https://github.com/SaiyajinK/Minimal-Dark-for-Steam) | theme | 488 | 465 | 465 | 465 | 465 | 465 | 465 |
+| [Minimal Dark](https://github.com/SaiyajinK/Minimal-Dark-for-Steam) | theme | 497 | 465 | 465 | 465 | 465 | 465 | 465 |
 | [Aero XP](https://github.com/Sennanon87/AeroXP) | theme | 68 | 68 | 68 | 68 | 68 | 68 | 68 |
 | [SpaceTheme for Steam](https://github.com/SpaceTheme/Steam) | theme | 154 | 142 | 142 | 142 | 142 | 142 | 142 |
 | [Glass Dusk](https://github.com/Yareli0i/glass-dusk) | theme | 135 | 75 | 75 | 75 | 75 | 75 | 75 |
@@ -87,10 +87,10 @@ Coverage counts refer to statically extracted display texts, not a claim that ev
 
 ## Per-language totals
 
-- en: 2440/2440, 0 missing; 0 machine draft entries.
-- zh-CN: 1767/2440, 673 missing; 1739 machine draft entries.
-- es: 1774/2440, 666 missing; 1752 machine draft entries.
-- fr: 1767/2440, 673 missing; 1794 machine draft entries.
-- de: 1767/2440, 673 missing; 1793 machine draft entries.
-- pt-BR: 1767/2440, 673 missing; 1794 machine draft entries.
-- ja: 1767/2440, 673 missing; 1789 machine draft entries.
+- en: 2431/2431, 0 missing; 0 machine draft entries.
+- zh-CN: 1747/2431, 684 missing; 1739 machine draft entries.
+- es: 1754/2431, 677 missing; 1752 machine draft entries.
+- fr: 1747/2431, 684 missing; 1794 machine draft entries.
+- de: 1747/2431, 684 missing; 1793 machine draft entries.
+- pt-BR: 1747/2431, 684 missing; 1794 machine draft entries.
+- ja: 1747/2431, 684 missing; 1789 machine draft entries.

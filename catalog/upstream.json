@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T11:00:18.940Z",
+  "fetchedAt": "2026-12-14T16:53:59.408Z",
   "sources": {
     "themes": "https://steambrew.app/api/v2",
     "plugins": "https://steambrew.app/api/v1/plugins/"
@@ -70,10 +70,10 @@
       "kind": "theme",
       "name": "Minimal Dark",
       "repository": "SaiyajinK/Minimal-Dark-for-Steam",
-      "revision": "4d6505bfc6cbde745f061f980c814d05879d758d",
+      "revision": "46e0d0772a6d8639b39b66331703a2c93d30c318",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
-      "extracted": 488
+      "extracted": 497
     },
     {
       "id": "theme-shdwmtr-simply-dark",
@@ -94,7 +94,7 @@
       "kind": "theme",
       "name": "TsukushiAria",
       "repository": "1739321142/TsukushiAria-theme",
-      "revision": "9910933b9fd38fb700fd7d08e111d83245e3e61b",
+      "revision": "19d4a7061e53dc2db2d2f20d5207b199023433ca",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "extracted": 1
@@ -162,11 +162,11 @@
       "kind": "theme",
       "name": "Material",
       "repository": "kuska1/Material-Theme",
-      "revision": "a5b21f41b207464478a5462dcc23a1fe7a900b54",
+      "revision": "345ea6e02fdec5d0f08c6481a6c12a288ab31a56",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "rootColorSource": {
-        "url": "https://raw.githubusercontent.com/kuska1/Material-Theme/a5b21f41b207464478a5462dcc23a1fe7a900b54/css/main/root-colors.css",
+        "url": "https://raw.githubusercontent.com/kuska1/Material-Theme/345ea6e02fdec5d0f08c6481a6c12a288ab31a56/css/main/root-colors.css",
         "sha256": "3e25d02e057a2faeac241f1897658ff31030abd5d90fcf2f226db2efb4ef1916"
       },
       "extracted": 192
@@ -196,11 +196,11 @@
       "kind": "theme",
       "name": "Zehn",
       "repository": "yurisuika/Zehn",
-      "revision": "0d73ec7eb25ad95e64ffa7b2f1f530960e93b3be",
+      "revision": "a997741f60fec33ff83a6f1f2920cc0e3320619f",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "rootColorSource": {
-        "url": "https://raw.githubusercontent.com/yurisuika/Zehn/0d73ec7eb25ad95e64ffa7b2f1f530960e93b3be/option/colors.css",
+        "url": "https://raw.githubusercontent.com/yurisuika/Zehn/a997741f60fec33ff83a6f1f2920cc0e3320619f/option/colors.css",
         "sha256": "f8aac85563d6127e11875289d5a2f7efae662eac4bd4ce6a1c529df0645fc105"
       },
       "extracted": 89
@@ -230,7 +230,7 @@
       "kind": "theme",
       "name": "Windows 95",
       "repository": "ricewind012/win95-themes",
-      "revision": "c8a51414270c25af027c3d75ddd2f24afdbf8a9f",
+      "revision": "10f7de080b7b25d48f1d7f3e7c80ea10766aca46",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "extracted": 10
@@ -288,11 +288,11 @@
       "kind": "theme",
       "name": "Glass Dusk",
       "repository": "Yareli0i/glass-dusk",
-      "revision": "290f77a187e0ab0dd0b3dec8a2e8e056c5d9e38b",
+      "revision": "ed28a88f46af79e604451977fed307a8523a2105",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "rootColorSource": {
-        "url": "https://raw.githubusercontent.com/Yareli0i/glass-dusk/290f77a187e0ab0dd0b3dec8a2e8e056c5d9e38b/css/root.css",
+        "url": "https://raw.githubusercontent.com/Yareli0i/glass-dusk/ed28a88f46af79e604451977fed307a8523a2105/css/root.css",
         "sha256": "ad2c4f48b1c934c87d862be6cb3f41469b009393eaaf7e7e5df1364cb7eea406"
       },
       "extracted": 135
@@ -316,7 +316,7 @@
       "kind": "theme",
       "name": "Steam Enhanced",
       "repository": "NVHT/Steam-Enhanced",
-      "revision": "eff8209dd0590d22350e79a241787e630a3f850c",
+      "revision": "80ff0ddb8c6dc375fdd24a0f70970d268609fedc",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "extracted": 1
@@ -326,7 +326,7 @@
       "kind": "theme",
       "name": "Threshold-Miku-Light",
       "repository": "yingzeliangzi/Threshold-Miku-Light",
-      "revision": "d47a44d922e5fd4a751238de04813a8bb637ed11",
+      "revision": "9a9022e88b97d349229e252236a6294c2c4c4f17",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "extracted": 1
@@ -424,7 +424,7 @@
       "kind": "theme",
       "name": "STEAM OLED",
       "repository": "FalconFo/steam-oled",
-      "revision": "1b92c101539dbe150f2134d09c2f1f439a40368e",
+      "revision": "b799fbd8bed926cdd07eeee4b3eeee8795bfd0fd",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "extracted": 1
@@ -434,11 +434,11 @@
       "kind": "theme",
       "name": "Lumina",
       "repository": "Fisnetia/lumina",
-      "revision": "3c78157b906737be5046a9f4b0cb5868b148f63d",
+      "revision": "b5a1daa2dc7d877c6b236af46270a7121371a013",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "rootColorSource": {
-        "url": "https://raw.githubusercontent.com/Fisnetia/lumina/3c78157b906737be5046a9f4b0cb5868b148f63d/css/root-colors.css",
+        "url": "https://raw.githubusercontent.com/Fisnetia/lumina/b5a1daa2dc7d877c6b236af46270a7121371a013/css/root-colors.css",
         "sha256": "6828f164fd253c05727b6c6387455f9e05a3e86f613a31be95c786862c3d0459"
       },
       "extracted": 59
@@ -633,14 +633,14 @@
       "kind": "plugin",
       "name": "Gratitude - Gifted Games Reminder",
       "repository": "BlythT/Gratitude-Millennium-Plugin",
-      "revision": "d5704cd3a94642f67c29bd4ed4b19d6da4b02290",
+      "revision": "7247bdd57fae688decfcc7ce0b0a57a5fc8a13dd",
       "extraction": "manifest-and-static-ui",
       "archive": {
-        "url": "https://codeload.github.com/BlythT/Gratitude-Millennium-Plugin/zip/d5704cd3a94642f67c29bd4ed4b19d6da4b02290",
-        "sha256": "77170d63f15a4c71793cbf13ddf45c920a4f0543df0605b1470dab7c2b1c40db",
+        "url": "https://codeload.github.com/BlythT/Gratitude-Millennium-Plugin/zip/7247bdd57fae688decfcc7ce0b0a57a5fc8a13dd",
+        "sha256": "6256059ae0540cc543cf90f6b726dbddcfc8f127546e9e3422ab1ec8c7647ea0",
         "localeFiles": []
       },
-      "extracted": 32
+      "extracted": 3
     },
     {
       "id": "plugin-jcdoll-hltb-millennium-plugin",
@@ -787,28 +787,28 @@
       "kind": "plugin",
       "name": "Size on Disk",
       "repository": "k0d13/steam-size-on-disk",
-      "revision": "600e00f66bf2dc84093c7af47624e563b177c827",
+      "revision": "9e57508d7fdb39a3deb21dca050d71d4fb4595a7",
       "extraction": "manifest-and-static-ui",
       "archive": {
-        "url": "https://codeload.github.com/k0d13/steam-size-on-disk/zip/600e00f66bf2dc84093c7af47624e563b177c827",
-        "sha256": "e3a4ffba678a2cdd4be4913e44d6f489b20bce75bb58134cdb798de18f9376d8",
+        "url": "https://codeload.github.com/k0d13/steam-size-on-disk/zip/9e57508d7fdb39a3deb21dca050d71d4fb4595a7",
+        "sha256": "95f5161fa6e4cc14760c1bcfec80483a1f5be7b894b2771597d8f478ce50dc5a",
         "localeFiles": []
       },
-      "extracted": 7
+      "extracted": 12
     },
     {
       "id": "plugin-SalvadorCorreia-Sortium",
       "kind": "plugin",
       "name": "Sortium",
       "repository": "SalvadorCorreia/Sortium",
-      "revision": "bca6204514f25f3ced64ab146beb9f53aa4c66b1",
+      "revision": "85ada517e43fb4e597cf7852ef7e3201dbf28a9a",
       "extraction": "manifest-and-static-ui",
       "archive": {
-        "url": "https://codeload.github.com/SalvadorCorreia/Sortium/zip/bca6204514f25f3ced64ab146beb9f53aa4c66b1",
-        "sha256": "d93465260135d6de1b5033ce83f28fadcbbe8aa8cdae751d86adc7c80416cd55",
+        "url": "https://codeload.github.com/SalvadorCorreia/Sortium/zip/85ada517e43fb4e597cf7852ef7e3201dbf28a9a",
+        "sha256": "6d7ce688692ec15fc7a7143b3932087444191097b1776c42b3b9baa1d4210aeb",
         "localeFiles": []
       },
-      "extracted": 26
+      "extracted": 29
     },
     {
       "id": "plugin-ricewind012-steam-browser-history",
@@ -943,14 +943,14 @@
       "kind": "plugin",
       "name": "Taskbar Download progress",
       "repository": "luthor112/steam-taskbar-progress",
-      "revision": "56678fd10dba9826d34fcf8e6630fe1c099360e1",
+      "revision": "e531fe04b56c3c491fa6209bca6c090961aab977",
       "extraction": "manifest-and-static-ui",
       "archive": {
-        "url": "https://codeload.github.com/luthor112/steam-taskbar-progress/zip/56678fd10dba9826d34fcf8e6630fe1c099360e1",
-        "sha256": "8a76d8892d0c346988c8dda33706353983186f582b3a8562959ee95698f65170",
+        "url": "https://codeload.github.com/luthor112/steam-taskbar-progress/zip/e531fe04b56c3c491fa6209bca6c090961aab977",
+        "sha256": "ee98c69b0ff682c10334336763df37b44ba1b07c800f7b2ee0d924a31561a6de",
         "localeFiles": []
       },
-      "extracted": 2
+      "extracted": 5
     },
     {
       "id": "plugin-veygax-valve-internal-enabler",
@@ -970,6 +970,6 @@
   "counts": {
     "themes": 39,
     "plugins": 37,
-    "extracted": 2721
+    "extracted": 2712
   }
 }

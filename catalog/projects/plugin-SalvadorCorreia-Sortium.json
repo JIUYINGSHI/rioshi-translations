@@ -3,7 +3,7 @@
   "kind": "plugin",
   "name": "Sortium",
   "repository": "SalvadorCorreia/Sortium",
-  "revision": "bca6204514f25f3ced64ab146beb9f53aa4c66b1",
+  "revision": "85ada517e43fb4e597cf7852ef7e3201dbf28a9a",
   "texts": [
     "Advanced & Debugging",
     "Advanced library sorting for the Steam client based on global completion metrics.",
@@ -22,11 +22,14 @@
     "Hard Cache Expiration (Days)",
     "Last Used Metric",
     "Loading Sortium Configuration...",
-    "No streams enabled",
+    "No external streams enabled",
+    "Per-Collection Sort",
     "Print debug information to the Millennium developer console.",
     "Pushes all cached games into the background fetch queue immediately.",
+    "Remember each collection's sort option and direction independently instead of sharing one global sort.",
     "Select which data sources and specific metrics to display in your sorting menu.",
     "Soft Cache Expiration (Days)",
+    "Sorting Behavior",
     "Sortium",
     "Sync failed",
     "✓ All games up to date",
@@ -35,8 +38,8 @@
   "native": {},
   "extraction": "manifest-and-static-ui",
   "archive": {
-    "url": "https://codeload.github.com/SalvadorCorreia/Sortium/zip/bca6204514f25f3ced64ab146beb9f53aa4c66b1",
-    "sha256": "d93465260135d6de1b5033ce83f28fadcbbe8aa8cdae751d86adc7c80416cd55",
+    "url": "https://codeload.github.com/SalvadorCorreia/Sortium/zip/85ada517e43fb4e597cf7852ef7e3201dbf28a9a",
+    "sha256": "6d7ce688692ec15fc7a7143b3932087444191097b1776c42b3b9baa1d4210aeb",
     "localeFiles": []
   }
 }

@@ -3,7 +3,12 @@
   "Folder": "Folder",
   "Installed Files": "Installed Files",
   "Instantly see the size of a game on disk.": "Instantly see the size of a game on disk.",
+  "Instead of its Installed Files properties": "Instead of its Installed Files properties",
+  "Made by one person in their spare time. If it saves you digging through Properties, a coffee keeps it going.": "Made by one person in their spare time. If it saves you digging through Properties, a coffee keeps it going.",
+  "Open the game's folder on click": "Open the game's folder on click",
+  "Options": "Options",
   "Select Installed Files Folder": "Select Installed Files Folder",
   "Set the folder this app is installed in, so its size on disk can be calculated. Clear it to stop showing a size for this app entirely.": "Set the folder this app is installed in, so its size on disk can be calculated. Clear it to stop showing a size for this app entirely.",
-  "Size on Disk": "Size on Disk"
+  "Size on Disk": "Size on Disk",
+  "Support on Ko-fi": "Support on Ko-fi"
 }

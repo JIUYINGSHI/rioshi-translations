@@ -3,16 +3,19 @@
   "kind": "plugin",
   "name": "Taskbar Download progress",
   "repository": "luthor112/steam-taskbar-progress",
-  "revision": "56678fd10dba9826d34fcf8e6630fe1c099360e1",
+  "revision": "e531fe04b56c3c491fa6209bca6c090961aab977",
   "texts": [
     "Display the Steam download status on the Windows taskbar",
-    "Taskbar Download progress"
+    "May solve download completion detection problems",
+    "Taskbar Download progress",
+    "This should not happen...",
+    "Treat missing downloads as completed"
   ],
   "native": {},
   "extraction": "manifest-and-static-ui",
   "archive": {
-    "url": "https://codeload.github.com/luthor112/steam-taskbar-progress/zip/56678fd10dba9826d34fcf8e6630fe1c099360e1",
-    "sha256": "8a76d8892d0c346988c8dda33706353983186f582b3a8562959ee95698f65170",
+    "url": "https://codeload.github.com/luthor112/steam-taskbar-progress/zip/e531fe04b56c3c491fa6209bca6c090961aab977",
+    "sha256": "ee98c69b0ff682c10334336763df37b44ba1b07c800f7b2ee0d924a31561a6de",
     "localeFiles": []
   }
 }

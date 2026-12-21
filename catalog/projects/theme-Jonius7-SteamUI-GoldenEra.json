@@ -3,7 +3,7 @@
   "kind": "theme",
   "name": "SteamUI-GoldenEra",
   "repository": "Jonius7/SteamUI-GoldenEra",
-  "revision": "7a452d3d66dd7b3b71f6af2914aacf5f48d3fd43",
+  "revision": "257ea45053b386397e482284b38c268fd61b73ce",
   "texts": [
     "<None>",
     "A fully color-customizable Steam theme with flexible layout options inspired by the classic Steam look.",
@@ -56,7 +56,7 @@
   "extraction": "official-skin-config",
   "source": "https://steambrew.app/api/v2",
   "rootColorSource": {
-    "url": "https://raw.githubusercontent.com/Jonius7/SteamUI-GoldenEra/7a452d3d66dd7b3b71f6af2914aacf5f48d3fd43/colors.css",
+    "url": "https://raw.githubusercontent.com/Jonius7/SteamUI-GoldenEra/257ea45053b386397e482284b38c268fd61b73ce/colors.css",
     "sha256": "064ac5fdf6ec4735a14b824c2c4b5598fff9b0feba318a008df90796a2558e30"
   }
 }

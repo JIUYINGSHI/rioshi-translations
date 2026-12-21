@@ -1,0 +1,18 @@
+{
+  "id": "plugin-UnculturedHack-steam-launch-args-shortcut",
+  "kind": "plugin",
+  "name": "Launch Options Shortcut",
+  "repository": "UnculturedHack/steam-launch-args-shortcut",
+  "revision": "0212a8fc05fd6f8dfe831afb4623613bbf477915",
+  "texts": [
+    "Launch Options Shortcut",
+    "Makes a game's launch options more accessible by adding a shortcut on each game's library page."
+  ],
+  "native": {},
+  "extraction": "manifest-and-static-ui",
+  "archive": {
+    "url": "https://codeload.github.com/UnculturedHack/steam-launch-args-shortcut/zip/0212a8fc05fd6f8dfe831afb4623613bbf477915",
+    "sha256": "36fc668929ef51f2018b1be389066228470a115d6423bbe459ef06d8e367efce",
+    "localeFiles": []
+  }
+}

@@ -3,7 +3,7 @@
   "kind": "theme",
   "name": "Neon in the woods",
   "repository": "NotKuromi/NeonInTheWoods",
-  "revision": "00769992cbeed35c5790777b71404320778b3ccb",
+  "revision": "a97cc2f17203d8f41b4e64c32a0aa64307881500",
   "texts": [
     "Theme with a liquid simulation based on GLSL"
   ],

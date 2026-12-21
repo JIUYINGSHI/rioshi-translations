@@ -1,6 +1,9 @@
 {
+  "Acrylic": "Acrílico",
   "Corner Radius": "Raio de canto",
   "General": "Geral",
+  "Glass": "Vidro",
+  "Native": "Nativo",
   "Set the corner radius size for UI elements": "Defina o tamanho do raio do canto para elementos da IU",
   "Style": "Estilo",
   "Switch between dark and light theme": "Alternar entre tema claro e escuro",

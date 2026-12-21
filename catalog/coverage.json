@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-14T16:54:09.192Z",
-  "catalogDate": "2026-12-14T16:53:59.408Z",
+  "generatedAt": "2026-12-21T08:26:27.069Z",
+  "catalogDate": "2026-12-21T08:26:19.182Z",
   "counts": {
-    "themes": 39,
-    "plugins": 37,
-    "extracted": 2712
+    "themes": 40,
+    "plugins": 38,
+    "extracted": 2786
   },
   "extractionLimitations": [
     "Static display text only; dynamic strings need runtime inspection.",
@@ -13,15 +13,15 @@
   ],
   "languages": {
     "en": {
-      "extracted": 2431,
-      "translated": 2431,
+      "extracted": 2480,
+      "translated": 2480,
       "missing": [],
       "machineDrafts": 0,
       "nativeEntries": 0
     },
     "zh-CN": {
-      "extracted": 2431,
-      "translated": 1747,
+      "extracted": 2480,
+      "translated": 1741,
       "missing": [
         "Creates a unified Proton Windows prefix across all Steam games using symlinks.",
         "Path to your universal Proton Windows prefix (e.g., /home/user/ProtonPrefix). Leave empty to disable.",
@@ -35,6 +35,8 @@
         "Sync failed",
         "✓ All games up to date",
         "✓ Complete: All games up to date",
+        "Launch Options Shortcut",
+        "Makes a game's launch options more accessible by adding a shortcut on each game's library page.",
         "English (kotaku) - https://kotaku.com/rss",
         "Changing position reloads the open Store game page. Other changes apply on the next page load.",
         "Instead of its Installed Files properties",
@@ -80,6 +82,7 @@
         "Include menus",
         "Include notifications",
         "Include overlay (and its windows)",
+        "Modify how Steam displays windows",
         "12-hour",
         "24-hour",
         "A PlayStation 5 shell for the Steam desktop client: PS5 Home Screen with your real games, Game Library, Control Center, PS5 game pages, a PS Store look for the store and wishlist, glass menus and smooth motion — every Steam function kept. Not affiliated with Sony Interactive Entertainment.",
@@ -226,6 +229,7 @@
         "Web pages",
         "What shows behind the glass. Acrylic needs the Lumina Extended plugin.",
         "Where the Store / Library / Community capsule sits; Left and Right use a second row.",
+        "The green look of old Steam on today's Steam client. Based on OldSteam by MapleAtMorning.",
         "The Steam you always wanted.",
         "Theme with a liquid simulation based on GLSL",
         "A moving background behind the blades, in the desktop client and Big Picture, rebuilt from the original dashboard's own animation. Works with both Light and Dark.",
@@ -307,6 +311,7 @@
         "Fine grain over the wallpaper.",
         "Garuda",
         "Gentoo",
+        "Grey as the theme is made, or tinted with the two colours under Colors. The steam-rice window (rice bowl button, top bar) has the same choice, plus matugen, and wins when set there.",
         "Heavy",
         "Hide What's New",
         "Hide megaphone and Big Picture buttons",
@@ -339,10 +344,12 @@
         "openSUSE",
         "store library community, instead of STORE LIBRARY COMMUNITY. They stay where Steam has them either way.",
         "A Serial Experiments Lain themed Steam client skin. Based on blueArchiveSteamSkin.",
+        "CRT hum, hover and click feedback, plus the navigation sounds and startup chime. Turn off for silence — the profile music has its own switch.",
         "Effects",
         "Off / Subtle / Full. Subtle adds a light CRT texture plus text-decode on hover; Full adds heavier scanlines, a fast refresh band, the occasional signal jolt and drawing menu borders. Pick Subtle if you are unsure.",
+        "Play Bôa - Duvet (the full track, once) when you open your Steam profile. Independent of the other sound effects.",
+        "Profile music (Duvet)",
         "Sound (hum / hover / click)",
-        "Synthesised CRT hum and UI clicks, generated with WebAudio - no audio files involved. Starts after your first click. Turn off if you want silence.",
         "# Plugin options (2)",
         "> Adds an icon to the left of the categories in the contact list.\n\n- No : Without icons.\n- Yes : With icons.",
         "> Allows settings tabs to be displayed vertically or horizontally.\n\n- Vertical : Default layout.\n- Horizontal : Horizontal layout for Millennium tabs only.\n- Horizontal (alt) : Horizontal layout for all skin tabs.",
@@ -352,6 +359,7 @@
         "> Choose whether to enable a blurred glow effect behind game capsules when hovering over them.\n\n- No : Use Steam's default capsule appearance.\n- Yes : Display a blurred glow based on the game's cover art.",
         "> Enabling this option hides the gift card section on the WebKit homepage.\n\n- No : Show the gift card section.\n- Yes : Hide the gift card section.",
         "> Restore the HLTB plugin interface to its default size.\n\n- No : Minimal size.\n- Yes : Vanilla size.",
+        "> Show total playtime and playtime over the last two weeks for non-Steam games in Recent Games.\n\n- No : Use Steam's default display.\n- Yes : Show playtime on the game card and in its hover popup.",
         "Achievement Manager sidebar view :",
         "Alternative view :",
         "Capsule glow :",
@@ -366,15 +374,18 @@
         "Library options (18)",
         "Minimal size",
         "No indicator",
+        "Non-Steam game playtime :",
         "Settings tabs layout :",
         "Sidebar options (16)",
         "Small buttons",
         "Vanilla size",
-        "Various options (12)",
+        "Various options (13)",
         "Vertical",
         "Webkit options (15)",
         "With indicator (full border)",
         "With indicator (top border only)",
+        "(Designed for the aero basic theme and still W.I.P) Changes the hue and saturation of the UI. For the custom setting, edit the file titled _UserPrefs.css in the skin's root folder.",
+        "Change UI Colors",
         "Always show the sidebar don't matter on which page \n[i]If you have this option disabled, the userpanel and download bar only show when you in library. I recommend to enable then the \"Sidebar only on hover\" option, to still have access to the userpanel and download bar in the store and community[/i]",
         "Darken gamepage banner",
         "Darken installed games",
@@ -570,7 +581,7 @@
         "With the header on, opening a chat closes the others. When off, a button lists all open chats",
         "[Recent] Only",
         "[Unreached Achievements] Only",
-        "A responsive Steam Store with compact recommendation shelves, optional four-column browsing, seasonal banner sizing and expanded game pages.",
+        "A responsive Steam Store with adaptable homepage shelves, optional four-column browsing, seasonal banner sizing and expanded game pages.",
         "Compact seasonal banners",
         "Four-column recommendations",
         "Measure recommendation loading",
@@ -662,13 +673,36 @@
         "What's New visibility",
         "Where the Store, Library, Community and profile tabs sit in the top bar.",
         "Zoom",
+        "Alternative App Page Styling",
+        "App Capsule Flag Color - In Cart",
+        "App Capsule Flag Color - In Library",
+        "App Capsule Flag Color - Misc",
+        "App Capsule Flag Color - Wishlist",
+        "App Reviews Color",
+        "Change flag color for \"In Cart\"",
+        "Change flag color for \"In Library\"",
+        "Change flag color for \"Wishlist\"",
+        "Change flag color for miscellaneous like \"Today's Deal\"",
+        "Change flag color for reviews",
+        "Color Accent",
+        "Discounts & price color based on Color Scheme",
         "Experimental Material-Theme Settings Modal.",
         "Experimental Settings Variant",
+        "Google Play's App Page Style.",
+        "Header Always Visible",
         "Makes all profiles in default Steam theme.",
         "Makes balance changes more noticeable.",
         "Makes store header always visible.",
         "Market",
         "Market History Balance Indication",
+        "Money Related based on Source Color",
+        "Primary",
+        "Primary Container",
+        "Secondary",
+        "Secondary Container",
+        "SteamDB",
+        "Tertiary",
+        "Tertiary Container",
         "@name Accent @description Highlights, selection, links and primary buttons",
         "@name Background @description Window background, title bar and game list",
         "@name Border @description Hairlines and outlines",
@@ -691,6 +725,7 @@
         "Graphite 2.0: show the Graphite logo while the main window loads.",
         "Graphite 2.0: what Home shows. Cockpit: your last game, friends online, downloads and recently played. Spotlight: your last game full-bleed. Bento: tiles for game, friends, downloads, playtime and collections. Library: Steam's library home.",
         "Graphite 2.0: what Library shows. Split: a searchable list and a large preview of the selected game. Grid: every cover at a glance. Rows: one row per collection. Steam: Steam's own library view. Game pages then take the full width.",
+        "Graphite 2.0: where the main window opens when Steam starts. Steam: as set in Steam's own settings. Home, Library or Store: that page. Last game: the page of the game you played last.",
         "Hide Add shelf",
         "Hide every scrollbar, in all windows and on the store and community pages. Scrolling with the wheel, touchpad and keys still works.",
         "Hide scrollbars",
@@ -698,7 +733,9 @@
         "Hide the \"What's New\" event row on Steam's library home. Applies where that home is shown: Clean, Classic, or Graphite 2.0 with Start page: Library.",
         "Hide the address bar above store and community pages (the tabs or side navigation and the page navigation already cover it). Works in every layout.",
         "Interface font. Inter is loaded from Google Fonts, System uses Segoe UI on Windows.",
+        "Last game",
         "Library view",
+        "Open at launch",
         "Rows",
         "Single row",
         "Split",
@@ -706,14 +743,32 @@
         "Start page",
         "Startup screen",
         "Store & community pages",
-        "A light, glassy Hatsune Miku theme for the Steam client: Miku teal accents, anime artwork backgrounds and readable text everywhere (library, game pages, downloads, friends & chat, settings, dialogs and menus)."
+        "Artwork first",
+        "Game details header",
+        "Game details layout",
+        "Header first",
+        "A light, glassy Hatsune Miku theme for the Steam client: Miku teal accents, anime artwork backgrounds and readable text everywhere (library, game pages, downloads, friends & chat, settings, dialogs and menus).",
+        "Acrylic Blur",
+        "Acrylic Opacity",
+        "Blur strength of acrylic panels",
+        "Edge refraction strength of the liquid glass",
+        "Frosted blur strength inside liquid glass",
+        "Glass Material",
+        "Liquid Blur",
+        "Liquid Glass",
+        "Liquid Glass refracts edges with specular rim; Acrylic is frosted blur; Off keeps classic transparent style",
+        "Liquid Opacity",
+        "Morph: nav menus share one in-page glass panel; Native: Steam default popups",
+        "Nav Menu",
+        "Tint opacity of acrylic panels",
+        "Tint opacity of the liquid glass panels"
       ],
       "machineDrafts": 1739,
       "nativeEntries": 39
     },
     "es": {
-      "extracted": 2431,
-      "translated": 1754,
+      "extracted": 2480,
+      "translated": 1748,
       "missing": [
         "Creates a unified Proton Windows prefix across all Steam games using symlinks.",
         "Path to your universal Proton Windows prefix (e.g., /home/user/ProtonPrefix). Leave empty to disable.",
@@ -727,6 +782,8 @@
         "Sync failed",
         "✓ All games up to date",
         "✓ Complete: All games up to date",
+        "Launch Options Shortcut",
+        "Makes a game's launch options more accessible by adding a shortcut on each game's library page.",
         "English (kotaku) - https://kotaku.com/rss",
         "Changing position reloads the open Store game page. Other changes apply on the next page load.",
         "Instead of its Installed Files properties",
@@ -765,6 +822,7 @@
         "apps are missing at least one image:",
         "May solve download completion detection problems",
         "Treat missing downloads as completed",
+        "Modify how Steam displays windows",
         "12-hour",
         "24-hour",
         "A PlayStation 5 shell for the Steam desktop client: PS5 Home Screen with your real games, Game Library, Control Center, PS5 game pages, a PS Store look for the store and wishlist, glass menus and smooth motion — every Steam function kept. Not affiliated with Sony Interactive Entertainment.",
@@ -911,6 +969,7 @@
         "Web pages",
         "What shows behind the glass. Acrylic needs the Lumina Extended plugin.",
         "Where the Store / Library / Community capsule sits; Left and Right use a second row.",
+        "The green look of old Steam on today's Steam client. Based on OldSteam by MapleAtMorning.",
         "The Steam you always wanted.",
         "Theme with a liquid simulation based on GLSL",
         "A moving background behind the blades, in the desktop client and Big Picture, rebuilt from the original dashboard's own animation. Works with both Light and Dark.",
@@ -992,6 +1051,7 @@
         "Fine grain over the wallpaper.",
         "Garuda",
         "Gentoo",
+        "Grey as the theme is made, or tinted with the two colours under Colors. The steam-rice window (rice bowl button, top bar) has the same choice, plus matugen, and wins when set there.",
         "Heavy",
         "Hide What's New",
         "Hide megaphone and Big Picture buttons",
@@ -1024,10 +1084,12 @@
         "openSUSE",
         "store library community, instead of STORE LIBRARY COMMUNITY. They stay where Steam has them either way.",
         "A Serial Experiments Lain themed Steam client skin. Based on blueArchiveSteamSkin.",
+        "CRT hum, hover and click feedback, plus the navigation sounds and startup chime. Turn off for silence — the profile music has its own switch.",
         "Effects",
         "Off / Subtle / Full. Subtle adds a light CRT texture plus text-decode on hover; Full adds heavier scanlines, a fast refresh band, the occasional signal jolt and drawing menu borders. Pick Subtle if you are unsure.",
+        "Play Bôa - Duvet (the full track, once) when you open your Steam profile. Independent of the other sound effects.",
+        "Profile music (Duvet)",
         "Sound (hum / hover / click)",
-        "Synthesised CRT hum and UI clicks, generated with WebAudio - no audio files involved. Starts after your first click. Turn off if you want silence.",
         "# Plugin options (2)",
         "> Adds an icon to the left of the categories in the contact list.\n\n- No : Without icons.\n- Yes : With icons.",
         "> Allows settings tabs to be displayed vertically or horizontally.\n\n- Vertical : Default layout.\n- Horizontal : Horizontal layout for Millennium tabs only.\n- Horizontal (alt) : Horizontal layout for all skin tabs.",
@@ -1037,6 +1099,7 @@
         "> Choose whether to enable a blurred glow effect behind game capsules when hovering over them.\n\n- No : Use Steam's default capsule appearance.\n- Yes : Display a blurred glow based on the game's cover art.",
         "> Enabling this option hides the gift card section on the WebKit homepage.\n\n- No : Show the gift card section.\n- Yes : Hide the gift card section.",
         "> Restore the HLTB plugin interface to its default size.\n\n- No : Minimal size.\n- Yes : Vanilla size.",
+        "> Show total playtime and playtime over the last two weeks for non-Steam games in Recent Games.\n\n- No : Use Steam's default display.\n- Yes : Show playtime on the game card and in its hover popup.",
         "Achievement Manager sidebar view :",
         "Alternative view :",
         "Capsule glow :",
@@ -1051,15 +1114,18 @@
         "Library options (18)",
         "Minimal size",
         "No indicator",
+        "Non-Steam game playtime :",
         "Settings tabs layout :",
         "Sidebar options (16)",
         "Small buttons",
         "Vanilla size",
-        "Various options (12)",
+        "Various options (13)",
         "Vertical",
         "Webkit options (15)",
         "With indicator (full border)",
         "With indicator (top border only)",
+        "(Designed for the aero basic theme and still W.I.P) Changes the hue and saturation of the UI. For the custom setting, edit the file titled _UserPrefs.css in the skin's root folder.",
+        "Change UI Colors",
         "Always show the sidebar don't matter on which page \n[i]If you have this option disabled, the userpanel and download bar only show when you in library. I recommend to enable then the \"Sidebar only on hover\" option, to still have access to the userpanel and download bar in the store and community[/i]",
         "Darken gamepage banner",
         "Darken installed games",
@@ -1255,7 +1321,7 @@
         "With the header on, opening a chat closes the others. When off, a button lists all open chats",
         "[Recent] Only",
         "[Unreached Achievements] Only",
-        "A responsive Steam Store with compact recommendation shelves, optional four-column browsing, seasonal banner sizing and expanded game pages.",
+        "A responsive Steam Store with adaptable homepage shelves, optional four-column browsing, seasonal banner sizing and expanded game pages.",
         "Compact seasonal banners",
         "Four-column recommendations",
         "Measure recommendation loading",
@@ -1347,13 +1413,36 @@
         "What's New visibility",
         "Where the Store, Library, Community and profile tabs sit in the top bar.",
         "Zoom",
+        "Alternative App Page Styling",
+        "App Capsule Flag Color - In Cart",
+        "App Capsule Flag Color - In Library",
+        "App Capsule Flag Color - Misc",
+        "App Capsule Flag Color - Wishlist",
+        "App Reviews Color",
+        "Change flag color for \"In Cart\"",
+        "Change flag color for \"In Library\"",
+        "Change flag color for \"Wishlist\"",
+        "Change flag color for miscellaneous like \"Today's Deal\"",
+        "Change flag color for reviews",
+        "Color Accent",
+        "Discounts & price color based on Color Scheme",
         "Experimental Material-Theme Settings Modal.",
         "Experimental Settings Variant",
+        "Google Play's App Page Style.",
+        "Header Always Visible",
         "Makes all profiles in default Steam theme.",
         "Makes balance changes more noticeable.",
         "Makes store header always visible.",
         "Market",
         "Market History Balance Indication",
+        "Money Related based on Source Color",
+        "Primary",
+        "Primary Container",
+        "Secondary",
+        "Secondary Container",
+        "SteamDB",
+        "Tertiary",
+        "Tertiary Container",
         "@name Accent @description Highlights, selection, links and primary buttons",
         "@name Background @description Window background, title bar and game list",
         "@name Border @description Hairlines and outlines",
@@ -1376,6 +1465,7 @@
         "Graphite 2.0: show the Graphite logo while the main window loads.",
         "Graphite 2.0: what Home shows. Cockpit: your last game, friends online, downloads and recently played. Spotlight: your last game full-bleed. Bento: tiles for game, friends, downloads, playtime and collections. Library: Steam's library home.",
         "Graphite 2.0: what Library shows. Split: a searchable list and a large preview of the selected game. Grid: every cover at a glance. Rows: one row per collection. Steam: Steam's own library view. Game pages then take the full width.",
+        "Graphite 2.0: where the main window opens when Steam starts. Steam: as set in Steam's own settings. Home, Library or Store: that page. Last game: the page of the game you played last.",
         "Hide Add shelf",
         "Hide every scrollbar, in all windows and on the store and community pages. Scrolling with the wheel, touchpad and keys still works.",
         "Hide scrollbars",
@@ -1383,7 +1473,9 @@
         "Hide the \"What's New\" event row on Steam's library home. Applies where that home is shown: Clean, Classic, or Graphite 2.0 with Start page: Library.",
         "Hide the address bar above store and community pages (the tabs or side navigation and the page navigation already cover it). Works in every layout.",
         "Interface font. Inter is loaded from Google Fonts, System uses Segoe UI on Windows.",
+        "Last game",
         "Library view",
+        "Open at launch",
         "Rows",
         "Single row",
         "Split",
@@ -1391,14 +1483,32 @@
         "Start page",
         "Startup screen",
         "Store & community pages",
-        "A light, glassy Hatsune Miku theme for the Steam client: Miku teal accents, anime artwork backgrounds and readable text everywhere (library, game pages, downloads, friends & chat, settings, dialogs and menus)."
+        "Artwork first",
+        "Game details header",
+        "Game details layout",
+        "Header first",
+        "A light, glassy Hatsune Miku theme for the Steam client: Miku teal accents, anime artwork backgrounds and readable text everywhere (library, game pages, downloads, friends & chat, settings, dialogs and menus).",
+        "Acrylic Blur",
+        "Acrylic Opacity",
+        "Blur strength of acrylic panels",
+        "Edge refraction strength of the liquid glass",
+        "Frosted blur strength inside liquid glass",
+        "Glass Material",
+        "Liquid Blur",
+        "Liquid Glass",
+        "Liquid Glass refracts edges with specular rim; Acrylic is frosted blur; Off keeps classic transparent style",
+        "Liquid Opacity",
+        "Morph: nav menus share one in-page glass panel; Native: Steam default popups",
+        "Nav Menu",
+        "Tint opacity of acrylic panels",
+        "Tint opacity of the liquid glass panels"
       ],
       "machineDrafts": 1752,
       "nativeEntries": 89
     },
     "fr": {
-      "extracted": 2431,
-      "translated": 1747,
+      "extracted": 2480,
+      "translated": 1741,
       "missing": [
         "Creates a unified Proton Windows prefix across all Steam games using symlinks.",
         "Path to your universal Proton Windows prefix (e.g., /home/user/ProtonPrefix). Leave empty to disable.",
@@ -1412,6 +1522,8 @@
         "Sync failed",
         "✓ All games up to date",
         "✓ Complete: All games up to date",
+        "Launch Options Shortcut",
+        "Makes a game's launch options more accessible by adding a shortcut on each game's library page.",
         "English (kotaku) - https://kotaku.com/rss",
         "Changing position reloads the open Store game page. Other changes apply on the next page load.",
         "Instead of its Installed Files properties",
@@ -1457,6 +1569,7 @@
         "Include menus",
         "Include notifications",
         "Include overlay (and its windows)",
+        "Modify how Steam displays windows",
         "12-hour",
         "24-hour",
         "A PlayStation 5 shell for the Steam desktop client: PS5 Home Screen with your real games, Game Library, Control Center, PS5 game pages, a PS Store look for the store and wishlist, glass menus and smooth motion — every Steam function kept. Not affiliated with Sony Interactive Entertainment.",
@@ -1603,6 +1716,7 @@
         "Web pages",
         "What shows behind the glass. Acrylic needs the Lumina Extended plugin.",
         "Where the Store / Library / Community capsule sits; Left and Right use a second row.",
+        "The green look of old Steam on today's Steam client. Based on OldSteam by MapleAtMorning.",
         "The Steam you always wanted.",
         "Theme with a liquid simulation based on GLSL",
         "A moving background behind the blades, in the desktop client and Big Picture, rebuilt from the original dashboard's own animation. Works with both Light and Dark.",
@@ -1684,6 +1798,7 @@
         "Fine grain over the wallpaper.",
         "Garuda",
         "Gentoo",
+        "Grey as the theme is made, or tinted with the two colours under Colors. The steam-rice window (rice bowl button, top bar) has the same choice, plus matugen, and wins when set there.",
         "Heavy",
         "Hide What's New",
         "Hide megaphone and Big Picture buttons",
@@ -1716,10 +1831,12 @@
         "openSUSE",
         "store library community, instead of STORE LIBRARY COMMUNITY. They stay where Steam has them either way.",
         "A Serial Experiments Lain themed Steam client skin. Based on blueArchiveSteamSkin.",
+        "CRT hum, hover and click feedback, plus the navigation sounds and startup chime. Turn off for silence — the profile music has its own switch.",
         "Effects",
         "Off / Subtle / Full. Subtle adds a light CRT texture plus text-decode on hover; Full adds heavier scanlines, a fast refresh band, the occasional signal jolt and drawing menu borders. Pick Subtle if you are unsure.",
+        "Play Bôa - Duvet (the full track, once) when you open your Steam profile. Independent of the other sound effects.",
+        "Profile music (Duvet)",
         "Sound (hum / hover / click)",
-        "Synthesised CRT hum and UI clicks, generated with WebAudio - no audio files involved. Starts after your first click. Turn off if you want silence.",
         "# Plugin options (2)",
         "> Adds an icon to the left of the categories in the contact list.\n\n- No : Without icons.\n- Yes : With icons.",
         "> Allows settings tabs to be displayed vertically or horizontally.\n\n- Vertical : Default layout.\n- Horizontal : Horizontal layout for Millennium tabs only.\n- Horizontal (alt) : Horizontal layout for all skin tabs.",
@@ -1729,6 +1846,7 @@
         "> Choose whether to enable a blurred glow effect behind game capsules when hovering over them.\n\n- No : Use Steam's default capsule appearance.\n- Yes : Display a blurred glow based on the game's cover art.",
         "> Enabling this option hides the gift card section on the WebKit homepage.\n\n- No : Show the gift card section.\n- Yes : Hide the gift card section.",
         "> Restore the HLTB plugin interface to its default size.\n\n- No : Minimal size.\n- Yes : Vanilla size.",
+        "> Show total playtime and playtime over the last two weeks for non-Steam games in Recent Games.\n\n- No : Use Steam's default display.\n- Yes : Show playtime on the game card and in its hover popup.",
         "Achievement Manager sidebar view :",
         "Alternative view :",
         "Capsule glow :",
@@ -1743,15 +1861,18 @@
         "Library options (18)",
         "Minimal size",
         "No indicator",
+        "Non-Steam game playtime :",
         "Settings tabs layout :",
         "Sidebar options (16)",
         "Small buttons",
         "Vanilla size",
-        "Various options (12)",
+        "Various options (13)",
         "Vertical",
         "Webkit options (15)",
         "With indicator (full border)",
         "With indicator (top border only)",
+        "(Designed for the aero basic theme and still W.I.P) Changes the hue and saturation of the UI. For the custom setting, edit the file titled _UserPrefs.css in the skin's root folder.",
+        "Change UI Colors",
         "Always show the sidebar don't matter on which page \n[i]If you have this option disabled, the userpanel and download bar only show when you in library. I recommend to enable then the \"Sidebar only on hover\" option, to still have access to the userpanel and download bar in the store and community[/i]",
         "Darken gamepage banner",
         "Darken installed games",
@@ -1947,7 +2068,7 @@
         "With the header on, opening a chat closes the others. When off, a button lists all open chats",
         "[Recent] Only",
         "[Unreached Achievements] Only",
-        "A responsive Steam Store with compact recommendation shelves, optional four-column browsing, seasonal banner sizing and expanded game pages.",
+        "A responsive Steam Store with adaptable homepage shelves, optional four-column browsing, seasonal banner sizing and expanded game pages.",
         "Compact seasonal banners",
         "Four-column recommendations",
         "Measure recommendation loading",
@@ -2039,13 +2160,36 @@
         "What's New visibility",
         "Where the Store, Library, Community and profile tabs sit in the top bar.",
         "Zoom",
+        "Alternative App Page Styling",
+        "App Capsule Flag Color - In Cart",
+        "App Capsule Flag Color - In Library",
+        "App Capsule Flag Color - Misc",
+        "App Capsule Flag Color - Wishlist",
+        "App Reviews Color",
+        "Change flag color for \"In Cart\"",
+        "Change flag color for \"In Library\"",
+        "Change flag color for \"Wishlist\"",
+        "Change flag color for miscellaneous like \"Today's Deal\"",
+        "Change flag color for reviews",
+        "Color Accent",
+        "Discounts & price color based on Color Scheme",
         "Experimental Material-Theme Settings Modal.",
         "Experimental Settings Variant",
+        "Google Play's App Page Style.",
+        "Header Always Visible",
         "Makes all profiles in default Steam theme.",
         "Makes balance changes more noticeable.",
         "Makes store header always visible.",
         "Market",
         "Market History Balance Indication",
+        "Money Related based on Source Color",
+        "Primary",
+        "Primary Container",
+        "Secondary",
+        "Secondary Container",
+        "SteamDB",
+        "Tertiary",
+        "Tertiary Container",
         "@name Accent @description Highlights, selection, links and primary buttons",
         "@name Background @description Window background, title bar and game list",
         "@name Border @description Hairlines and outlines",
@@ -2068,6 +2212,7 @@
         "Graphite 2.0: show the Graphite logo while the main window loads.",
         "Graphite 2.0: what Home shows. Cockpit: your last game, friends online, downloads and recently played. Spotlight: your last game full-bleed. Bento: tiles for game, friends, downloads, playtime and collections. Library: Steam's library home.",
         "Graphite 2.0: what Library shows. Split: a searchable list and a large preview of the selected game. Grid: every cover at a glance. Rows: one row per collection. Steam: Steam's own library view. Game pages then take the full width.",
+        "Graphite 2.0: where the main window opens when Steam starts. Steam: as set in Steam's own settings. Home, Library or Store: that page. Last game: the page of the game you played last.",
         "Hide Add shelf",
         "Hide every scrollbar, in all windows and on the store and community pages. Scrolling with the wheel, touchpad and keys still works.",
         "Hide scrollbars",
@@ -2075,7 +2220,9 @@
         "Hide the \"What's New\" event row on Steam's library home. Applies where that home is shown: Clean, Classic, or Graphite 2.0 with Start page: Library.",
         "Hide the address bar above store and community pages (the tabs or side navigation and the page navigation already cover it). Works in every layout.",
         "Interface font. Inter is loaded from Google Fonts, System uses Segoe UI on Windows.",
+        "Last game",
         "Library view",
+        "Open at launch",
         "Rows",
         "Single row",
         "Split",
@@ -2083,14 +2230,32 @@
         "Start page",
         "Startup screen",
         "Store & community pages",
-        "A light, glassy Hatsune Miku theme for the Steam client: Miku teal accents, anime artwork backgrounds and readable text everywhere (library, game pages, downloads, friends & chat, settings, dialogs and menus)."
+        "Artwork first",
+        "Game details header",
+        "Game details layout",
+        "Header first",
+        "A light, glassy Hatsune Miku theme for the Steam client: Miku teal accents, anime artwork backgrounds and readable text everywhere (library, game pages, downloads, friends & chat, settings, dialogs and menus).",
+        "Acrylic Blur",
+        "Acrylic Opacity",
+        "Blur strength of acrylic panels",
+        "Edge refraction strength of the liquid glass",
+        "Frosted blur strength inside liquid glass",
+        "Glass Material",
+        "Liquid Blur",
+        "Liquid Glass",
+        "Liquid Glass refracts edges with specular rim; Acrylic is frosted blur; Off keeps classic transparent style",
+        "Liquid Opacity",
+        "Morph: nav menus share one in-page glass panel; Native: Steam default popups",
+        "Nav Menu",
+        "Tint opacity of acrylic panels",
+        "Tint opacity of the liquid glass panels"
       ],
       "machineDrafts": 1794,
       "nativeEntries": 27
     },
     "de": {
-      "extracted": 2431,
-      "translated": 1747,
+      "extracted": 2480,
+      "translated": 1741,
       "missing": [
         "Creates a unified Proton Windows prefix across all Steam games using symlinks.",
         "Path to your universal Proton Windows prefix (e.g., /home/user/ProtonPrefix). Leave empty to disable.",
@@ -2104,6 +2269,8 @@
         "Sync failed",
         "✓ All games up to date",
         "✓ Complete: All games up to date",
+        "Launch Options Shortcut",
+        "Makes a game's launch options more accessible by adding a shortcut on each game's library page.",
         "English (kotaku) - https://kotaku.com/rss",
         "Changing position reloads the open Store game page. Other changes apply on the next page load.",
         "Instead of its Installed Files properties",
@@ -2149,6 +2316,7 @@
         "Include menus",
         "Include notifications",
         "Include overlay (and its windows)",
+        "Modify how Steam displays windows",
         "12-hour",
         "24-hour",
         "A PlayStation 5 shell for the Steam desktop client: PS5 Home Screen with your real games, Game Library, Control Center, PS5 game pages, a PS Store look for the store and wishlist, glass menus and smooth motion — every Steam function kept. Not affiliated with Sony Interactive Entertainment.",
@@ -2295,6 +2463,7 @@
         "Web pages",
         "What shows behind the glass. Acrylic needs the Lumina Extended plugin.",
         "Where the Store / Library / Community capsule sits; Left and Right use a second row.",
+        "The green look of old Steam on today's Steam client. Based on OldSteam by MapleAtMorning.",
         "The Steam you always wanted.",
         "Theme with a liquid simulation based on GLSL",
         "A moving background behind the blades, in the desktop client and Big Picture, rebuilt from the original dashboard's own animation. Works with both Light and Dark.",
@@ -2376,6 +2545,7 @@
         "Fine grain over the wallpaper.",
         "Garuda",
         "Gentoo",
+        "Grey as the theme is made, or tinted with the two colours under Colors. The steam-rice window (rice bowl button, top bar) has the same choice, plus matugen, and wins when set there.",
         "Heavy",
         "Hide What's New",
         "Hide megaphone and Big Picture buttons",
@@ -2408,10 +2578,12 @@
         "openSUSE",
         "store library community, instead of STORE LIBRARY COMMUNITY. They stay where Steam has them either way.",
         "A Serial Experiments Lain themed Steam client skin. Based on blueArchiveSteamSkin.",
+        "CRT hum, hover and click feedback, plus the navigation sounds and startup chime. Turn off for silence — the profile music has its own switch.",
         "Effects",
         "Off / Subtle / Full. Subtle adds a light CRT texture plus text-decode on hover; Full adds heavier scanlines, a fast refresh band, the occasional signal jolt and drawing menu borders. Pick Subtle if you are unsure.",
+        "Play Bôa - Duvet (the full track, once) when you open your Steam profile. Independent of the other sound effects.",
+        "Profile music (Duvet)",
         "Sound (hum / hover / click)",
-        "Synthesised CRT hum and UI clicks, generated with WebAudio - no audio files involved. Starts after your first click. Turn off if you want silence.",
         "# Plugin options (2)",
         "> Adds an icon to the left of the categories in the contact list.\n\n- No : Without icons.\n- Yes : With icons.",
         "> Allows settings tabs to be displayed vertically or horizontally.\n\n- Vertical : Default layout.\n- Horizontal : Horizontal layout for Millennium tabs only.\n- Horizontal (alt) : Horizontal layout for all skin tabs.",
@@ -2421,6 +2593,7 @@
         "> Choose whether to enable a blurred glow effect behind game capsules when hovering over them.\n\n- No : Use Steam's default capsule appearance.\n- Yes : Display a blurred glow based on the game's cover art.",
         "> Enabling this option hides the gift card section on the WebKit homepage.\n\n- No : Show the gift card section.\n- Yes : Hide the gift card section.",
         "> Restore the HLTB plugin interface to its default size.\n\n- No : Minimal size.\n- Yes : Vanilla size.",
+        "> Show total playtime and playtime over the last two weeks for non-Steam games in Recent Games.\n\n- No : Use Steam's default display.\n- Yes : Show playtime on the game card and in its hover popup.",
         "Achievement Manager sidebar view :",
         "Alternative view :",
         "Capsule glow :",
@@ -2435,15 +2608,18 @@
         "Library options (18)",
         "Minimal size",
         "No indicator",
+        "Non-Steam game playtime :",
         "Settings tabs layout :",
         "Sidebar options (16)",
         "Small buttons",
         "Vanilla size",
-        "Various options (12)",
+        "Various options (13)",
         "Vertical",
         "Webkit options (15)",
         "With indicator (full border)",
         "With indicator (top border only)",
+        "(Designed for the aero basic theme and still W.I.P) Changes the hue and saturation of the UI. For the custom setting, edit the file titled _UserPrefs.css in the skin's root folder.",
+        "Change UI Colors",
         "Always show the sidebar don't matter on which page \n[i]If you have this option disabled, the userpanel and download bar only show when you in library. I recommend to enable then the \"Sidebar only on hover\" option, to still have access to the userpanel and download bar in the store and community[/i]",
         "Darken gamepage banner",
         "Darken installed games",
@@ -2639,7 +2815,7 @@
         "With the header on, opening a chat closes the others. When off, a button lists all open chats",
         "[Recent] Only",
         "[Unreached Achievements] Only",
-        "A responsive Steam Store with compact recommendation shelves, optional four-column browsing, seasonal banner sizing and expanded game pages.",
+        "A responsive Steam Store with adaptable homepage shelves, optional four-column browsing, seasonal banner sizing and expanded game pages.",
         "Compact seasonal banners",
         "Four-column recommendations",
         "Measure recommendation loading",
@@ -2731,13 +2907,36 @@
         "What's New visibility",
         "Where the Store, Library, Community and profile tabs sit in the top bar.",
         "Zoom",
+        "Alternative App Page Styling",
+        "App Capsule Flag Color - In Cart",
+        "App Capsule Flag Color - In Library",
+        "App Capsule Flag Color - Misc",
+        "App Capsule Flag Color - Wishlist",
+        "App Reviews Color",
+        "Change flag color for \"In Cart\"",
+        "Change flag color for \"In Library\"",
+        "Change flag color for \"Wishlist\"",
+        "Change flag color for miscellaneous like \"Today's Deal\"",
+        "Change flag color for reviews",
+        "Color Accent",
+        "Discounts & price color based on Color Scheme",
         "Experimental Material-Theme Settings Modal.",
         "Experimental Settings Variant",
+        "Google Play's App Page Style.",
+        "Header Always Visible",
         "Makes all profiles in default Steam theme.",
         "Makes balance changes more noticeable.",
         "Makes store header always visible.",
         "Market",
         "Market History Balance Indication",
+        "Money Related based on Source Color",
+        "Primary",
+        "Primary Container",
+        "Secondary",
+        "Secondary Container",
+        "SteamDB",
+        "Tertiary",
+        "Tertiary Container",
         "@name Accent @description Highlights, selection, links and primary buttons",
         "@name Background @description Window background, title bar and game list",
         "@name Border @description Hairlines and outlines",
@@ -2760,6 +2959,7 @@
         "Graphite 2.0: show the Graphite logo while the main window loads.",
         "Graphite 2.0: what Home shows. Cockpit: your last game, friends online, downloads and recently played. Spotlight: your last game full-bleed. Bento: tiles for game, friends, downloads, playtime and collections. Library: Steam's library home.",
         "Graphite 2.0: what Library shows. Split: a searchable list and a large preview of the selected game. Grid: every cover at a glance. Rows: one row per collection. Steam: Steam's own library view. Game pages then take the full width.",
+        "Graphite 2.0: where the main window opens when Steam starts. Steam: as set in Steam's own settings. Home, Library or Store: that page. Last game: the page of the game you played last.",
         "Hide Add shelf",
         "Hide every scrollbar, in all windows and on the store and community pages. Scrolling with the wheel, touchpad and keys still works.",
         "Hide scrollbars",
@@ -2767,7 +2967,9 @@
         "Hide the \"What's New\" event row on Steam's library home. Applies where that home is shown: Clean, Classic, or Graphite 2.0 with Start page: Library.",
         "Hide the address bar above store and community pages (the tabs or side navigation and the page navigation already cover it). Works in every layout.",
         "Interface font. Inter is loaded from Google Fonts, System uses Segoe UI on Windows.",
+        "Last game",
         "Library view",
+        "Open at launch",
         "Rows",
         "Single row",
         "Split",
@@ -2775,14 +2977,32 @@
         "Start page",
         "Startup screen",
         "Store & community pages",
-        "A light, glassy Hatsune Miku theme for the Steam client: Miku teal accents, anime artwork backgrounds and readable text everywhere (library, game pages, downloads, friends & chat, settings, dialogs and menus)."
+        "Artwork first",
+        "Game details header",
+        "Game details layout",
+        "Header first",
+        "A light, glassy Hatsune Miku theme for the Steam client: Miku teal accents, anime artwork backgrounds and readable text everywhere (library, game pages, downloads, friends & chat, settings, dialogs and menus).",
+        "Acrylic Blur",
+        "Acrylic Opacity",
+        "Blur strength of acrylic panels",
+        "Edge refraction strength of the liquid glass",
+        "Frosted blur strength inside liquid glass",
+        "Glass Material",
+        "Liquid Blur",
+        "Liquid Glass",
+        "Liquid Glass refracts edges with specular rim; Acrylic is frosted blur; Off keeps classic transparent style",
+        "Liquid Opacity",
+        "Morph: nav menus share one in-page glass panel; Native: Steam default popups",
+        "Nav Menu",
+        "Tint opacity of acrylic panels",
+        "Tint opacity of the liquid glass panels"
       ],
       "machineDrafts": 1793,
       "nativeEntries": 27
     },
     "pt-BR": {
-      "extracted": 2431,
-      "translated": 1747,
+      "extracted": 2480,
+      "translated": 1741,
       "missing": [
         "Creates a unified Proton Windows prefix across all Steam games using symlinks.",
         "Path to your universal Proton Windows prefix (e.g., /home/user/ProtonPrefix). Leave empty to disable.",
@@ -2796,6 +3016,8 @@
         "Sync failed",
         "✓ All games up to date",
         "✓ Complete: All games up to date",
+        "Launch Options Shortcut",
+        "Makes a game's launch options more accessible by adding a shortcut on each game's library page.",
         "English (kotaku) - https://kotaku.com/rss",
         "Changing position reloads the open Store game page. Other changes apply on the next page load.",
         "Instead of its Installed Files properties",
@@ -2841,6 +3063,7 @@
         "Include menus",
         "Include notifications",
         "Include overlay (and its windows)",
+        "Modify how Steam displays windows",
         "12-hour",
         "24-hour",
         "A PlayStation 5 shell for the Steam desktop client: PS5 Home Screen with your real games, Game Library, Control Center, PS5 game pages, a PS Store look for the store and wishlist, glass menus and smooth motion — every Steam function kept. Not affiliated with Sony Interactive Entertainment.",
@@ -2987,6 +3210,7 @@
         "Web pages",
         "What shows behind the glass. Acrylic needs the Lumina Extended plugin.",
         "Where the Store / Library / Community capsule sits; Left and Right use a second row.",
+        "The green look of old Steam on today's Steam client. Based on OldSteam by MapleAtMorning.",
         "The Steam you always wanted.",
         "Theme with a liquid simulation based on GLSL",
         "A moving background behind the blades, in the desktop client and Big Picture, rebuilt from the original dashboard's own animation. Works with both Light and Dark.",
@@ -3068,6 +3292,7 @@
         "Fine grain over the wallpaper.",
         "Garuda",
         "Gentoo",
+        "Grey as the theme is made, or tinted with the two colours under Colors. The steam-rice window (rice bowl button, top bar) has the same choice, plus matugen, and wins when set there.",
         "Heavy",
         "Hide What's New",
         "Hide megaphone and Big Picture buttons",
@@ -3100,10 +3325,12 @@
         "openSUSE",
         "store library community, instead of STORE LIBRARY COMMUNITY. They stay where Steam has them either way.",
         "A Serial Experiments Lain themed Steam client skin. Based on blueArchiveSteamSkin.",
+        "CRT hum, hover and click feedback, plus the navigation sounds and startup chime. Turn off for silence — the profile music has its own switch.",
         "Effects",
         "Off / Subtle / Full. Subtle adds a light CRT texture plus text-decode on hover; Full adds heavier scanlines, a fast refresh band, the occasional signal jolt and drawing menu borders. Pick Subtle if you are unsure.",
+        "Play Bôa - Duvet (the full track, once) when you open your Steam profile. Independent of the other sound effects.",
+        "Profile music (Duvet)",
         "Sound (hum / hover / click)",
-        "Synthesised CRT hum and UI clicks, generated with WebAudio - no audio files involved. Starts after your first click. Turn off if you want silence.",
         "# Plugin options (2)",
         "> Adds an icon to the left of the categories in the contact list.\n\n- No : Without icons.\n- Yes : With icons.",
         "> Allows settings tabs to be displayed vertically or horizontally.\n\n- Vertical : Default layout.\n- Horizontal : Horizontal layout for Millennium tabs only.\n- Horizontal (alt) : Horizontal layout for all skin tabs.",
@@ -3113,6 +3340,7 @@
         "> Choose whether to enable a blurred glow effect behind game capsules when hovering over them.\n\n- No : Use Steam's default capsule appearance.\n- Yes : Display a blurred glow based on the game's cover art.",
         "> Enabling this option hides the gift card section on the WebKit homepage.\n\n- No : Show the gift card section.\n- Yes : Hide the gift card section.",
         "> Restore the HLTB plugin interface to its default size.\n\n- No : Minimal size.\n- Yes : Vanilla size.",
+        "> Show total playtime and playtime over the last two weeks for non-Steam games in Recent Games.\n\n- No : Use Steam's default display.\n- Yes : Show playtime on the game card and in its hover popup.",
         "Achievement Manager sidebar view :",
         "Alternative view :",
         "Capsule glow :",
@@ -3127,15 +3355,18 @@
         "Library options (18)",
         "Minimal size",
         "No indicator",
+        "Non-Steam game playtime :",
         "Settings tabs layout :",
         "Sidebar options (16)",
         "Small buttons",
         "Vanilla size",
-        "Various options (12)",
+        "Various options (13)",
         "Vertical",
         "Webkit options (15)",
         "With indicator (full border)",
         "With indicator (top border only)",
+        "(Designed for the aero basic theme and still W.I.P) Changes the hue and saturation of the UI. For the custom setting, edit the file titled _UserPrefs.css in the skin's root folder.",
+        "Change UI Colors",
         "Always show the sidebar don't matter on which page \n[i]If you have this option disabled, the userpanel and download bar only show when you in library. I recommend to enable then the \"Sidebar only on hover\" option, to still have access to the userpanel and download bar in the store and community[/i]",
         "Darken gamepage banner",
         "Darken installed games",
@@ -3331,7 +3562,7 @@
         "With the header on, opening a chat closes the others. When off, a button lists all open chats",
         "[Recent] Only",
         "[Unreached Achievements] Only",
-        "A responsive Steam Store with compact recommendation shelves, optional four-column browsing, seasonal banner sizing and expanded game pages.",
+        "A responsive Steam Store with adaptable homepage shelves, optional four-column browsing, seasonal banner sizing and expanded game pages.",
         "Compact seasonal banners",
         "Four-column recommendations",
         "Measure recommendation loading",
@@ -3423,13 +3654,36 @@
         "What's New visibility",
         "Where the Store, Library, Community and profile tabs sit in the top bar.",
         "Zoom",
+        "Alternative App Page Styling",
+        "App Capsule Flag Color - In Cart",
+        "App Capsule Flag Color - In Library",
+        "App Capsule Flag Color - Misc",
+        "App Capsule Flag Color - Wishlist",
+        "App Reviews Color",
+        "Change flag color for \"In Cart\"",
+        "Change flag color for \"In Library\"",
+        "Change flag color for \"Wishlist\"",
+        "Change flag color for miscellaneous like \"Today's Deal\"",
+        "Change flag color for reviews",
+        "Color Accent",
+        "Discounts & price color based on Color Scheme",
         "Experimental Material-Theme Settings Modal.",
         "Experimental Settings Variant",
+        "Google Play's App Page Style.",
+        "Header Always Visible",
         "Makes all profiles in default Steam theme.",
         "Makes balance changes more noticeable.",
         "Makes store header always visible.",
         "Market",
         "Market History Balance Indication",
+        "Money Related based on Source Color",
+        "Primary",
+        "Primary Container",
+        "Secondary",
+        "Secondary Container",
+        "SteamDB",
+        "Tertiary",
+        "Tertiary Container",
         "@name Accent @description Highlights, selection, links and primary buttons",
         "@name Background @description Window background, title bar and game list",
         "@name Border @description Hairlines and outlines",
@@ -3452,6 +3706,7 @@
         "Graphite 2.0: show the Graphite logo while the main window loads.",
         "Graphite 2.0: what Home shows. Cockpit: your last game, friends online, downloads and recently played. Spotlight: your last game full-bleed. Bento: tiles for game, friends, downloads, playtime and collections. Library: Steam's library home.",
         "Graphite 2.0: what Library shows. Split: a searchable list and a large preview of the selected game. Grid: every cover at a glance. Rows: one row per collection. Steam: Steam's own library view. Game pages then take the full width.",
+        "Graphite 2.0: where the main window opens when Steam starts. Steam: as set in Steam's own settings. Home, Library or Store: that page. Last game: the page of the game you played last.",
         "Hide Add shelf",
         "Hide every scrollbar, in all windows and on the store and community pages. Scrolling with the wheel, touchpad and keys still works.",
         "Hide scrollbars",
@@ -3459,7 +3714,9 @@
         "Hide the \"What's New\" event row on Steam's library home. Applies where that home is shown: Clean, Classic, or Graphite 2.0 with Start page: Library.",
         "Hide the address bar above store and community pages (the tabs or side navigation and the page navigation already cover it). Works in every layout.",
         "Interface font. Inter is loaded from Google Fonts, System uses Segoe UI on Windows.",
+        "Last game",
         "Library view",
+        "Open at launch",
         "Rows",
         "Single row",
         "Split",
@@ -3467,14 +3724,32 @@
         "Start page",
         "Startup screen",
         "Store & community pages",
-        "A light, glassy Hatsune Miku theme for the Steam client: Miku teal accents, anime artwork backgrounds and readable text everywhere (library, game pages, downloads, friends & chat, settings, dialogs and menus)."
+        "Artwork first",
+        "Game details header",
+        "Game details layout",
+        "Header first",
+        "A light, glassy Hatsune Miku theme for the Steam client: Miku teal accents, anime artwork backgrounds and readable text everywhere (library, game pages, downloads, friends & chat, settings, dialogs and menus).",
+        "Acrylic Blur",
+        "Acrylic Opacity",
+        "Blur strength of acrylic panels",
+        "Edge refraction strength of the liquid glass",
+        "Frosted blur strength inside liquid glass",
+        "Glass Material",
+        "Liquid Blur",
+        "Liquid Glass",
+        "Liquid Glass refracts edges with specular rim; Acrylic is frosted blur; Off keeps classic transparent style",
+        "Liquid Opacity",
+        "Morph: nav menus share one in-page glass panel; Native: Steam default popups",
+        "Nav Menu",
+        "Tint opacity of acrylic panels",
+        "Tint opacity of the liquid glass panels"
       ],
       "machineDrafts": 1794,
       "nativeEntries": 27
     },
     "ja": {
-      "extracted": 2431,
-      "translated": 1747,
+      "extracted": 2480,
+      "translated": 1741,
       "missing": [
         "Creates a unified Proton Windows prefix across all Steam games using symlinks.",
         "Path to your universal Proton Windows prefix (e.g., /home/user/ProtonPrefix). Leave empty to disable.",
@@ -3488,6 +3763,8 @@
         "Sync failed",
         "✓ All games up to date",
         "✓ Complete: All games up to date",
+        "Launch Options Shortcut",
+        "Makes a game's launch options more accessible by adding a shortcut on each game's library page.",
         "English (kotaku) - https://kotaku.com/rss",
         "Changing position reloads the open Store game page. Other changes apply on the next page load.",
         "Instead of its Installed Files properties",
@@ -3533,6 +3810,7 @@
         "Include menus",
         "Include notifications",
         "Include overlay (and its windows)",
+        "Modify how Steam displays windows",
         "12-hour",
         "24-hour",
         "A PlayStation 5 shell for the Steam desktop client: PS5 Home Screen with your real games, Game Library, Control Center, PS5 game pages, a PS Store look for the store and wishlist, glass menus and smooth motion — every Steam function kept. Not affiliated with Sony Interactive Entertainment.",
@@ -3679,6 +3957,7 @@
         "Web pages",
         "What shows behind the glass. Acrylic needs the Lumina Extended plugin.",
         "Where the Store / Library / Community capsule sits; Left and Right use a second row.",
+        "The green look of old Steam on today's Steam client. Based on OldSteam by MapleAtMorning.",
         "The Steam you always wanted.",
         "Theme with a liquid simulation based on GLSL",
         "A moving background behind the blades, in the desktop client and Big Picture, rebuilt from the original dashboard's own animation. Works with both Light and Dark.",
@@ -3760,6 +4039,7 @@
         "Fine grain over the wallpaper.",
         "Garuda",
         "Gentoo",
+        "Grey as the theme is made, or tinted with the two colours under Colors. The steam-rice window (rice bowl button, top bar) has the same choice, plus matugen, and wins when set there.",
         "Heavy",
         "Hide What's New",
         "Hide megaphone and Big Picture buttons",
@@ -3792,10 +4072,12 @@
         "openSUSE",
         "store library community, instead of STORE LIBRARY COMMUNITY. They stay where Steam has them either way.",
         "A Serial Experiments Lain themed Steam client skin. Based on blueArchiveSteamSkin.",
+        "CRT hum, hover and click feedback, plus the navigation sounds and startup chime. Turn off for silence — the profile music has its own switch.",
         "Effects",
         "Off / Subtle / Full. Subtle adds a light CRT texture plus text-decode on hover; Full adds heavier scanlines, a fast refresh band, the occasional signal jolt and drawing menu borders. Pick Subtle if you are unsure.",
+        "Play Bôa - Duvet (the full track, once) when you open your Steam profile. Independent of the other sound effects.",
+        "Profile music (Duvet)",
         "Sound (hum / hover / click)",
-        "Synthesised CRT hum and UI clicks, generated with WebAudio - no audio files involved. Starts after your first click. Turn off if you want silence.",
         "# Plugin options (2)",
         "> Adds an icon to the left of the categories in the contact list.\n\n- No : Without icons.\n- Yes : With icons.",
         "> Allows settings tabs to be displayed vertically or horizontally.\n\n- Vertical : Default layout.\n- Horizontal : Horizontal layout for Millennium tabs only.\n- Horizontal (alt) : Horizontal layout for all skin tabs.",
@@ -3805,6 +4087,7 @@
         "> Choose whether to enable a blurred glow effect behind game capsules when hovering over them.\n\n- No : Use Steam's default capsule appearance.\n- Yes : Display a blurred glow based on the game's cover art.",
         "> Enabling this option hides the gift card section on the WebKit homepage.\n\n- No : Show the gift card section.\n- Yes : Hide the gift card section.",
         "> Restore the HLTB plugin interface to its default size.\n\n- No : Minimal size.\n- Yes : Vanilla size.",
+        "> Show total playtime and playtime over the last two weeks for non-Steam games in Recent Games.\n\n- No : Use Steam's default display.\n- Yes : Show playtime on the game card and in its hover popup.",
         "Achievement Manager sidebar view :",
         "Alternative view :",
         "Capsule glow :",
@@ -3819,15 +4102,18 @@
         "Library options (18)",
         "Minimal size",
         "No indicator",
+        "Non-Steam game playtime :",
         "Settings tabs layout :",
         "Sidebar options (16)",
         "Small buttons",
         "Vanilla size",
-        "Various options (12)",
+        "Various options (13)",
         "Vertical",
         "Webkit options (15)",
         "With indicator (full border)",
         "With indicator (top border only)",
+        "(Designed for the aero basic theme and still W.I.P) Changes the hue and saturation of the UI. For the custom setting, edit the file titled _UserPrefs.css in the skin's root folder.",
+        "Change UI Colors",
         "Always show the sidebar don't matter on which page \n[i]If you have this option disabled, the userpanel and download bar only show when you in library. I recommend to enable then the \"Sidebar only on hover\" option, to still have access to the userpanel and download bar in the store and community[/i]",
         "Darken gamepage banner",
         "Darken installed games",
@@ -4023,7 +4309,7 @@
         "With the header on, opening a chat closes the others. When off, a button lists all open chats",
         "[Recent] Only",
         "[Unreached Achievements] Only",
-        "A responsive Steam Store with compact recommendation shelves, optional four-column browsing, seasonal banner sizing and expanded game pages.",
+        "A responsive Steam Store with adaptable homepage shelves, optional four-column browsing, seasonal banner sizing and expanded game pages.",
         "Compact seasonal banners",
         "Four-column recommendations",
         "Measure recommendation loading",
@@ -4115,13 +4401,36 @@
         "What's New visibility",
         "Where the Store, Library, Community and profile tabs sit in the top bar.",
         "Zoom",
+        "Alternative App Page Styling",
+        "App Capsule Flag Color - In Cart",
+        "App Capsule Flag Color - In Library",
+        "App Capsule Flag Color - Misc",
+        "App Capsule Flag Color - Wishlist",
+        "App Reviews Color",
+        "Change flag color for \"In Cart\"",
+        "Change flag color for \"In Library\"",
+        "Change flag color for \"Wishlist\"",
+        "Change flag color for miscellaneous like \"Today's Deal\"",
+        "Change flag color for reviews",
+        "Color Accent",
+        "Discounts & price color based on Color Scheme",
         "Experimental Material-Theme Settings Modal.",
         "Experimental Settings Variant",
+        "Google Play's App Page Style.",
+        "Header Always Visible",
         "Makes all profiles in default Steam theme.",
         "Makes balance changes more noticeable.",
         "Makes store header always visible.",
         "Market",
         "Market History Balance Indication",
+        "Money Related based on Source Color",
+        "Primary",
+        "Primary Container",
+        "Secondary",
+        "Secondary Container",
+        "SteamDB",
+        "Tertiary",
+        "Tertiary Container",
         "@name Accent @description Highlights, selection, links and primary buttons",
         "@name Background @description Window background, title bar and game list",
         "@name Border @description Hairlines and outlines",
@@ -4144,6 +4453,7 @@
         "Graphite 2.0: show the Graphite logo while the main window loads.",
         "Graphite 2.0: what Home shows. Cockpit: your last game, friends online, downloads and recently played. Spotlight: your last game full-bleed. Bento: tiles for game, friends, downloads, playtime and collections. Library: Steam's library home.",
         "Graphite 2.0: what Library shows. Split: a searchable list and a large preview of the selected game. Grid: every cover at a glance. Rows: one row per collection. Steam: Steam's own library view. Game pages then take the full width.",
+        "Graphite 2.0: where the main window opens when Steam starts. Steam: as set in Steam's own settings. Home, Library or Store: that page. Last game: the page of the game you played last.",
         "Hide Add shelf",
         "Hide every scrollbar, in all windows and on the store and community pages. Scrolling with the wheel, touchpad and keys still works.",
         "Hide scrollbars",
@@ -4151,7 +4461,9 @@
         "Hide the \"What's New\" event row on Steam's library home. Applies where that home is shown: Clean, Classic, or Graphite 2.0 with Start page: Library.",
         "Hide the address bar above store and community pages (the tabs or side navigation and the page navigation already cover it). Works in every layout.",
         "Interface font. Inter is loaded from Google Fonts, System uses Segoe UI on Windows.",
+        "Last game",
         "Library view",
+        "Open at launch",
         "Rows",
         "Single row",
         "Split",
@@ -4159,7 +4471,25 @@
         "Start page",
         "Startup screen",
         "Store & community pages",
-        "A light, glassy Hatsune Miku theme for the Steam client: Miku teal accents, anime artwork backgrounds and readable text everywhere (library, game pages, downloads, friends & chat, settings, dialogs and menus)."
+        "Artwork first",
+        "Game details header",
+        "Game details layout",
+        "Header first",
+        "A light, glassy Hatsune Miku theme for the Steam client: Miku teal accents, anime artwork backgrounds and readable text everywhere (library, game pages, downloads, friends & chat, settings, dialogs and menus).",
+        "Acrylic Blur",
+        "Acrylic Opacity",
+        "Blur strength of acrylic panels",
+        "Edge refraction strength of the liquid glass",
+        "Frosted blur strength inside liquid glass",
+        "Glass Material",
+        "Liquid Blur",
+        "Liquid Glass",
+        "Liquid Glass refracts edges with specular rim; Acrylic is frosted blur; Off keeps classic transparent style",
+        "Liquid Opacity",
+        "Morph: nav menus share one in-page glass panel; Native: Steam default popups",
+        "Nav Menu",
+        "Tint opacity of acrylic panels",
+        "Tint opacity of the liquid glass panels"
       ],
       "machineDrafts": 1789,
       "nativeEntries": 27
@@ -4396,7 +4726,7 @@
       "name": "Gratitude - Gifted Games Reminder",
       "kind": "plugin",
       "repository": "BlythT/Gratitude-Millennium-Plugin",
-      "revision": "7247bdd57fae688decfcc7ce0b0a57a5fc8a13dd",
+      "revision": "e68498469ed4261d75b94cc296c2c20896d19b88",
       "extracted": 3,
       "sourceError": null,
       "languages": {
@@ -4642,7 +4972,7 @@
       "name": "Sortium",
       "kind": "plugin",
       "repository": "SalvadorCorreia/Sortium",
-      "revision": "85ada517e43fb4e597cf7852ef7e3201dbf28a9a",
+      "revision": "14c64ebfa948924b0a4f4e813e0446444990a80f",
       "extracted": 29,
       "sourceError": null,
       "languages": {
@@ -4842,6 +5172,63 @@
       }
     },
     {
+      "id": "plugin-UnculturedHack-steam-launch-args-shortcut",
+      "name": "Launch Options Shortcut",
+      "kind": "plugin",
+      "repository": "UnculturedHack/steam-launch-args-shortcut",
+      "revision": "0212a8fc05fd6f8dfe831afb4623613bbf477915",
+      "extracted": 2,
+      "sourceError": null,
+      "languages": {
+        "en": {
+          "translated": 2,
+          "missing": []
+        },
+        "zh-CN": {
+          "translated": 0,
+          "missing": [
+            "Launch Options Shortcut",
+            "Makes a game's launch options more accessible by adding a shortcut on each game's library page."
+          ]
+        },
+        "es": {
+          "translated": 0,
+          "missing": [
+            "Launch Options Shortcut",
+            "Makes a game's launch options more accessible by adding a shortcut on each game's library page."
+          ]
+        },
+        "fr": {
+          "translated": 0,
+          "missing": [
+            "Launch Options Shortcut",
+            "Makes a game's launch options more accessible by adding a shortcut on each game's library page."
+          ]
+        },
+        "de": {
+          "translated": 0,
+          "missing": [
+            "Launch Options Shortcut",
+            "Makes a game's launch options more accessible by adding a shortcut on each game's library page."
+          ]
+        },
+        "pt-BR": {
+          "translated": 0,
+          "missing": [
+            "Launch Options Shortcut",
+            "Makes a game's launch options more accessible by adding a shortcut on each game's library page."
+          ]
+        },
+        "ja": {
+          "translated": 0,
+          "missing": [
+            "Launch Options Shortcut",
+            "Makes a game's launch options more accessible by adding a shortcut on each game's library page."
+          ]
+        }
+      }
+    },
+    {
       "id": "plugin-Yohlo-protondb-library-badges",
       "name": "ProtonDB Library Badges",
       "kind": "plugin",
@@ -4924,7 +5311,7 @@
       "name": "RSS feed in whats new",
       "kind": "plugin",
       "repository": "diemonic1/RSS-feed-in-whats-new",
-      "revision": "e290bc5dd01d59cb2014db2274f9359f7609cd38",
+      "revision": "7fb8c312438396b409823d0ad79bc0cf6797faf8",
       "extracted": 16,
       "sourceError": null,
       "languages": {
@@ -5143,7 +5530,7 @@
       "name": "Size on Disk",
       "kind": "plugin",
       "repository": "k0d13/steam-size-on-disk",
-      "revision": "9e57508d7fdb39a3deb21dca050d71d4fb4595a7",
+      "revision": "5675548f9309d5652a6e34ffa69b726cea32ebf9",
       "extracted": 12,
       "sourceError": null,
       "languages": {
@@ -5728,7 +6115,7 @@
       "name": "Change Window Params",
       "kind": "plugin",
       "repository": "ricewind012/steam-change-window-params",
-      "revision": "bfa3e1d5f9afbec324be8e6d5f394e74d170a167",
+      "revision": "3c0801f84037d315babb380c243e0923cf2dc347",
       "extracted": 52,
       "sourceError": null,
       "languages": {
@@ -5737,7 +6124,7 @@
           "missing": []
         },
         "zh-CN": {
-          "translated": 45,
+          "translated": 44,
           "missing": [
             "Disable rounded corners on browser window. Possibly macOS/Windows 11 only",
             "Force X11 override redirect behavior on browser window",
@@ -5745,15 +6132,18 @@
             "If loading window dimensions from restore details, ignore the size. ",
             "Include menus",
             "Include notifications",
-            "Include overlay (and its windows)"
+            "Include overlay (and its windows)",
+            "Modify how Steam displays windows"
           ]
         },
         "es": {
-          "translated": 52,
-          "missing": []
+          "translated": 51,
+          "missing": [
+            "Modify how Steam displays windows"
+          ]
         },
         "fr": {
-          "translated": 45,
+          "translated": 44,
           "missing": [
             "Disable rounded corners on browser window. Possibly macOS/Windows 11 only",
             "Force X11 override redirect behavior on browser window",
@@ -5761,11 +6151,12 @@
             "If loading window dimensions from restore details, ignore the size. ",
             "Include menus",
             "Include notifications",
-            "Include overlay (and its windows)"
+            "Include overlay (and its windows)",
+            "Modify how Steam displays windows"
           ]
         },
         "de": {
-          "translated": 45,
+          "translated": 44,
           "missing": [
             "Disable rounded corners on browser window. Possibly macOS/Windows 11 only",
             "Force X11 override redirect behavior on browser window",
@@ -5773,11 +6164,12 @@
             "If loading window dimensions from restore details, ignore the size. ",
             "Include menus",
             "Include notifications",
-            "Include overlay (and its windows)"
+            "Include overlay (and its windows)",
+            "Modify how Steam displays windows"
           ]
         },
         "pt-BR": {
-          "translated": 45,
+          "translated": 44,
           "missing": [
             "Disable rounded corners on browser window. Possibly macOS/Windows 11 only",
             "Force X11 override redirect behavior on browser window",
@@ -5785,11 +6177,12 @@
             "If loading window dimensions from restore details, ignore the size. ",
             "Include menus",
             "Include notifications",
-            "Include overlay (and its windows)"
+            "Include overlay (and its windows)",
+            "Modify how Steam displays windows"
           ]
         },
         "ja": {
-          "translated": 45,
+          "translated": 44,
           "missing": [
             "Disable rounded corners on browser window. Possibly macOS/Windows 11 only",
             "Force X11 override redirect behavior on browser window",
@@ -5797,7 +6190,8 @@
             "If loading window dimensions from restore details, ignore the size. ",
             "Include menus",
             "Include notifications",
-            "Include overlay (and its windows)"
+            "Include overlay (and its windows)",
+            "Modify how Steam displays windows"
           ]
         }
       }
@@ -6002,7 +6396,7 @@
       "name": "TsukushiAria",
       "kind": "theme",
       "repository": "1739321142/TsukushiAria-theme",
-      "revision": "19d4a7061e53dc2db2d2f20d5207b199023433ca",
+      "revision": "b9a1a427036b102502684c8f21b7b9a138454e18",
       "extracted": 1,
       "sourceError": null,
       "languages": {
@@ -6041,7 +6435,7 @@
       "name": "PlayStation 5",
       "kind": "theme",
       "repository": "Blackhagwag/PlayStation-5-Theme",
-      "revision": "a97b1d4df63c92467d9eca1b3cffee36331db7dc",
+      "revision": "3fdb252da2263f17d98235517cd83254415743d4",
       "extracted": 86,
       "sourceError": null,
       "languages": {
@@ -6746,7 +7140,7 @@
       "name": "BlueArchive",
       "kind": "theme",
       "repository": "EugeneXXXie/blueArchiveSteamSkin",
-      "revision": "7900c02a30b390315dc2ff5e5a86815ceb9abb4e",
+      "revision": "7255a0e4da66cab3845adec6bc1fab999e06afe7",
       "extracted": 1,
       "sourceError": null,
       "languages": {
@@ -6785,7 +7179,7 @@
       "name": "STEAM OLED",
       "kind": "theme",
       "repository": "FalconFo/steam-oled",
-      "revision": "b799fbd8bed926cdd07eeee4b3eeee8795bfd0fd",
+      "revision": "cd0341a92545e289c2b1e233f92a554cca16af03",
       "extracted": 1,
       "sourceError": null,
       "languages": {
@@ -6836,7 +7230,7 @@
       "name": "Lumina",
       "kind": "theme",
       "repository": "Fisnetia/lumina",
-      "revision": "b5a1daa2dc7d877c6b236af46270a7121371a013",
+      "revision": "b4daa1cabc58b1d3a830bb4d058bc32d7ac833d0",
       "extracted": 59,
       "sourceError": null,
       "languages": {
@@ -7193,7 +7587,7 @@
       "name": "SteamUI-GoldenEra",
       "kind": "theme",
       "repository": "Jonius7/SteamUI-GoldenEra",
-      "revision": "7a452d3d66dd7b3b71f6af2914aacf5f48d3fd43",
+      "revision": "257ea45053b386397e482284b38c268fd61b73ce",
       "extracted": 46,
       "sourceError": null,
       "languages": {
@@ -7232,7 +7626,7 @@
       "name": "OldSteam",
       "kind": "theme",
       "repository": "MapleAtMorning/OldSteam-Theme",
-      "revision": "9a7214a90ddc3af1dae14786719103cd7c186e6e",
+      "revision": "a3471ceecfb1605f36add2010266be0731ce4aed",
       "extracted": 13,
       "sourceError": null,
       "languages": {
@@ -7267,11 +7661,62 @@
       }
     },
     {
+      "id": "theme-MattFor-steam-classic-vgui",
+      "name": "Classic VGUI",
+      "kind": "theme",
+      "repository": "MattFor/steam-classic-vgui",
+      "revision": "5c5a7f5904bab06b3e7f0ca86caa1dc3bb8eb688",
+      "extracted": 13,
+      "sourceError": null,
+      "languages": {
+        "en": {
+          "translated": 13,
+          "missing": []
+        },
+        "zh-CN": {
+          "translated": 12,
+          "missing": [
+            "The green look of old Steam on today's Steam client. Based on OldSteam by MapleAtMorning."
+          ]
+        },
+        "es": {
+          "translated": 12,
+          "missing": [
+            "The green look of old Steam on today's Steam client. Based on OldSteam by MapleAtMorning."
+          ]
+        },
+        "fr": {
+          "translated": 12,
+          "missing": [
+            "The green look of old Steam on today's Steam client. Based on OldSteam by MapleAtMorning."
+          ]
+        },
+        "de": {
+          "translated": 12,
+          "missing": [
+            "The green look of old Steam on today's Steam client. Based on OldSteam by MapleAtMorning."
+          ]
+        },
+        "pt-BR": {
+          "translated": 12,
+          "missing": [
+            "The green look of old Steam on today's Steam client. Based on OldSteam by MapleAtMorning."
+          ]
+        },
+        "ja": {
+          "translated": 12,
+          "missing": [
+            "The green look of old Steam on today's Steam client. Based on OldSteam by MapleAtMorning."
+          ]
+        }
+      }
+    },
+    {
       "id": "theme-NVHT-Steam-Enhanced",
       "name": "Steam Enhanced",
       "kind": "theme",
       "repository": "NVHT/Steam-Enhanced",
-      "revision": "80ff0ddb8c6dc375fdd24a0f70970d268609fedc",
+      "revision": "6b19607908022729acda8a0cbcde3c58de1b7c07",
       "extracted": 1,
       "sourceError": null,
       "languages": {
@@ -7322,7 +7767,7 @@
       "name": "Neon in the woods",
       "kind": "theme",
       "repository": "NotKuromi/NeonInTheWoods",
-      "revision": "00769992cbeed35c5790777b71404320778b3ccb",
+      "revision": "a97cc2f17203d8f41b4e64c32a0aa64307881500",
       "extracted": 1,
       "sourceError": null,
       "languages": {
@@ -7910,22 +8355,23 @@
       "name": "steam-rice",
       "kind": "theme",
       "repository": "Plyxen/steam-rice",
-      "revision": "2d6940b213ecf24af5243b005c7b32aa8de1f527",
-      "extracted": 62,
+      "revision": "9cb5bd5e2b3c610446c0f836509c20ceea7668ae",
+      "extracted": 65,
       "sourceError": null,
       "languages": {
         "en": {
-          "translated": 62,
+          "translated": 65,
           "missing": []
         },
         "zh-CN": {
-          "translated": 16,
+          "translated": 17,
           "missing": [
             "A dot that lights up under the mouse, instead of - [] x. The buttons keep their size and place.",
             "Alpine",
             "Arch",
             "Artix",
             "CachyOS",
+            "Colours",
             "Debian",
             "Dots in the window buttons",
             "EndeavourOS",
@@ -7935,6 +8381,7 @@
             "Fine grain over the wallpaper.",
             "Garuda",
             "Gentoo",
+            "Grey as the theme is made, or tinted with the two colours under Colors. The steam-rice window (rice bowl button, top bar) has the same choice, plus matugen, and wins when set there.",
             "Heavy",
             "Hide What's New",
             "Hide megaphone and Big Picture buttons",
@@ -7970,13 +8417,14 @@
           ]
         },
         "es": {
-          "translated": 16,
+          "translated": 17,
           "missing": [
             "A dot that lights up under the mouse, instead of - [] x. The buttons keep their size and place.",
             "Alpine",
             "Arch",
             "Artix",
             "CachyOS",
+            "Colours",
             "Debian",
             "Dots in the window buttons",
             "EndeavourOS",
@@ -7986,6 +8434,7 @@
             "Fine grain over the wallpaper.",
             "Garuda",
             "Gentoo",
+            "Grey as the theme is made, or tinted with the two colours under Colors. The steam-rice window (rice bowl button, top bar) has the same choice, plus matugen, and wins when set there.",
             "Heavy",
             "Hide What's New",
             "Hide megaphone and Big Picture buttons",
@@ -8021,13 +8470,14 @@
           ]
         },
         "fr": {
-          "translated": 16,
+          "translated": 17,
           "missing": [
             "A dot that lights up under the mouse, instead of - [] x. The buttons keep their size and place.",
             "Alpine",
             "Arch",
             "Artix",
             "CachyOS",
+            "Colours",
             "Debian",
             "Dots in the window buttons",
             "EndeavourOS",
@@ -8037,6 +8487,7 @@
             "Fine grain over the wallpaper.",
             "Garuda",
             "Gentoo",
+            "Grey as the theme is made, or tinted with the two colours under Colors. The steam-rice window (rice bowl button, top bar) has the same choice, plus matugen, and wins when set there.",
             "Heavy",
             "Hide What's New",
             "Hide megaphone and Big Picture buttons",
@@ -8072,13 +8523,14 @@
           ]
         },
         "de": {
-          "translated": 16,
+          "translated": 17,
           "missing": [
             "A dot that lights up under the mouse, instead of - [] x. The buttons keep their size and place.",
             "Alpine",
             "Arch",
             "Artix",
             "CachyOS",
+            "Colours",
             "Debian",
             "Dots in the window buttons",
             "EndeavourOS",
@@ -8088,6 +8540,7 @@
             "Fine grain over the wallpaper.",
             "Garuda",
             "Gentoo",
+            "Grey as the theme is made, or tinted with the two colours under Colors. The steam-rice window (rice bowl button, top bar) has the same choice, plus matugen, and wins when set there.",
             "Heavy",
             "Hide What's New",
             "Hide megaphone and Big Picture buttons",
@@ -8123,13 +8576,14 @@
           ]
         },
         "pt-BR": {
-          "translated": 16,
+          "translated": 17,
           "missing": [
             "A dot that lights up under the mouse, instead of - [] x. The buttons keep their size and place.",
             "Alpine",
             "Arch",
             "Artix",
             "CachyOS",
+            "Colours",
             "Debian",
             "Dots in the window buttons",
             "EndeavourOS",
@@ -8139,6 +8593,7 @@
             "Fine grain over the wallpaper.",
             "Garuda",
             "Gentoo",
+            "Grey as the theme is made, or tinted with the two colours under Colors. The steam-rice window (rice bowl button, top bar) has the same choice, plus matugen, and wins when set there.",
             "Heavy",
             "Hide What's New",
             "Hide megaphone and Big Picture buttons",
@@ -8174,13 +8629,14 @@
           ]
         },
         "ja": {
-          "translated": 16,
+          "translated": 17,
           "missing": [
             "A dot that lights up under the mouse, instead of - [] x. The buttons keep their size and place.",
             "Alpine",
             "Arch",
             "Artix",
             "CachyOS",
+            "Colours",
             "Debian",
             "Dots in the window buttons",
             "EndeavourOS",
@@ -8190,6 +8646,7 @@
             "Fine grain over the wallpaper.",
             "Garuda",
             "Gentoo",
+            "Grey as the theme is made, or tinted with the two colours under Colors. The steam-rice window (rice bowl button, top bar) has the same choice, plus matugen, and wins when set there.",
             "Heavy",
             "Hide What's New",
             "Hide megaphone and Big Picture buttons",
@@ -8231,7 +8688,7 @@
       "name": "Metro by Rose",
       "kind": "theme",
       "repository": "RoseTheFlower/MetroSteam",
-      "revision": "4e71ca7cf0b494e7dff6eeb4c4d3a75979d1db7d",
+      "revision": "5c7d71b31d2610565c724b2246866158e5ae6ba9",
       "extracted": 1,
       "sourceError": null,
       "languages": {
@@ -8270,84 +8727,96 @@
       "name": "Lain",
       "kind": "theme",
       "repository": "SUmmerLunchhh/Lain_Steam_Theme",
-      "revision": "20f5ddf09bac79e686991993d2f71c7c610c6b86",
-      "extracted": 10,
+      "revision": "953f40733a4d018437041638b800714813df45a1",
+      "extracted": 12,
       "sourceError": null,
       "languages": {
         "en": {
-          "translated": 10,
+          "translated": 12,
           "missing": []
         },
         "zh-CN": {
           "translated": 3,
           "missing": [
             "A Serial Experiments Lain themed Steam client skin. Based on blueArchiveSteamSkin.",
+            "CRT hum, hover and click feedback, plus the navigation sounds and startup chime. Turn off for silence — the profile music has its own switch.",
             "Effects",
             "Full",
             "Off",
             "Off / Subtle / Full. Subtle adds a light CRT texture plus text-decode on hover; Full adds heavier scanlines, a fast refresh band, the occasional signal jolt and drawing menu borders. Pick Subtle if you are unsure.",
-            "Sound (hum / hover / click)",
-            "Synthesised CRT hum and UI clicks, generated with WebAudio - no audio files involved. Starts after your first click. Turn off if you want silence."
+            "Play Bôa - Duvet (the full track, once) when you open your Steam profile. Independent of the other sound effects.",
+            "Profile music (Duvet)",
+            "Sound (hum / hover / click)"
           ]
         },
         "es": {
           "translated": 3,
           "missing": [
             "A Serial Experiments Lain themed Steam client skin. Based on blueArchiveSteamSkin.",
+            "CRT hum, hover and click feedback, plus the navigation sounds and startup chime. Turn off for silence — the profile music has its own switch.",
             "Effects",
             "Full",
             "Off",
             "Off / Subtle / Full. Subtle adds a light CRT texture plus text-decode on hover; Full adds heavier scanlines, a fast refresh band, the occasional signal jolt and drawing menu borders. Pick Subtle if you are unsure.",
-            "Sound (hum / hover / click)",
-            "Synthesised CRT hum and UI clicks, generated with WebAudio - no audio files involved. Starts after your first click. Turn off if you want silence."
+            "Play Bôa - Duvet (the full track, once) when you open your Steam profile. Independent of the other sound effects.",
+            "Profile music (Duvet)",
+            "Sound (hum / hover / click)"
           ]
         },
         "fr": {
           "translated": 3,
           "missing": [
             "A Serial Experiments Lain themed Steam client skin. Based on blueArchiveSteamSkin.",
+            "CRT hum, hover and click feedback, plus the navigation sounds and startup chime. Turn off for silence — the profile music has its own switch.",
             "Effects",
             "Full",
             "Off",
             "Off / Subtle / Full. Subtle adds a light CRT texture plus text-decode on hover; Full adds heavier scanlines, a fast refresh band, the occasional signal jolt and drawing menu borders. Pick Subtle if you are unsure.",
-            "Sound (hum / hover / click)",
-            "Synthesised CRT hum and UI clicks, generated with WebAudio - no audio files involved. Starts after your first click. Turn off if you want silence."
+            "Play Bôa - Duvet (the full track, once) when you open your Steam profile. Independent of the other sound effects.",
+            "Profile music (Duvet)",
+            "Sound (hum / hover / click)"
           ]
         },
         "de": {
           "translated": 3,
           "missing": [
             "A Serial Experiments Lain themed Steam client skin. Based on blueArchiveSteamSkin.",
+            "CRT hum, hover and click feedback, plus the navigation sounds and startup chime. Turn off for silence — the profile music has its own switch.",
             "Effects",
             "Full",
             "Off",
             "Off / Subtle / Full. Subtle adds a light CRT texture plus text-decode on hover; Full adds heavier scanlines, a fast refresh band, the occasional signal jolt and drawing menu borders. Pick Subtle if you are unsure.",
-            "Sound (hum / hover / click)",
-            "Synthesised CRT hum and UI clicks, generated with WebAudio - no audio files involved. Starts after your first click. Turn off if you want silence."
+            "Play Bôa - Duvet (the full track, once) when you open your Steam profile. Independent of the other sound effects.",
+            "Profile music (Duvet)",
+            "Sound (hum / hover / click)"
           ]
         },
         "pt-BR": {
           "translated": 3,
           "missing": [
             "A Serial Experiments Lain themed Steam client skin. Based on blueArchiveSteamSkin.",
+            "CRT hum, hover and click feedback, plus the navigation sounds and startup chime. Turn off for silence — the profile music has its own switch.",
             "Effects",
             "Full",
             "Off",
             "Off / Subtle / Full. Subtle adds a light CRT texture plus text-decode on hover; Full adds heavier scanlines, a fast refresh band, the occasional signal jolt and drawing menu borders. Pick Subtle if you are unsure.",
-            "Sound (hum / hover / click)",
-            "Synthesised CRT hum and UI clicks, generated with WebAudio - no audio files involved. Starts after your first click. Turn off if you want silence."
+            "Play Bôa - Duvet (the full track, once) when you open your Steam profile. Independent of the other sound effects.",
+            "Profile music (Duvet)",
+            "Sound (hum / hover / click)"
           ]
         },
         "ja": {
           "translated": 3,
           "missing": [
             "A Serial Experiments Lain themed Steam client skin. Based on blueArchiveSteamSkin.",
+            "CRT hum, hover and click feedback, plus the navigation sounds and startup chime. Turn off for silence — the profile music has its own switch.",
             "Effects",
             "Full",
             "Off",
             "Off / Subtle / Full. Subtle adds a light CRT texture plus text-decode on hover; Full adds heavier scanlines, a fast refresh band, the occasional signal jolt and drawing menu borders. Pick Subtle if you are unsure.",
-            "Sound (hum / hover / click)",
-            "Synthesised CRT hum and UI clicks, generated with WebAudio - no audio files involved. Starts after your first click. Turn off if you want silence."
+            "Play Bôa - Duvet (the full track, once) when you open your Steam profile. Independent of the other sound effects.",
+            "Profile music (Duvet)",
+            "Sound (hum / hover / click)"
           ]
         }
       }
@@ -8357,12 +8826,12 @@
       "name": "Minimal Dark",
       "kind": "theme",
       "repository": "SaiyajinK/Minimal-Dark-for-Steam",
-      "revision": "46e0d0772a6d8639b39b66331703a2c93d30c318",
-      "extracted": 497,
+      "revision": "91bd13cc66385dbdd9d836b64e9da6310642a2ef",
+      "extracted": 499,
       "sourceError": null,
       "languages": {
         "en": {
-          "translated": 497,
+          "translated": 499,
           "missing": []
         },
         "zh-CN": {
@@ -8377,6 +8846,7 @@
             "> Choose whether to enable a blurred glow effect behind game capsules when hovering over them.\n\n- No : Use Steam's default capsule appearance.\n- Yes : Display a blurred glow based on the game's cover art.",
             "> Enabling this option hides the gift card section on the WebKit homepage.\n\n- No : Show the gift card section.\n- Yes : Hide the gift card section.",
             "> Restore the HLTB plugin interface to its default size.\n\n- No : Minimal size.\n- Yes : Vanilla size.",
+            "> Show total playtime and playtime over the last two weeks for non-Steam games in Recent Games.\n\n- No : Use Steam's default display.\n- Yes : Show playtime on the game card and in its hover popup.",
             "Achievement Manager sidebar view :",
             "Alternative view :",
             "Capsule glow :",
@@ -8391,11 +8861,12 @@
             "Library options (18)",
             "Minimal size",
             "No indicator",
+            "Non-Steam game playtime :",
             "Settings tabs layout :",
             "Sidebar options (16)",
             "Small buttons",
             "Vanilla size",
-            "Various options (12)",
+            "Various options (13)",
             "Vertical",
             "Webkit options (15)",
             "With indicator (full border)",
@@ -8414,6 +8885,7 @@
             "> Choose whether to enable a blurred glow effect behind game capsules when hovering over them.\n\n- No : Use Steam's default capsule appearance.\n- Yes : Display a blurred glow based on the game's cover art.",
             "> Enabling this option hides the gift card section on the WebKit homepage.\n\n- No : Show the gift card section.\n- Yes : Hide the gift card section.",
             "> Restore the HLTB plugin interface to its default size.\n\n- No : Minimal size.\n- Yes : Vanilla size.",
+            "> Show total playtime and playtime over the last two weeks for non-Steam games in Recent Games.\n\n- No : Use Steam's default display.\n- Yes : Show playtime on the game card and in its hover popup.",
             "Achievement Manager sidebar view :",
             "Alternative view :",
             "Capsule glow :",
@@ -8428,11 +8900,12 @@
             "Library options (18)",
             "Minimal size",
             "No indicator",
+            "Non-Steam game playtime :",
             "Settings tabs layout :",
             "Sidebar options (16)",
             "Small buttons",
             "Vanilla size",
-            "Various options (12)",
+            "Various options (13)",
             "Vertical",
             "Webkit options (15)",
             "With indicator (full border)",
@@ -8451,6 +8924,7 @@
             "> Choose whether to enable a blurred glow effect behind game capsules when hovering over them.\n\n- No : Use Steam's default capsule appearance.\n- Yes : Display a blurred glow based on the game's cover art.",
             "> Enabling this option hides the gift card section on the WebKit homepage.\n\n- No : Show the gift card section.\n- Yes : Hide the gift card section.",
             "> Restore the HLTB plugin interface to its default size.\n\n- No : Minimal size.\n- Yes : Vanilla size.",
+            "> Show total playtime and playtime over the last two weeks for non-Steam games in Recent Games.\n\n- No : Use Steam's default display.\n- Yes : Show playtime on the game card and in its hover popup.",
             "Achievement Manager sidebar view :",
             "Alternative view :",
             "Capsule glow :",
@@ -8465,11 +8939,12 @@
             "Library options (18)",
             "Minimal size",
             "No indicator",
+            "Non-Steam game playtime :",
             "Settings tabs layout :",
             "Sidebar options (16)",
             "Small buttons",
             "Vanilla size",
-            "Various options (12)",
+            "Various options (13)",
             "Vertical",
             "Webkit options (15)",
             "With indicator (full border)",
@@ -8488,6 +8963,7 @@
             "> Choose whether to enable a blurred glow effect behind game capsules when hovering over them.\n\n- No : Use Steam's default capsule appearance.\n- Yes : Display a blurred glow based on the game's cover art.",
             "> Enabling this option hides the gift card section on the WebKit homepage.\n\n- No : Show the gift card section.\n- Yes : Hide the gift card section.",
             "> Restore the HLTB plugin interface to its default size.\n\n- No : Minimal size.\n- Yes : Vanilla size.",
+            "> Show total playtime and playtime over the last two weeks for non-Steam games in Recent Games.\n\n- No : Use Steam's default display.\n- Yes : Show playtime on the game card and in its hover popup.",
             "Achievement Manager sidebar view :",
             "Alternative view :",
             "Capsule glow :",
@@ -8502,11 +8978,12 @@
             "Library options (18)",
             "Minimal size",
             "No indicator",
+            "Non-Steam game playtime :",
             "Settings tabs layout :",
             "Sidebar options (16)",
             "Small buttons",
             "Vanilla size",
-            "Various options (12)",
+            "Various options (13)",
             "Vertical",
             "Webkit options (15)",
             "With indicator (full border)",
@@ -8525,6 +9002,7 @@
             "> Choose whether to enable a blurred glow effect behind game capsules when hovering over them.\n\n- No : Use Steam's default capsule appearance.\n- Yes : Display a blurred glow based on the game's cover art.",
             "> Enabling this option hides the gift card section on the WebKit homepage.\n\n- No : Show the gift card section.\n- Yes : Hide the gift card section.",
             "> Restore the HLTB plugin interface to its default size.\n\n- No : Minimal size.\n- Yes : Vanilla size.",
+            "> Show total playtime and playtime over the last two weeks for non-Steam games in Recent Games.\n\n- No : Use Steam's default display.\n- Yes : Show playtime on the game card and in its hover popup.",
             "Achievement Manager sidebar view :",
             "Alternative view :",
             "Capsule glow :",
@@ -8539,11 +9017,12 @@
             "Library options (18)",
             "Minimal size",
             "No indicator",
+            "Non-Steam game playtime :",
             "Settings tabs layout :",
             "Sidebar options (16)",
             "Small buttons",
             "Vanilla size",
-            "Various options (12)",
+            "Various options (13)",
             "Vertical",
             "Webkit options (15)",
             "With indicator (full border)",
@@ -8562,6 +9041,7 @@
             "> Choose whether to enable a blurred glow effect behind game capsules when hovering over them.\n\n- No : Use Steam's default capsule appearance.\n- Yes : Display a blurred glow based on the game's cover art.",
             "> Enabling this option hides the gift card section on the WebKit homepage.\n\n- No : Show the gift card section.\n- Yes : Hide the gift card section.",
             "> Restore the HLTB plugin interface to its default size.\n\n- No : Minimal size.\n- Yes : Vanilla size.",
+            "> Show total playtime and playtime over the last two weeks for non-Steam games in Recent Games.\n\n- No : Use Steam's default display.\n- Yes : Show playtime on the game card and in its hover popup.",
             "Achievement Manager sidebar view :",
             "Alternative view :",
             "Capsule glow :",
@@ -8576,11 +9056,12 @@
             "Library options (18)",
             "Minimal size",
             "No indicator",
+            "Non-Steam game playtime :",
             "Settings tabs layout :",
             "Sidebar options (16)",
             "Small buttons",
             "Vanilla size",
-            "Various options (12)",
+            "Various options (13)",
             "Vertical",
             "Webkit options (15)",
             "With indicator (full border)",
@@ -8594,7 +9075,7 @@
       "name": "Aero XP",
       "kind": "theme",
       "repository": "Sennanon87/AeroXP",
-      "revision": "06055fea6a0a41645c1d7fd77669be24dc59da99",
+      "revision": "7f92553b91619bcece45c97a04bb08ca4180bfc0",
       "extracted": 68,
       "sourceError": null,
       "languages": {
@@ -8603,28 +9084,46 @@
           "missing": []
         },
         "zh-CN": {
-          "translated": 68,
-          "missing": []
+          "translated": 66,
+          "missing": [
+            "(Designed for the aero basic theme and still W.I.P) Changes the hue and saturation of the UI. For the custom setting, edit the file titled _UserPrefs.css in the skin's root folder.",
+            "Change UI Colors"
+          ]
         },
         "es": {
-          "translated": 68,
-          "missing": []
+          "translated": 66,
+          "missing": [
+            "(Designed for the aero basic theme and still W.I.P) Changes the hue and saturation of the UI. For the custom setting, edit the file titled _UserPrefs.css in the skin's root folder.",
+            "Change UI Colors"
+          ]
         },
         "fr": {
-          "translated": 68,
-          "missing": []
+          "translated": 66,
+          "missing": [
+            "(Designed for the aero basic theme and still W.I.P) Changes the hue and saturation of the UI. For the custom setting, edit the file titled _UserPrefs.css in the skin's root folder.",
+            "Change UI Colors"
+          ]
         },
         "de": {
-          "translated": 68,
-          "missing": []
+          "translated": 66,
+          "missing": [
+            "(Designed for the aero basic theme and still W.I.P) Changes the hue and saturation of the UI. For the custom setting, edit the file titled _UserPrefs.css in the skin's root folder.",
+            "Change UI Colors"
+          ]
         },
         "pt-BR": {
-          "translated": 68,
-          "missing": []
+          "translated": 66,
+          "missing": [
+            "(Designed for the aero basic theme and still W.I.P) Changes the hue and saturation of the UI. For the custom setting, edit the file titled _UserPrefs.css in the skin's root folder.",
+            "Change UI Colors"
+          ]
         },
         "ja": {
-          "translated": 68,
-          "missing": []
+          "translated": 66,
+          "missing": [
+            "(Designed for the aero basic theme and still W.I.P) Changes the hue and saturation of the UI. For the custom setting, edit the file titled _UserPrefs.css in the skin's root folder.",
+            "Change UI Colors"
+          ]
         }
       }
     },
@@ -8750,7 +9249,7 @@
       "name": "Glass Dusk",
       "kind": "theme",
       "repository": "Yareli0i/glass-dusk",
-      "revision": "ed28a88f46af79e604451977fed307a8523a2105",
+      "revision": "31c9b9edfe14162491364387083bcfbb4cf026be",
       "extracted": 135,
       "sourceError": null,
       "languages": {
@@ -9995,7 +10494,7 @@
       "name": "Classic Steam Library",
       "kind": "theme",
       "repository": "eyedine2/Classic-Steam-Library",
-      "revision": "ca2e4a36911832d027153a3c83791b58007122d6",
+      "revision": "7df3116c0369dd7e81bb0a3f12f0b47ce49dffd2",
       "extracted": 5,
       "sourceError": null,
       "languages": {
@@ -10034,7 +10533,7 @@
       "name": "UltraWide",
       "kind": "theme",
       "repository": "guyonphone/UltraWide",
-      "revision": "93fd489a8a0157350caf034d64a0895bb939d320",
+      "revision": "045092b59aa2ea2a249621b86c514f58d8af871d",
       "extracted": 10,
       "sourceError": null,
       "languages": {
@@ -10045,7 +10544,7 @@
         "zh-CN": {
           "translated": 2,
           "missing": [
-            "A responsive Steam Store with compact recommendation shelves, optional four-column browsing, seasonal banner sizing and expanded game pages.",
+            "A responsive Steam Store with adaptable homepage shelves, optional four-column browsing, seasonal banner sizing and expanded game pages.",
             "Compact seasonal banners",
             "Four-column recommendations",
             "Measure recommendation loading",
@@ -10058,7 +10557,7 @@
         "es": {
           "translated": 2,
           "missing": [
-            "A responsive Steam Store with compact recommendation shelves, optional four-column browsing, seasonal banner sizing and expanded game pages.",
+            "A responsive Steam Store with adaptable homepage shelves, optional four-column browsing, seasonal banner sizing and expanded game pages.",
             "Compact seasonal banners",
             "Four-column recommendations",
             "Measure recommendation loading",
@@ -10071,7 +10570,7 @@
         "fr": {
           "translated": 2,
           "missing": [
-            "A responsive Steam Store with compact recommendation shelves, optional four-column browsing, seasonal banner sizing and expanded game pages.",
+            "A responsive Steam Store with adaptable homepage shelves, optional four-column browsing, seasonal banner sizing and expanded game pages.",
             "Compact seasonal banners",
             "Four-column recommendations",
             "Measure recommendation loading",
@@ -10084,7 +10583,7 @@
         "de": {
           "translated": 2,
           "missing": [
-            "A responsive Steam Store with compact recommendation shelves, optional four-column browsing, seasonal banner sizing and expanded game pages.",
+            "A responsive Steam Store with adaptable homepage shelves, optional four-column browsing, seasonal banner sizing and expanded game pages.",
             "Compact seasonal banners",
             "Four-column recommendations",
             "Measure recommendation loading",
@@ -10097,7 +10596,7 @@
         "pt-BR": {
           "translated": 2,
           "missing": [
-            "A responsive Steam Store with compact recommendation shelves, optional four-column browsing, seasonal banner sizing and expanded game pages.",
+            "A responsive Steam Store with adaptable homepage shelves, optional four-column browsing, seasonal banner sizing and expanded game pages.",
             "Compact seasonal banners",
             "Four-column recommendations",
             "Measure recommendation loading",
@@ -10110,7 +10609,7 @@
         "ja": {
           "translated": 2,
           "missing": [
-            "A responsive Steam Store with compact recommendation shelves, optional four-column browsing, seasonal banner sizing and expanded game pages.",
+            "A responsive Steam Store with adaptable homepage shelves, optional four-column browsing, seasonal banner sizing and expanded game pages.",
             "Compact seasonal banners",
             "Four-column recommendations",
             "Measure recommendation loading",
@@ -10799,84 +11298,222 @@
       "name": "Material",
       "kind": "theme",
       "repository": "kuska1/Material-Theme",
-      "revision": "345ea6e02fdec5d0f08c6481a6c12a288ab31a56",
-      "extracted": 192,
+      "revision": "af43add06cfdfa6c2de9c25f1994af7a3f6cf59b",
+      "extracted": 212,
       "sourceError": null,
       "languages": {
         "en": {
-          "translated": 192,
+          "translated": 212,
           "missing": []
         },
         "zh-CN": {
-          "translated": 185,
+          "translated": 182,
           "missing": [
+            "Alternative App Page Styling",
+            "App Capsule Flag Color - In Cart",
+            "App Capsule Flag Color - In Library",
+            "App Capsule Flag Color - Misc",
+            "App Capsule Flag Color - Wishlist",
+            "App Reviews Color",
+            "Change flag color for \"In Cart\"",
+            "Change flag color for \"In Library\"",
+            "Change flag color for \"Wishlist\"",
+            "Change flag color for miscellaneous like \"Today's Deal\"",
+            "Change flag color for reviews",
+            "Color Accent",
+            "Discounts & price color based on Color Scheme",
             "Experimental Material-Theme Settings Modal.",
             "Experimental Settings Variant",
+            "Google Play's App Page Style.",
+            "Header Always Visible",
             "Makes all profiles in default Steam theme.",
             "Makes balance changes more noticeable.",
             "Makes store header always visible.",
             "Market",
-            "Market History Balance Indication"
+            "Market History Balance Indication",
+            "Money Related based on Source Color",
+            "Primary",
+            "Primary Container",
+            "Secondary",
+            "Secondary Container",
+            "SteamDB",
+            "Tertiary",
+            "Tertiary Container"
           ]
         },
         "es": {
-          "translated": 185,
+          "translated": 182,
           "missing": [
+            "Alternative App Page Styling",
+            "App Capsule Flag Color - In Cart",
+            "App Capsule Flag Color - In Library",
+            "App Capsule Flag Color - Misc",
+            "App Capsule Flag Color - Wishlist",
+            "App Reviews Color",
+            "Change flag color for \"In Cart\"",
+            "Change flag color for \"In Library\"",
+            "Change flag color for \"Wishlist\"",
+            "Change flag color for miscellaneous like \"Today's Deal\"",
+            "Change flag color for reviews",
+            "Color Accent",
+            "Discounts & price color based on Color Scheme",
             "Experimental Material-Theme Settings Modal.",
             "Experimental Settings Variant",
+            "Google Play's App Page Style.",
+            "Header Always Visible",
             "Makes all profiles in default Steam theme.",
             "Makes balance changes more noticeable.",
             "Makes store header always visible.",
             "Market",
-            "Market History Balance Indication"
+            "Market History Balance Indication",
+            "Money Related based on Source Color",
+            "Primary",
+            "Primary Container",
+            "Secondary",
+            "Secondary Container",
+            "SteamDB",
+            "Tertiary",
+            "Tertiary Container"
           ]
         },
         "fr": {
-          "translated": 185,
+          "translated": 182,
           "missing": [
+            "Alternative App Page Styling",
+            "App Capsule Flag Color - In Cart",
+            "App Capsule Flag Color - In Library",
+            "App Capsule Flag Color - Misc",
+            "App Capsule Flag Color - Wishlist",
+            "App Reviews Color",
+            "Change flag color for \"In Cart\"",
+            "Change flag color for \"In Library\"",
+            "Change flag color for \"Wishlist\"",
+            "Change flag color for miscellaneous like \"Today's Deal\"",
+            "Change flag color for reviews",
+            "Color Accent",
+            "Discounts & price color based on Color Scheme",
             "Experimental Material-Theme Settings Modal.",
             "Experimental Settings Variant",
+            "Google Play's App Page Style.",
+            "Header Always Visible",
             "Makes all profiles in default Steam theme.",
             "Makes balance changes more noticeable.",
             "Makes store header always visible.",
             "Market",
-            "Market History Balance Indication"
+            "Market History Balance Indication",
+            "Money Related based on Source Color",
+            "Primary",
+            "Primary Container",
+            "Secondary",
+            "Secondary Container",
+            "SteamDB",
+            "Tertiary",
+            "Tertiary Container"
           ]
         },
         "de": {
-          "translated": 185,
+          "translated": 182,
           "missing": [
+            "Alternative App Page Styling",
+            "App Capsule Flag Color - In Cart",
+            "App Capsule Flag Color - In Library",
+            "App Capsule Flag Color - Misc",
+            "App Capsule Flag Color - Wishlist",
+            "App Reviews Color",
+            "Change flag color for \"In Cart\"",
+            "Change flag color for \"In Library\"",
+            "Change flag color for \"Wishlist\"",
+            "Change flag color for miscellaneous like \"Today's Deal\"",
+            "Change flag color for reviews",
+            "Color Accent",
+            "Discounts & price color based on Color Scheme",
             "Experimental Material-Theme Settings Modal.",
             "Experimental Settings Variant",
+            "Google Play's App Page Style.",
+            "Header Always Visible",
             "Makes all profiles in default Steam theme.",
             "Makes balance changes more noticeable.",
             "Makes store header always visible.",
             "Market",
-            "Market History Balance Indication"
+            "Market History Balance Indication",
+            "Money Related based on Source Color",
+            "Primary",
+            "Primary Container",
+            "Secondary",
+            "Secondary Container",
+            "SteamDB",
+            "Tertiary",
+            "Tertiary Container"
           ]
         },
         "pt-BR": {
-          "translated": 185,
+          "translated": 182,
           "missing": [
+            "Alternative App Page Styling",
+            "App Capsule Flag Color - In Cart",
+            "App Capsule Flag Color - In Library",
+            "App Capsule Flag Color - Misc",
+            "App Capsule Flag Color - Wishlist",
+            "App Reviews Color",
+            "Change flag color for \"In Cart\"",
+            "Change flag color for \"In Library\"",
+            "Change flag color for \"Wishlist\"",
+            "Change flag color for miscellaneous like \"Today's Deal\"",
+            "Change flag color for reviews",
+            "Color Accent",
+            "Discounts & price color based on Color Scheme",
             "Experimental Material-Theme Settings Modal.",
             "Experimental Settings Variant",
+            "Google Play's App Page Style.",
+            "Header Always Visible",
             "Makes all profiles in default Steam theme.",
             "Makes balance changes more noticeable.",
             "Makes store header always visible.",
             "Market",
-            "Market History Balance Indication"
+            "Market History Balance Indication",
+            "Money Related based on Source Color",
+            "Primary",
+            "Primary Container",
+            "Secondary",
+            "Secondary Container",
+            "SteamDB",
+            "Tertiary",
+            "Tertiary Container"
           ]
         },
         "ja": {
-          "translated": 185,
+          "translated": 182,
           "missing": [
+            "Alternative App Page Styling",
+            "App Capsule Flag Color - In Cart",
+            "App Capsule Flag Color - In Library",
+            "App Capsule Flag Color - Misc",
+            "App Capsule Flag Color - Wishlist",
+            "App Reviews Color",
+            "Change flag color for \"In Cart\"",
+            "Change flag color for \"In Library\"",
+            "Change flag color for \"Wishlist\"",
+            "Change flag color for miscellaneous like \"Today's Deal\"",
+            "Change flag color for reviews",
+            "Color Accent",
+            "Discounts & price color based on Color Scheme",
             "Experimental Material-Theme Settings Modal.",
             "Experimental Settings Variant",
+            "Google Play's App Page Style.",
+            "Header Always Visible",
             "Makes all profiles in default Steam theme.",
             "Makes balance changes more noticeable.",
             "Makes store header always visible.",
             "Market",
-            "Market History Balance Indication"
+            "Market History Balance Indication",
+            "Money Related based on Source Color",
+            "Primary",
+            "Primary Container",
+            "Secondary",
+            "Secondary Container",
+            "SteamDB",
+            "Tertiary",
+            "Tertiary Container"
           ]
         }
       }
@@ -11042,7 +11679,7 @@
       "name": "Windows 95",
       "kind": "theme",
       "repository": "ricewind012/win95-themes",
-      "revision": "10f7de080b7b25d48f1d7f3e7c80ea10766aca46",
+      "revision": "a45936425ae4602a74dba341259215eb0ace04f0",
       "extracted": 10,
       "sourceError": null,
       "languages": {
@@ -11120,16 +11757,16 @@
       "name": "Graphite",
       "kind": "theme",
       "repository": "sluhtie/graphite-steam",
-      "revision": "7708fd57d44dcbd4dfb816abe7b92bb51b3ecf92",
-      "extracted": 55,
+      "revision": "084578a570a4bfdf20e4f63b6ecd8746e36f6a68",
+      "extracted": 60,
       "sourceError": null,
       "languages": {
         "en": {
-          "translated": 55,
+          "translated": 60,
           "missing": []
         },
         "zh-CN": {
-          "translated": 14,
+          "translated": 16,
           "missing": [
             "@name Accent @description Highlights, selection, links and primary buttons",
             "@name Background @description Window background, title bar and game list",
@@ -11154,6 +11791,7 @@
             "Graphite 2.0: show the Graphite logo while the main window loads.",
             "Graphite 2.0: what Home shows. Cockpit: your last game, friends online, downloads and recently played. Spotlight: your last game full-bleed. Bento: tiles for game, friends, downloads, playtime and collections. Library: Steam's library home.",
             "Graphite 2.0: what Library shows. Split: a searchable list and a large preview of the selected game. Grid: every cover at a glance. Rows: one row per collection. Steam: Steam's own library view. Game pages then take the full width.",
+            "Graphite 2.0: where the main window opens when Steam starts. Steam: as set in Steam's own settings. Home, Library or Store: that page. Last game: the page of the game you played last.",
             "Header",
             "Hide Add shelf",
             "Hide What's New",
@@ -11163,8 +11801,10 @@
             "Hide the \"What's New\" event row on Steam's library home. Applies where that home is shown: Clean, Classic, or Graphite 2.0 with Start page: Library.",
             "Hide the address bar above store and community pages (the tabs or side navigation and the page navigation already cover it). Works in every layout.",
             "Interface font. Inter is loaded from Google Fonts, System uses Segoe UI on Windows.",
+            "Last game",
             "Layout",
             "Library view",
+            "Open at launch",
             "Rows",
             "Single row",
             "Split",
@@ -11175,7 +11815,7 @@
           ]
         },
         "es": {
-          "translated": 14,
+          "translated": 16,
           "missing": [
             "@name Accent @description Highlights, selection, links and primary buttons",
             "@name Background @description Window background, title bar and game list",
@@ -11200,6 +11840,7 @@
             "Graphite 2.0: show the Graphite logo while the main window loads.",
             "Graphite 2.0: what Home shows. Cockpit: your last game, friends online, downloads and recently played. Spotlight: your last game full-bleed. Bento: tiles for game, friends, downloads, playtime and collections. Library: Steam's library home.",
             "Graphite 2.0: what Library shows. Split: a searchable list and a large preview of the selected game. Grid: every cover at a glance. Rows: one row per collection. Steam: Steam's own library view. Game pages then take the full width.",
+            "Graphite 2.0: where the main window opens when Steam starts. Steam: as set in Steam's own settings. Home, Library or Store: that page. Last game: the page of the game you played last.",
             "Header",
             "Hide Add shelf",
             "Hide What's New",
@@ -11209,8 +11850,10 @@
             "Hide the \"What's New\" event row on Steam's library home. Applies where that home is shown: Clean, Classic, or Graphite 2.0 with Start page: Library.",
             "Hide the address bar above store and community pages (the tabs or side navigation and the page navigation already cover it). Works in every layout.",
             "Interface font. Inter is loaded from Google Fonts, System uses Segoe UI on Windows.",
+            "Last game",
             "Layout",
             "Library view",
+            "Open at launch",
             "Rows",
             "Single row",
             "Split",
@@ -11221,7 +11864,7 @@
           ]
         },
         "fr": {
-          "translated": 14,
+          "translated": 16,
           "missing": [
             "@name Accent @description Highlights, selection, links and primary buttons",
             "@name Background @description Window background, title bar and game list",
@@ -11246,6 +11889,7 @@
             "Graphite 2.0: show the Graphite logo while the main window loads.",
             "Graphite 2.0: what Home shows. Cockpit: your last game, friends online, downloads and recently played. Spotlight: your last game full-bleed. Bento: tiles for game, friends, downloads, playtime and collections. Library: Steam's library home.",
             "Graphite 2.0: what Library shows. Split: a searchable list and a large preview of the selected game. Grid: every cover at a glance. Rows: one row per collection. Steam: Steam's own library view. Game pages then take the full width.",
+            "Graphite 2.0: where the main window opens when Steam starts. Steam: as set in Steam's own settings. Home, Library or Store: that page. Last game: the page of the game you played last.",
             "Header",
             "Hide Add shelf",
             "Hide What's New",
@@ -11255,8 +11899,10 @@
             "Hide the \"What's New\" event row on Steam's library home. Applies where that home is shown: Clean, Classic, or Graphite 2.0 with Start page: Library.",
             "Hide the address bar above store and community pages (the tabs or side navigation and the page navigation already cover it). Works in every layout.",
             "Interface font. Inter is loaded from Google Fonts, System uses Segoe UI on Windows.",
+            "Last game",
             "Layout",
             "Library view",
+            "Open at launch",
             "Rows",
             "Single row",
             "Split",
@@ -11267,7 +11913,7 @@
           ]
         },
         "de": {
-          "translated": 14,
+          "translated": 16,
           "missing": [
             "@name Accent @description Highlights, selection, links and primary buttons",
             "@name Background @description Window background, title bar and game list",
@@ -11292,6 +11938,7 @@
             "Graphite 2.0: show the Graphite logo while the main window loads.",
             "Graphite 2.0: what Home shows. Cockpit: your last game, friends online, downloads and recently played. Spotlight: your last game full-bleed. Bento: tiles for game, friends, downloads, playtime and collections. Library: Steam's library home.",
             "Graphite 2.0: what Library shows. Split: a searchable list and a large preview of the selected game. Grid: every cover at a glance. Rows: one row per collection. Steam: Steam's own library view. Game pages then take the full width.",
+            "Graphite 2.0: where the main window opens when Steam starts. Steam: as set in Steam's own settings. Home, Library or Store: that page. Last game: the page of the game you played last.",
             "Header",
             "Hide Add shelf",
             "Hide What's New",
@@ -11301,8 +11948,10 @@
             "Hide the \"What's New\" event row on Steam's library home. Applies where that home is shown: Clean, Classic, or Graphite 2.0 with Start page: Library.",
             "Hide the address bar above store and community pages (the tabs or side navigation and the page navigation already cover it). Works in every layout.",
             "Interface font. Inter is loaded from Google Fonts, System uses Segoe UI on Windows.",
+            "Last game",
             "Layout",
             "Library view",
+            "Open at launch",
             "Rows",
             "Single row",
             "Split",
@@ -11313,7 +11962,7 @@
           ]
         },
         "pt-BR": {
-          "translated": 14,
+          "translated": 16,
           "missing": [
             "@name Accent @description Highlights, selection, links and primary buttons",
             "@name Background @description Window background, title bar and game list",
@@ -11338,6 +11987,7 @@
             "Graphite 2.0: show the Graphite logo while the main window loads.",
             "Graphite 2.0: what Home shows. Cockpit: your last game, friends online, downloads and recently played. Spotlight: your last game full-bleed. Bento: tiles for game, friends, downloads, playtime and collections. Library: Steam's library home.",
             "Graphite 2.0: what Library shows. Split: a searchable list and a large preview of the selected game. Grid: every cover at a glance. Rows: one row per collection. Steam: Steam's own library view. Game pages then take the full width.",
+            "Graphite 2.0: where the main window opens when Steam starts. Steam: as set in Steam's own settings. Home, Library or Store: that page. Last game: the page of the game you played last.",
             "Header",
             "Hide Add shelf",
             "Hide What's New",
@@ -11347,8 +11997,10 @@
             "Hide the \"What's New\" event row on Steam's library home. Applies where that home is shown: Clean, Classic, or Graphite 2.0 with Start page: Library.",
             "Hide the address bar above store and community pages (the tabs or side navigation and the page navigation already cover it). Works in every layout.",
             "Interface font. Inter is loaded from Google Fonts, System uses Segoe UI on Windows.",
+            "Last game",
             "Layout",
             "Library view",
+            "Open at launch",
             "Rows",
             "Single row",
             "Split",
@@ -11359,7 +12011,7 @@
           ]
         },
         "ja": {
-          "translated": 14,
+          "translated": 16,
           "missing": [
             "@name Accent @description Highlights, selection, links and primary buttons",
             "@name Background @description Window background, title bar and game list",
@@ -11384,6 +12036,7 @@
             "Graphite 2.0: show the Graphite logo while the main window loads.",
             "Graphite 2.0: what Home shows. Cockpit: your last game, friends online, downloads and recently played. Spotlight: your last game full-bleed. Bento: tiles for game, friends, downloads, playtime and collections. Library: Steam's library home.",
             "Graphite 2.0: what Library shows. Split: a searchable list and a large preview of the selected game. Grid: every cover at a glance. Rows: one row per collection. Steam: Steam's own library view. Game pages then take the full width.",
+            "Graphite 2.0: where the main window opens when Steam starts. Steam: as set in Steam's own settings. Home, Library or Store: that page. Last game: the page of the game you played last.",
             "Header",
             "Hide Add shelf",
             "Hide What's New",
@@ -11393,8 +12046,10 @@
             "Hide the \"What's New\" event row on Steam's library home. Applies where that home is shown: Clean, Classic, or Graphite 2.0 with Start page: Library.",
             "Hide the address bar above store and community pages (the tabs or side navigation and the page navigation already cover it). Works in every layout.",
             "Interface font. Inter is loaded from Google Fonts, System uses Segoe UI on Windows.",
+            "Last game",
             "Layout",
             "Library view",
+            "Open at launch",
             "Rows",
             "Single row",
             "Split",
@@ -11411,37 +12066,67 @@
       "name": "Adwaita",
       "kind": "theme",
       "repository": "tkashkin/Adwaita-for-Steam",
-      "revision": "e119cbdcdec6cd868a9c4afa47e6a5d6d348f342",
-      "extracted": 81,
+      "revision": "8af0dd93048dca6609e7a05ff9cd8083531be9c4",
+      "extracted": 88,
       "sourceError": null,
       "languages": {
         "en": {
-          "translated": 81,
+          "translated": 88,
           "missing": []
         },
         "zh-CN": {
-          "translated": 81,
-          "missing": []
+          "translated": 84,
+          "missing": [
+            "Artwork first",
+            "Game details header",
+            "Game details layout",
+            "Header first"
+          ]
         },
         "es": {
-          "translated": 81,
-          "missing": []
+          "translated": 84,
+          "missing": [
+            "Artwork first",
+            "Game details header",
+            "Game details layout",
+            "Header first"
+          ]
         },
         "fr": {
-          "translated": 81,
-          "missing": []
+          "translated": 84,
+          "missing": [
+            "Artwork first",
+            "Game details header",
+            "Game details layout",
+            "Header first"
+          ]
         },
         "de": {
-          "translated": 81,
-          "missing": []
+          "translated": 84,
+          "missing": [
+            "Artwork first",
+            "Game details header",
+            "Game details layout",
+            "Header first"
+          ]
         },
         "pt-BR": {
-          "translated": 81,
-          "missing": []
+          "translated": 84,
+          "missing": [
+            "Artwork first",
+            "Game details header",
+            "Game details layout",
+            "Header first"
+          ]
         },
         "ja": {
-          "translated": 81,
-          "missing": []
+          "translated": 84,
+          "missing": [
+            "Artwork first",
+            "Game details header",
+            "Game details layout",
+            "Header first"
+          ]
         }
       }
     },
@@ -11450,7 +12135,7 @@
       "name": "Threshold-Miku-Light",
       "kind": "theme",
       "repository": "yingzeliangzi/Threshold-Miku-Light",
-      "revision": "9a9022e88b97d349229e252236a6294c2c4c4f17",
+      "revision": "3a687d26a2e89dab63ebba89970bf11bebaa38ce",
       "extracted": 1,
       "sourceError": null,
       "languages": {
@@ -11501,37 +12186,145 @@
       "name": "leimu",
       "kind": "theme",
       "repository": "yufengOvO/steam-leimu",
-      "revision": "9c86ffb54991e1b2cad897fa3cd4504d1a9afa5a",
-      "extracted": 12,
+      "revision": "cf0da641189233a8aa7e3059d3a91457f6c021e5",
+      "extracted": 32,
       "sourceError": null,
       "languages": {
         "en": {
-          "translated": 12,
+          "translated": 32,
           "missing": []
         },
         "zh-CN": {
-          "translated": 12,
-          "missing": []
+          "translated": 15,
+          "missing": [
+            "Acrylic Blur",
+            "Acrylic Opacity",
+            "Blur strength of acrylic panels",
+            "Edge refraction strength of the liquid glass",
+            "Frosted blur strength inside liquid glass",
+            "Glass Material",
+            "Liquid Blur",
+            "Liquid Glass",
+            "Liquid Glass refracts edges with specular rim; Acrylic is frosted blur; Off keeps classic transparent style",
+            "Liquid Opacity",
+            "Morph",
+            "Morph: nav menus share one in-page glass panel; Native: Steam default popups",
+            "Nav Menu",
+            "Off",
+            "Refraction",
+            "Tint opacity of acrylic panels",
+            "Tint opacity of the liquid glass panels"
+          ]
         },
         "es": {
-          "translated": 12,
-          "missing": []
+          "translated": 15,
+          "missing": [
+            "Acrylic Blur",
+            "Acrylic Opacity",
+            "Blur strength of acrylic panels",
+            "Edge refraction strength of the liquid glass",
+            "Frosted blur strength inside liquid glass",
+            "Glass Material",
+            "Liquid Blur",
+            "Liquid Glass",
+            "Liquid Glass refracts edges with specular rim; Acrylic is frosted blur; Off keeps classic transparent style",
+            "Liquid Opacity",
+            "Morph",
+            "Morph: nav menus share one in-page glass panel; Native: Steam default popups",
+            "Nav Menu",
+            "Off",
+            "Refraction",
+            "Tint opacity of acrylic panels",
+            "Tint opacity of the liquid glass panels"
+          ]
         },
         "fr": {
-          "translated": 12,
-          "missing": []
+          "translated": 15,
+          "missing": [
+            "Acrylic Blur",
+            "Acrylic Opacity",
+            "Blur strength of acrylic panels",
+            "Edge refraction strength of the liquid glass",
+            "Frosted blur strength inside liquid glass",
+            "Glass Material",
+            "Liquid Blur",
+            "Liquid Glass",
+            "Liquid Glass refracts edges with specular rim; Acrylic is frosted blur; Off keeps classic transparent style",
+            "Liquid Opacity",
+            "Morph",
+            "Morph: nav menus share one in-page glass panel; Native: Steam default popups",
+            "Nav Menu",
+            "Off",
+            "Refraction",
+            "Tint opacity of acrylic panels",
+            "Tint opacity of the liquid glass panels"
+          ]
         },
         "de": {
-          "translated": 12,
-          "missing": []
+          "translated": 15,
+          "missing": [
+            "Acrylic Blur",
+            "Acrylic Opacity",
+            "Blur strength of acrylic panels",
+            "Edge refraction strength of the liquid glass",
+            "Frosted blur strength inside liquid glass",
+            "Glass Material",
+            "Liquid Blur",
+            "Liquid Glass",
+            "Liquid Glass refracts edges with specular rim; Acrylic is frosted blur; Off keeps classic transparent style",
+            "Liquid Opacity",
+            "Morph",
+            "Morph: nav menus share one in-page glass panel; Native: Steam default popups",
+            "Nav Menu",
+            "Off",
+            "Refraction",
+            "Tint opacity of acrylic panels",
+            "Tint opacity of the liquid glass panels"
+          ]
         },
         "pt-BR": {
-          "translated": 12,
-          "missing": []
+          "translated": 15,
+          "missing": [
+            "Acrylic Blur",
+            "Acrylic Opacity",
+            "Blur strength of acrylic panels",
+            "Edge refraction strength of the liquid glass",
+            "Frosted blur strength inside liquid glass",
+            "Glass Material",
+            "Liquid Blur",
+            "Liquid Glass",
+            "Liquid Glass refracts edges with specular rim; Acrylic is frosted blur; Off keeps classic transparent style",
+            "Liquid Opacity",
+            "Morph",
+            "Morph: nav menus share one in-page glass panel; Native: Steam default popups",
+            "Nav Menu",
+            "Off",
+            "Refraction",
+            "Tint opacity of acrylic panels",
+            "Tint opacity of the liquid glass panels"
+          ]
         },
         "ja": {
-          "translated": 12,
-          "missing": []
+          "translated": 15,
+          "missing": [
+            "Acrylic Blur",
+            "Acrylic Opacity",
+            "Blur strength of acrylic panels",
+            "Edge refraction strength of the liquid glass",
+            "Frosted blur strength inside liquid glass",
+            "Glass Material",
+            "Liquid Blur",
+            "Liquid Glass",
+            "Liquid Glass refracts edges with specular rim; Acrylic is frosted blur; Off keeps classic transparent style",
+            "Liquid Opacity",
+            "Morph",
+            "Morph: nav menus share one in-page glass panel; Native: Steam default popups",
+            "Nav Menu",
+            "Off",
+            "Refraction",
+            "Tint opacity of acrylic panels",
+            "Tint opacity of the liquid glass panels"
+          ]
         }
       }
     },
@@ -11540,7 +12333,7 @@
       "name": "Zehn",
       "kind": "theme",
       "repository": "yurisuika/Zehn",
-      "revision": "a997741f60fec33ff83a6f1f2920cc0e3320619f",
+      "revision": "03395e9cf78a76b2a832e2ced351e2f7e2bb9e21",
       "extracted": 89,
       "sourceError": null,
       "languages": {

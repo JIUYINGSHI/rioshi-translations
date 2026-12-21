@@ -3,7 +3,7 @@
   "kind": "plugin",
   "name": "Change Window Params",
   "repository": "ricewind012/steam-change-window-params",
-  "revision": "bfa3e1d5f9afbec324be8e6d5f394e74d170a167",
+  "revision": "3c0801f84037d315babb380c243e0923cf2dc347",
   "texts": [
     ".DialogBodyText code { user-select: all; }",
     "A borderless window",
@@ -35,6 +35,7 @@
     "Initially minimized",
     "Minimum window height",
     "Minimum window width",
+    "Modify how Steam displays windows",
     "No window size limit",
     "Numbers",
     "Open window",
@@ -45,7 +46,6 @@
     "The plugin doesn't start early enough sometimes to modify the main window. This fixes it... by changing to Big Picture Mode and back (lol).",
     "Transparent windows",
     "Use system titlebar",
-    "Use system titlebar, transparent windows, no size limits, etc.",
     "Verified Settings",
     "Window appears fullscreen",
     "Window creation options",
@@ -114,10 +114,10 @@
   },
   "extraction": "manifest-and-static-ui",
   "archive": {
-    "url": "https://codeload.github.com/ricewind012/steam-change-window-params/zip/bfa3e1d5f9afbec324be8e6d5f394e74d170a167",
-    "sha256": "b1216c612d65feda600927acfc6753a1435707005f382bab85d0dc33d5d6093b",
+    "url": "https://codeload.github.com/ricewind012/steam-change-window-params/zip/3c0801f84037d315babb380c243e0923cf2dc347",
+    "sha256": "5ba3345a727093c3f5143111d01add389c8754aaf15561955952561984a8de42",
     "localeFiles": [
-      "steam-change-window-params-bfa3e1d5f9afbec324be8e6d5f394e74d170a167/locales/english.json"
+      "steam-change-window-params-3c0801f84037d315babb380c243e0923cf2dc347/locales/english.json"
     ]
   }
 }

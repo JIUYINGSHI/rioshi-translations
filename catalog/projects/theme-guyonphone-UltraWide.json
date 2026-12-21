@@ -3,9 +3,9 @@
   "kind": "theme",
   "name": "UltraWide",
   "repository": "guyonphone/UltraWide",
-  "revision": "93fd489a8a0157350caf034d64a0895bb939d320",
+  "revision": "045092b59aa2ea2a249621b86c514f58d8af871d",
   "texts": [
-    "A responsive Steam Store with compact recommendation shelves, optional four-column browsing, seasonal banner sizing and expanded game pages.",
+    "A responsive Steam Store with adaptable homepage shelves, optional four-column browsing, seasonal banner sizing and expanded game pages.",
     "Compact seasonal banners",
     "Four-column recommendations",
     "Measure recommendation loading",

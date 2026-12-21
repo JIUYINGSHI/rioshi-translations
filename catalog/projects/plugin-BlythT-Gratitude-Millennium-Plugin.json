@@ -3,7 +3,7 @@
   "kind": "plugin",
   "name": "Gratitude - Gifted Games Reminder",
   "repository": "BlythT/Gratitude-Millennium-Plugin",
-  "revision": "7247bdd57fae688decfcc7ce0b0a57a5fc8a13dd",
+  "revision": "e68498469ed4261d75b94cc296c2c20896d19b88",
   "texts": [
     "A plugin for your Steam Library that adds a helpful indicator to games you have been gifted. Gift data updates in the background whenever you open the Steam Store.",
     "Gratitude",
@@ -12,8 +12,8 @@
   "native": {},
   "extraction": "manifest-and-static-ui",
   "archive": {
-    "url": "https://codeload.github.com/BlythT/Gratitude-Millennium-Plugin/zip/7247bdd57fae688decfcc7ce0b0a57a5fc8a13dd",
-    "sha256": "6256059ae0540cc543cf90f6b726dbddcfc8f127546e9e3422ab1ec8c7647ea0",
+    "url": "https://codeload.github.com/BlythT/Gratitude-Millennium-Plugin/zip/e68498469ed4261d75b94cc296c2c20896d19b88",
+    "sha256": "c93c2fe967d3024699d2eb7a9592893c8729256c28b0accd17c24ab7b6779824",
     "localeFiles": []
   }
 }

@@ -1,6 +1,9 @@
 {
+  "Acrylic": "Acrylique",
   "Corner Radius": "Rayon de coin",
   "General": "Général",
+  "Glass": "Verre",
+  "Native": "Natif",
   "Set the corner radius size for UI elements": "Définir la taille du rayon de coin pour les éléments de l'interface utilisateur",
   "Style": "Style",
   "Switch between dark and light theme": "Basculer entre le thème sombre et clair",

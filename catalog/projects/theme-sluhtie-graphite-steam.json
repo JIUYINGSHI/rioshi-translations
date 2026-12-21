@@ -3,7 +3,7 @@
   "kind": "theme",
   "name": "Graphite",
   "repository": "sluhtie/graphite-steam",
-  "revision": "7708fd57d44dcbd4dfb816abe7b92bb51b3ecf92",
+  "revision": "084578a570a4bfdf20e4f63b6ecd8746e36f6a68",
   "texts": [
     "@name Accent @description Highlights, selection, links and primary buttons",
     "@name Background @description Window background, title bar and game list",
@@ -31,6 +31,7 @@
     "Graphite 2.0: show the Graphite logo while the main window loads.",
     "Graphite 2.0: what Home shows. Cockpit: your last game, friends online, downloads and recently played. Spotlight: your last game full-bleed. Bento: tiles for game, friends, downloads, playtime and collections. Library: Steam's library home.",
     "Graphite 2.0: what Library shows. Split: a searchable list and a large preview of the selected game. Grid: every cover at a glance. Rows: one row per collection. Steam: Steam's own library view. Game pages then take the full width.",
+    "Graphite 2.0: where the main window opens when Steam starts. Steam: as set in Steam's own settings. Home, Library or Store: that page. Last game: the page of the game you played last.",
     "Grid",
     "Header",
     "Hide Add shelf",
@@ -41,12 +42,15 @@
     "Hide the \"Add shelf\" button under the shelves on Steam's library home. Applies where that home is shown: Clean, Classic, or Graphite 2.0 with Start page: Library.",
     "Hide the \"What's New\" event row on Steam's library home. Applies where that home is shown: Clean, Classic, or Graphite 2.0 with Start page: Library.",
     "Hide the address bar above store and community pages (the tabs or side navigation and the page navigation already cover it). Works in every layout.",
+    "Home",
     "Inter",
     "Interface font. Inter is loaded from Google Fonts, System uses Segoe UI on Windows.",
+    "Last game",
     "Layout",
     "Library",
     "Library view",
     "Navigation",
+    "Open at launch",
     "Rounded",
     "Rows",
     "Sharp",
@@ -56,6 +60,7 @@
     "Start page",
     "Startup screen",
     "Steam",
+    "Store",
     "Store & community pages",
     "System",
     "no",
@@ -65,7 +70,7 @@
   "extraction": "official-skin-config",
   "source": "https://steambrew.app/api/v2",
   "rootColorSource": {
-    "url": "https://raw.githubusercontent.com/sluhtie/graphite-steam/7708fd57d44dcbd4dfb816abe7b92bb51b3ecf92/colors.css",
+    "url": "https://raw.githubusercontent.com/sluhtie/graphite-steam/084578a570a4bfdf20e4f63b6ecd8746e36f6a68/colors.css",
     "sha256": "667ba9212e7aa2604f798ebd342def3f1a48027ef96323c28518853ae52588de"
   }
 }

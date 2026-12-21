@@ -3,7 +3,7 @@
   "kind": "theme",
   "name": "Zehn",
   "repository": "yurisuika/Zehn",
-  "revision": "a997741f60fec33ff83a6f1f2920cc0e3320619f",
+  "revision": "03395e9cf78a76b2a832e2ced351e2f7e2bb9e21",
   "texts": [
     "Adjust how much color is blended into the background.",
     "Adjust how much color is blended into the foreground.",
@@ -99,7 +99,7 @@
   "extraction": "official-skin-config",
   "source": "https://steambrew.app/api/v2",
   "rootColorSource": {
-    "url": "https://raw.githubusercontent.com/yurisuika/Zehn/a997741f60fec33ff83a6f1f2920cc0e3320619f/option/colors.css",
+    "url": "https://raw.githubusercontent.com/yurisuika/Zehn/03395e9cf78a76b2a832e2ced351e2f7e2bb9e21/option/colors.css",
     "sha256": "f8aac85563d6127e11875289d5a2f7efae662eac4bd4ce6a1c529df0645fc105"
   }
 }

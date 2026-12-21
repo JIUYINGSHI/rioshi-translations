@@ -1,0 +1,25 @@
+{
+  "id": "theme-MattFor-steam-classic-vgui",
+  "kind": "theme",
+  "name": "Classic VGUI",
+  "repository": "MattFor/steam-classic-vgui",
+  "revision": "5c5a7f5904bab06b3e7f0ca86caa1dc3bb8eb688",
+  "texts": [
+    "Disable Avatar Frames",
+    "Disable Avatar Status Lines",
+    "Disable Chat Tab PFPs",
+    "Disable Download Logo",
+    "Disable New Message Line",
+    "Disable the avatar frames around profile pictures",
+    "Disable the avatar status lines on friends",
+    "Disable the logo that shows up on the downloads page for the currently downloading game",
+    "Disable the profile pictures in tabs for steam chat",
+    "Disable the yellow line and \"New Message\" text in chats",
+    "The green look of old Steam on today's Steam client. Based on OldSteam by MapleAtMorning.",
+    "false",
+    "true"
+  ],
+  "native": {},
+  "extraction": "official-skin-config",
+  "source": "https://steambrew.app/api/v2"
+}

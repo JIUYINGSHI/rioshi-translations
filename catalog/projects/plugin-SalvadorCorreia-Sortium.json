@@ -3,7 +3,7 @@
   "kind": "plugin",
   "name": "Sortium",
   "repository": "SalvadorCorreia/Sortium",
-  "revision": "85ada517e43fb4e597cf7852ef7e3201dbf28a9a",
+  "revision": "14c64ebfa948924b0a4f4e813e0446444990a80f",
   "texts": [
     "Advanced & Debugging",
     "Advanced library sorting for the Steam client based on global completion metrics.",
@@ -38,8 +38,8 @@
   "native": {},
   "extraction": "manifest-and-static-ui",
   "archive": {
-    "url": "https://codeload.github.com/SalvadorCorreia/Sortium/zip/85ada517e43fb4e597cf7852ef7e3201dbf28a9a",
-    "sha256": "6d7ce688692ec15fc7a7143b3932087444191097b1776c42b3b9baa1d4210aeb",
+    "url": "https://codeload.github.com/SalvadorCorreia/Sortium/zip/14c64ebfa948924b0a4f4e813e0446444990a80f",
+    "sha256": "44ab267d21aa3c9fd2c65f26dc967ee20f35a90d72578d74a8e7b8c578b59b63",
     "localeFiles": []
   }
 }

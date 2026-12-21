@@ -3,7 +3,7 @@
   "kind": "plugin",
   "name": "RSS feed in whats new",
   "repository": "diemonic1/RSS-feed-in-whats-new",
-  "revision": "e290bc5dd01d59cb2014db2274f9359f7609cd38",
+  "revision": "7fb8c312438396b409823d0ad79bc0cf6797faf8",
   "texts": [
     "A plugin for adding RSS news to whats new block in Steam",
     "Deutsch (gamestar) - https://www.gamestar.de/news/rss/news.rss",
@@ -25,8 +25,8 @@
   "native": {},
   "extraction": "manifest-and-static-ui",
   "archive": {
-    "url": "https://codeload.github.com/diemonic1/RSS-feed-in-whats-new/zip/e290bc5dd01d59cb2014db2274f9359f7609cd38",
-    "sha256": "1e837d42cdb2f66a4cb46626ece96e85a23c06a0e4e97133c6c085b63a0f7c69",
+    "url": "https://codeload.github.com/diemonic1/RSS-feed-in-whats-new/zip/7fb8c312438396b409823d0ad79bc0cf6797faf8",
+    "sha256": "c2815ea0d1d9688ea646bf522add1876f39e52600b4928683a9d1fd6299190fb",
     "localeFiles": []
   }
 }

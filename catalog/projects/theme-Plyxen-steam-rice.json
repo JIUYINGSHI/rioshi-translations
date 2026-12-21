@@ -3,14 +3,16 @@
   "kind": "theme",
   "name": "steam-rice",
   "repository": "Plyxen/steam-rice",
-  "revision": "2d6940b213ecf24af5243b005c7b32aa8de1f527",
+  "revision": "9cb5bd5e2b3c610446c0f836509c20ceea7668ae",
   "texts": [
     "A dot that lights up under the mouse, instead of - [] x. The buttons keep their size and place.",
     "Alpine",
     "Arch",
     "Artix",
     "CachyOS",
+    "Colours",
     "Corners",
+    "Custom",
     "Debian",
     "Dots in the window buttons",
     "EndeavourOS",
@@ -22,6 +24,7 @@
     "Garuda",
     "Gentoo",
     "Grey",
+    "Grey as the theme is made, or tinted with the two colours under Colors. The steam-rice window (rice bowl button, top bar) has the same choice, plus matugen, and wins when set there.",
     "Greyscale",
     "Heavy",
     "Hide What's New",
@@ -70,5 +73,9 @@
   ],
   "native": {},
   "extraction": "official-skin-config",
-  "source": "https://steambrew.app/api/v2"
+  "source": "https://steambrew.app/api/v2",
+  "rootColorSource": {
+    "url": "https://raw.githubusercontent.com/Plyxen/steam-rice/9cb5bd5e2b3c610446c0f836509c20ceea7668ae/colours.css",
+    "sha256": "ce163b13c9811eaa856dbe77c438c714668576bac17e800991fc78bf8fec37d9"
+  }
 }

@@ -1,6 +1,9 @@
 {
+  "Acrylic": "Acryl",
   "Corner Radius": "Eckenradius",
   "General": "Allgemein",
+  "Glass": "Glas",
+  "Native": "Einheimisch",
   "Set the corner radius size for UI elements": "Legen Sie die Größe des Eckenradius für UI-Elemente fest",
   "Style": "Stil",
   "Switch between dark and light theme": "Wechseln Sie zwischen dunklem und hellem Thema",

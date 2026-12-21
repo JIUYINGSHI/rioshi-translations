@@ -1,5 +1,4 @@
 {
-  "(Designed for the aero basic theme) Changes the colors of the UI. For the custom setting, edit the file titled _UserPrefs.css in the skin's root folder.": "（专为航空基础主题设计）更改 UI 的颜色。对于自定义设置，请编辑皮肤根文件夹中标题为 _UserPrefs.css 的文件。",
   "A steam skin that replicates the ui of Windows Media Player 11 on Windows XP.": "复制 Windows XP 上 Windows Media Player 11 的 ui 的 Steam 皮肤。",
   "Advanced": "高级",
   "Blue": "蓝色",
@@ -9,7 +8,6 @@
   "Change the style of the bottom buttons.": "更改底部按钮的样式。",
   "Change the transparency of the library text headers.": "更改库文本标题的透明度。",
   "Changes the menu bar resource to the one from vista/7.": "将菜单栏资源更改为 vista/7 中的菜单栏资源。",
-  "Color Presets": "颜色预设",
   "Console Mode": "控制台模式",
   "Custom": "定制",
   "Cyan": "青色",

@@ -3,7 +3,7 @@
   "kind": "theme",
   "name": "PlayStation 5",
   "repository": "Blackhagwag/PlayStation-5-Theme",
-  "revision": "a97b1d4df63c92467d9eca1b3cffee36331db7dc",
+  "revision": "3fdb252da2263f17d98235517cd83254415743d4",
   "texts": [
     "12-hour",
     "24-hour",
@@ -96,7 +96,7 @@
   "extraction": "official-skin-config",
   "source": "https://steambrew.app/api/v2",
   "rootColorSource": {
-    "url": "https://raw.githubusercontent.com/Blackhagwag/PlayStation-5-Theme/a97b1d4df63c92467d9eca1b3cffee36331db7dc/css/root.css",
+    "url": "https://raw.githubusercontent.com/Blackhagwag/PlayStation-5-Theme/3fdb252da2263f17d98235517cd83254415743d4/css/root.css",
     "sha256": "de7d60fa4187b27b5fc7999e219a1a44dcb0d7bc2fe7a088f12926e18acac33b"
   }
 }

@@ -3,7 +3,7 @@
   "kind": "theme",
   "name": "STEAM OLED",
   "repository": "FalconFo/steam-oled",
-  "revision": "b799fbd8bed926cdd07eeee4b3eeee8795bfd0fd",
+  "revision": "cd0341a92545e289c2b1e233f92a554cca16af03",
   "texts": [
     "A true-black OLED theme with Steam's familiar layout, customizable styling, and optional library tools: a Play Next queue, game picker, personal notes, recent-game banner, and release countdowns."
   ],

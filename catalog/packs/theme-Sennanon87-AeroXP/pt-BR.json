@@ -1,5 +1,4 @@
 {
-  "(Designed for the aero basic theme) Changes the colors of the UI. For the custom setting, edit the file titled _UserPrefs.css in the skin's root folder.": "(Projetado para o tema aero básico) Altera as cores da IU. Para a configuração personalizada, edite o arquivo intitulado _UserPrefs.css na pasta raiz do skin.",
   "A steam skin that replicates the ui of Windows Media Player 11 on Windows XP.": "Uma skin do Steam que replica a interface do Windows Media Player 11 no Windows XP.",
   "Advanced": "Avançado",
   "Blue": "Azul",
@@ -9,7 +8,6 @@
   "Change the style of the bottom buttons.": "Altere o estilo dos botões inferiores.",
   "Change the transparency of the library text headers.": "Altere a transparência dos cabeçalhos de texto da biblioteca.",
   "Changes the menu bar resource to the one from vista/7.": "Altera o recurso da barra de menu para o do Vista/7.",
-  "Color Presets": "Predefinições de cores",
   "Console Mode": "Modo Console",
   "Custom": "Personalizado",
   "Cyan": "Ciano",

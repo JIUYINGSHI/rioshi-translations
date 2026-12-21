@@ -1,6 +1,9 @@
 {
+  "Acrylic": "亚克力",
   "Corner Radius": "拐角半径",
   "General": "一般",
+  "Glass": "玻璃",
+  "Native": "本地人",
   "Set the corner radius size for UI elements": "设置 UI 元素的圆角半径大小",
   "Style": "风格",
   "Switch between dark and light theme": "在深色和浅色主题之间切换",

@@ -1,12 +1,14 @@
 {
   "A Serial Experiments Lain themed Steam client skin. Based on blueArchiveSteamSkin.": "A Serial Experiments Lain themed Steam client skin. Based on blueArchiveSteamSkin.",
+  "CRT hum, hover and click feedback, plus the navigation sounds and startup chime. Turn off for silence — the profile music has its own switch.": "CRT hum, hover and click feedback, plus the navigation sounds and startup chime. Turn off for silence — the profile music has its own switch.",
   "Effects": "Effects",
   "Full": "Full",
   "Off": "Off",
   "Off / Subtle / Full. Subtle adds a light CRT texture plus text-decode on hover; Full adds heavier scanlines, a fast refresh band, the occasional signal jolt and drawing menu borders. Pick Subtle if you are unsure.": "Off / Subtle / Full. Subtle adds a light CRT texture plus text-decode on hover; Full adds heavier scanlines, a fast refresh band, the occasional signal jolt and drawing menu borders. Pick Subtle if you are unsure.",
+  "Play Bôa - Duvet (the full track, once) when you open your Steam profile. Independent of the other sound effects.": "Play Bôa - Duvet (the full track, once) when you open your Steam profile. Independent of the other sound effects.",
+  "Profile music (Duvet)": "Profile music (Duvet)",
   "Sound (hum / hover / click)": "Sound (hum / hover / click)",
   "Subtle": "Subtle",
-  "Synthesised CRT hum and UI clicks, generated with WebAudio - no audio files involved. Starts after your first click. Turn off if you want silence.": "Synthesised CRT hum and UI clicks, generated with WebAudio - no audio files involved. Starts after your first click. Turn off if you want silence.",
   "no": "no",
   "yes": "yes"
 }

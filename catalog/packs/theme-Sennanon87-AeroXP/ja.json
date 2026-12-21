@@ -1,5 +1,4 @@
 {
-  "(Designed for the aero basic theme) Changes the colors of the UI. For the custom setting, edit the file titled _UserPrefs.css in the skin's root folder.": "(エアロベーシックテーマ向けにデザイン) UIの色を変更します。カスタム設定の場合は、スキンのルート フォルダーにある _UserPrefs.css というタイトルのファイルを編集します。",
   "A steam skin that replicates the ui of Windows Media Player 11 on Windows XP.": "Windows XP 上で Windows Media Player 11 の UI を複製する Steam スキン。",
   "Advanced": "上級者向け",
   "Blue": "ブルー",
@@ -9,7 +8,6 @@
   "Change the style of the bottom buttons.": "下部のボタンのスタイルを変更します。",
   "Change the transparency of the library text headers.": "ライブラリテキストヘッダーの透明度を変更します。",
   "Changes the menu bar resource to the one from vista/7.": "メニューバーのリソースをvista/7のものに変更します。",
-  "Color Presets": "カラープリセット",
   "Console Mode": "コンソールモード",
   "Custom": "カスタム",
   "Cyan": "シアン",

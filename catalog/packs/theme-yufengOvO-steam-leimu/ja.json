@@ -1,6 +1,9 @@
 {
+  "Acrylic": "アクリル",
   "Corner Radius": "コーナー半径",
   "General": "一般",
+  "Glass": "ガラス",
+  "Native": "ネイティブ",
   "Set the corner radius size for UI elements": "UI要素の角の半径サイズを設定する",
   "Style": "スタイル",
   "Switch between dark and light theme": "ダークテーマとライトテーマを切り替える",

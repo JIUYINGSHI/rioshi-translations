@@ -1,9 +1,7 @@
 {
-  "% on": "% 上",
   "Achievement Groups": "成就分组",
   "An error occurred:": "发生错误：",
   "Cache duration": "缓存保留天数",
-  "Cache was last updated on": "缓存上次更新时间为",
   "Clear Cache": "清除缓存",
   "Clears the SteamHunters cache for this game.": "清除该游戏的 SteamHunters 缓存。",
   "Click to show spoiler": "点击显示隐藏内容",
@@ -15,7 +13,6 @@
   "HLTB playercount data has temporarily been added to this plugin. This toggles if it will be displayed in the game details section. It has nothing to do with the achievements.": "HLTB 玩家计数数据已暂时添加到此插件中。这会切换是否显示在游戏详细信息部分。这与成就无关。",
   "Hide hidden achievements": "隐藏隐藏成就",
   "Hides the name and description of hidden achievements until clicked (like Steam's spoiler protection).": "隐藏隐藏成就的名称和描述，直到单击为止（如 Steam 的剧透保护）。",
-  "How long achievement data is stored locally (in days) before being re-fetched from SteamHunters.": "从 SteamHunters 重新获取成就数据之前，成就数据在本地存储多长时间（以天为单位）。",
   "Please try again later or create an issue on GitHub with your browser logs/console output attached.": "请稍后重试或在 GitHub 上创建问题并附上您的浏览器日志/控制台输出。",
   "Preferences": "偏好设置",
   "Preview": "预览",
@@ -32,6 +29,7 @@
   "This is a preview of how an achievement with everything will look with your current preferences.": "这是包含所有内容的成就在您当前偏好下的外观预览。",
   "This is a preview of how an achievement with everything will look with your current preferences. This achievement is hidden and has an extra long description that should wrap to multiple lines.": "这是包含所有内容的成就在您当前偏好下的外观预览。该成就是隐藏的，并且有一个超长的描述，应该换成多行。",
   "URL of a proxy server to use for API requests. For a list see": "用于 API 请求的代理服务器的 URL。列表请参见",
+  "Unlocked": "已解锁",
   "Use this if achievement data seems outdated or incorrect.": "如果成就数据看起来过时或不正确，请使用此选项。",
   "achievements grouped by": "成就按以下分组",
   "sorted by": "排序方式"

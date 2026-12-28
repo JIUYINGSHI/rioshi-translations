@@ -3,7 +3,7 @@
   "kind": "plugin",
   "name": "Easy Restart / Reload for Steam",
   "repository": "SaiyajinK/Easy-Restart-Reload-for-Steam",
-  "revision": "01f10fdaee913393d3c8379793cabc1953bc3c06",
+  "revision": "48a7554379548f4d4d75aebd742d372a9c538c1c",
   "texts": [
     "Adds configurable Restart, Reload UI, and Developer Mode restart actions to the Steam root menu.",
     "Always restart the current Steam session in Developer Mode",
@@ -143,8 +143,8 @@
   },
   "extraction": "manifest-and-static-ui",
   "archive": {
-    "url": "https://codeload.github.com/SaiyajinK/Easy-Restart-Reload-for-Steam/zip/01f10fdaee913393d3c8379793cabc1953bc3c06",
-    "sha256": "d9561ab15035fe4f4de04a0303a150bff67b770ac8583fc33b05ee3d13a4c686",
+    "url": "https://codeload.github.com/SaiyajinK/Easy-Restart-Reload-for-Steam/zip/48a7554379548f4d4d75aebd742d372a9c538c1c",
+    "sha256": "8d65b9b63228539a835599b4c3fd62f1337b77e8c130fcf8b28e7fb9feee8039",
     "localeFiles": []
   }
 }

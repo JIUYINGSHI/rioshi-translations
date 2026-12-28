@@ -1,0 +1,22 @@
+{
+  "id": "theme-Bythron-Cristal",
+  "kind": "theme",
+  "name": "Cristal",
+  "repository": "Bythron/Cristal",
+  "revision": "6e0ab167f0718eaf0834bb10168ab6d33aa01a8c",
+  "texts": [
+    "A calm, glassy look for Steam inspired by macOS, with light and dark modes, a new home page, a console-style Big Picture and handy tools.",
+    "Appearance",
+    "Automatic",
+    "Automatic follows your system. The Store and Community are always dark.",
+    "Dark",
+    "Light",
+    "No",
+    "Transparency",
+    "Turn off to remove glass and game art backgrounds. Useful if Steam feels slow.",
+    "Yes"
+  ],
+  "native": {},
+  "extraction": "official-skin-config",
+  "source": "https://steambrew.app/api/v2"
+}

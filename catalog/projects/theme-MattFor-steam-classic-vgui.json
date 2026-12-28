@@ -3,8 +3,11 @@
   "kind": "theme",
   "name": "Classic VGUI",
   "repository": "MattFor/steam-classic-vgui",
-  "revision": "5c5a7f5904bab06b3e7f0ca86caa1dc3bb8eb688",
+  "revision": "4650061c6994ac95e4c3acd53e3fcb0447e2564b",
   "texts": [
+    "Custom",
+    "Dark",
+    "Dark is the Steam of 2010, Grey the windows of Source games. Custom uses the Colors tab. Restart Steam to change the store and community pages too.",
     "Disable Avatar Frames",
     "Disable Avatar Status Lines",
     "Disable Chat Tab PFPs",
@@ -15,11 +18,33 @@
     "Disable the logo that shows up on the downloads page for the currently downloading game",
     "Disable the profile pictures in tabs for steam chat",
     "Disable the yellow line and \"New Message\" text in chats",
+    "Friends",
+    "Game List Text Size",
+    "Grey",
+    "Hide Announcements Button",
+    "Hide What's New",
+    "Hide the megaphone in the title bar",
+    "Hide the news shelf on the library home page",
+    "How visible the games that are not installed are in the game list",
+    "Keep Picture Colours",
+    "Library",
+    "Look",
+    "Olive",
+    "Palette",
+    "Show the workshop and guide pictures in their own colours, not in those of the palette. Restart Steam to apply it.",
+    "Text size of the game list",
     "The green look of old Steam on today's Steam client. Based on OldSteam by MapleAtMorning.",
+    "Uninstalled Games",
     "false",
-    "true"
+    "no",
+    "true",
+    "yes"
   ],
   "native": {},
   "extraction": "official-skin-config",
-  "source": "https://steambrew.app/api/v2"
+  "source": "https://steambrew.app/api/v2",
+  "rootColorSource": {
+    "url": "https://raw.githubusercontent.com/MattFor/steam-classic-vgui/4650061c6994ac95e4c3acd53e3fcb0447e2564b/css/config/colors.css",
+    "sha256": "7237f1519e918ea06d981110a98dc7d16e8c26f2dc0d187f68ccbdb885c69c93"
+  }
 }

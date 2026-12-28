@@ -1,0 +1,33 @@
+{
+  "id": "plugin-BambooFury-Game-Theme-Song",
+  "kind": "plugin",
+  "name": "Game Theme Song",
+  "repository": "BambooFury/Game-Theme-Song",
+  "revision": "6256ec93dfc07aece4ef8b87ad9cc8fc575e1ce3",
+  "texts": [
+    "Custom Music",
+    "Downloaded",
+    "Game Theme Song",
+    "Now Playing",
+    "Plays the game's theme music in the background when you open a game page in your Steam library.",
+    "Settings"
+  ],
+  "native": {},
+  "extraction": "manifest-and-static-ui",
+  "archive": {
+    "url": "https://codeload.github.com/BambooFury/Game-Theme-Song/zip/6256ec93dfc07aece4ef8b87ad9cc8fc575e1ce3",
+    "sha256": "2ef7f03115dcf5889dda56dcfeb1d234ca90b1fbd3102507b01142b464a774fe",
+    "localeFiles": [
+      "Game-Theme-Song-6256ec93dfc07aece4ef8b87ad9cc8fc575e1ce3/frontend/core/languages/french/french.json",
+      "Game-Theme-Song-6256ec93dfc07aece4ef8b87ad9cc8fc575e1ce3/frontend/core/languages/german/german.json",
+      "Game-Theme-Song-6256ec93dfc07aece4ef8b87ad9cc8fc575e1ce3/frontend/core/languages/italian/italian.json",
+      "Game-Theme-Song-6256ec93dfc07aece4ef8b87ad9cc8fc575e1ce3/frontend/core/languages/japanese/japanese.json",
+      "Game-Theme-Song-6256ec93dfc07aece4ef8b87ad9cc8fc575e1ce3/frontend/core/languages/latam/latam.json",
+      "Game-Theme-Song-6256ec93dfc07aece4ef8b87ad9cc8fc575e1ce3/frontend/core/languages/polish/polish.json",
+      "Game-Theme-Song-6256ec93dfc07aece4ef8b87ad9cc8fc575e1ce3/frontend/core/languages/russian/russian.json",
+      "Game-Theme-Song-6256ec93dfc07aece4ef8b87ad9cc8fc575e1ce3/frontend/core/languages/schinese/schinese.json",
+      "Game-Theme-Song-6256ec93dfc07aece4ef8b87ad9cc8fc575e1ce3/frontend/core/languages/spanish/spanish.json",
+      "Game-Theme-Song-6256ec93dfc07aece4ef8b87ad9cc8fc575e1ce3/frontend/core/languages/ukrainian/ukrainian.json"
+    ]
+  }
+}

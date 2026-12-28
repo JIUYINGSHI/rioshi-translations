@@ -3,7 +3,7 @@
   "kind": "theme",
   "name": "Graphite",
   "repository": "sluhtie/graphite-steam",
-  "revision": "084578a570a4bfdf20e4f63b6ecd8746e36f6a68",
+  "revision": "a7a40731d11be456c941682a3654d9319d8ff4f1",
   "texts": [
     "@name Accent @description Highlights, selection, links and primary buttons",
     "@name Background @description Window background, title bar and game list",
@@ -23,13 +23,17 @@
     "Clean",
     "Clean and Classic: Single row merges the menu bar and the Store / Library / Community tabs into one compact row. No effect with Graphite 2.0, which has its own title bar.",
     "Cockpit",
-    "Corner style of cards, buttons and the content panel.",
+    "Compact",
+    "Corner style of cards, buttons, tabs, fields and pictures, in every window and on the store and community pages.",
     "Corners",
     "Font",
+    "Game icons for friends",
     "Graphite 2.0",
     "Graphite 2.0 (default): an app layout with an icon rail on the left, one search in the title bar, a side navigation for the store and community and a friends dock. Clean: one navigation row; View / Friends / Games / Help fold away behind the Steam logo, the profile tab and the tabs' hover dropdowns are removed, and community pages get their own sub-navigation (incl. your profile, inventory, badges ...). Classic keeps Steam's menus.",
+    "Graphite 2.0: friends who are playing show the game's icon on their avatar instead of the green dot.",
     "Graphite 2.0: show the Graphite logo while the main window loads.",
-    "Graphite 2.0: what Home shows. Cockpit: your last game, friends online, downloads and recently played. Spotlight: your last game full-bleed. Bento: tiles for game, friends, downloads, playtime and collections. Library: Steam's library home.",
+    "Graphite 2.0: the height of the title bar. Compact: lower, with a smaller search box.",
+    "Graphite 2.0: what Home shows. Cockpit: your last game, friends online, downloads, recently played and last added games. Spotlight: your last game full-bleed. Bento: tiles for game, friends, downloads, playtime, collections and last added games. Library: Steam's library home.",
     "Graphite 2.0: what Library shows. Split: a searchable list and a large preview of the selected game. Grid: every cover at a glance. Rows: one row per collection. Steam: Steam's own library view. Game pages then take the full width.",
     "Graphite 2.0: where the main window opens when Steam starts. Steam: as set in Steam's own settings. Home, Library or Store: that page. Last game: the page of the game you played last.",
     "Grid",
@@ -50,6 +54,7 @@
     "Library",
     "Library view",
     "Navigation",
+    "Normal",
     "Open at launch",
     "Rounded",
     "Rows",
@@ -63,6 +68,7 @@
     "Store",
     "Store & community pages",
     "System",
+    "Title bar",
     "no",
     "yes"
   ],
@@ -70,7 +76,7 @@
   "extraction": "official-skin-config",
   "source": "https://steambrew.app/api/v2",
   "rootColorSource": {
-    "url": "https://raw.githubusercontent.com/sluhtie/graphite-steam/084578a570a4bfdf20e4f63b6ecd8746e36f6a68/colors.css",
+    "url": "https://raw.githubusercontent.com/sluhtie/graphite-steam/a7a40731d11be456c941682a3654d9319d8ff4f1/colors.css",
     "sha256": "667ba9212e7aa2604f798ebd342def3f1a48027ef96323c28518853ae52588de"
   }
 }

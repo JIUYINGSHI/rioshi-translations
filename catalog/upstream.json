@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T08:26:19.182Z",
+  "fetchedAt": "2026-12-28T09:23:14.179Z",
   "sources": {
     "themes": "https://steambrew.app/api/v2",
     "plugins": "https://steambrew.app/api/v1/plugins/"
@@ -70,10 +70,10 @@
       "kind": "theme",
       "name": "Minimal Dark",
       "repository": "SaiyajinK/Minimal-Dark-for-Steam",
-      "revision": "91bd13cc66385dbdd9d836b64e9da6310642a2ef",
+      "revision": "c424fd3e6269ebb68189b973dbfb2c1b3264e3fd",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
-      "extracted": 499
+      "extracted": 501
     },
     {
       "id": "theme-shdwmtr-simply-dark",
@@ -94,7 +94,7 @@
       "kind": "theme",
       "name": "TsukushiAria",
       "repository": "1739321142/TsukushiAria-theme",
-      "revision": "b9a1a427036b102502684c8f21b7b9a138454e18",
+      "revision": "7c7f3e734dba1e5ed544ffc6af71c5ffa3cbd1fa",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "extracted": 1
@@ -162,14 +162,14 @@
       "kind": "theme",
       "name": "Material",
       "repository": "kuska1/Material-Theme",
-      "revision": "af43add06cfdfa6c2de9c25f1994af7a3f6cf59b",
+      "revision": "806e1fa9bff5cd4342e9a28bad38dac00d3aa101",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "rootColorSource": {
-        "url": "https://raw.githubusercontent.com/kuska1/Material-Theme/af43add06cfdfa6c2de9c25f1994af7a3f6cf59b/css/main/root-colors.css",
+        "url": "https://raw.githubusercontent.com/kuska1/Material-Theme/806e1fa9bff5cd4342e9a28bad38dac00d3aa101/css/main/root-colors.css",
         "sha256": "3e25d02e057a2faeac241f1897658ff31030abd5d90fcf2f226db2efb4ef1916"
       },
-      "extracted": 212
+      "extracted": 214
     },
     {
       "id": "theme-RoseTheFlower-MetroSteam",
@@ -196,14 +196,14 @@
       "kind": "theme",
       "name": "Zehn",
       "repository": "yurisuika/Zehn",
-      "revision": "03395e9cf78a76b2a832e2ced351e2f7e2bb9e21",
+      "revision": "36abd354dc202b557ab02268ab8d3a8eb91f00d4",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "rootColorSource": {
-        "url": "https://raw.githubusercontent.com/yurisuika/Zehn/03395e9cf78a76b2a832e2ced351e2f7e2bb9e21/option/colors.css",
+        "url": "https://raw.githubusercontent.com/yurisuika/Zehn/36abd354dc202b557ab02268ab8d3a8eb91f00d4/option/colors.css",
         "sha256": "f8aac85563d6127e11875289d5a2f7efae662eac4bd4ce6a1c529df0645fc105"
       },
-      "extracted": 89
+      "extracted": 92
     },
     {
       "id": "theme-eyedine2-Classic-Steam-Library",
@@ -240,11 +240,11 @@
       "kind": "theme",
       "name": "SpaceTheme for Steam",
       "repository": "SpaceTheme/Steam",
-      "revision": "a4a32ec19c6597cb739cbf347bd33bf5451cb47a",
+      "revision": "bc5878c12d97bbf43103ff08f4c5b283ad128920",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "rootColorSource": {
-        "url": "https://raw.githubusercontent.com/SpaceTheme/Steam/a4a32ec19c6597cb739cbf347bd33bf5451cb47a/src/css/root.css",
+        "url": "https://raw.githubusercontent.com/SpaceTheme/Steam/bc5878c12d97bbf43103ff08f4c5b283ad128920/src/css/root.css",
         "sha256": "1ca442b1fd8a329d66f2b62f00fba3f85cb21750dd3841a031e140681fe75291"
       },
       "extracted": 154
@@ -288,14 +288,14 @@
       "kind": "theme",
       "name": "Glass Dusk",
       "repository": "Yareli0i/glass-dusk",
-      "revision": "31c9b9edfe14162491364387083bcfbb4cf026be",
+      "revision": "761863c774e4bbb4aaefc11f016937b6c74b3202",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "rootColorSource": {
-        "url": "https://raw.githubusercontent.com/Yareli0i/glass-dusk/31c9b9edfe14162491364387083bcfbb4cf026be/css/root.css",
+        "url": "https://raw.githubusercontent.com/Yareli0i/glass-dusk/761863c774e4bbb4aaefc11f016937b6c74b3202/css/root.css",
         "sha256": "ad2c4f48b1c934c87d862be6cb3f41469b009393eaaf7e7e5df1364cb7eea406"
       },
-      "extracted": 135
+      "extracted": 162
     },
     {
       "id": "theme-hatewxb-Aika",
@@ -316,7 +316,7 @@
       "kind": "theme",
       "name": "Steam Enhanced",
       "repository": "NVHT/Steam-Enhanced",
-      "revision": "6b19607908022729acda8a0cbcde3c58de1b7c07",
+      "revision": "19b043d85c803c9d33fd9240ad392f09ed399e11",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "extracted": 1
@@ -326,7 +326,7 @@
       "kind": "theme",
       "name": "Threshold-Miku-Light",
       "repository": "yingzeliangzi/Threshold-Miku-Light",
-      "revision": "3a687d26a2e89dab63ebba89970bf11bebaa38ce",
+      "revision": "482923939b8ddb5557d5fbc06bcb71cd878127ed",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "extracted": 1
@@ -336,25 +336,25 @@
       "kind": "theme",
       "name": "Graphite",
       "repository": "sluhtie/graphite-steam",
-      "revision": "084578a570a4bfdf20e4f63b6ecd8746e36f6a68",
+      "revision": "a7a40731d11be456c941682a3654d9319d8ff4f1",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "rootColorSource": {
-        "url": "https://raw.githubusercontent.com/sluhtie/graphite-steam/084578a570a4bfdf20e4f63b6ecd8746e36f6a68/colors.css",
+        "url": "https://raw.githubusercontent.com/sluhtie/graphite-steam/a7a40731d11be456c941682a3654d9319d8ff4f1/colors.css",
         "sha256": "667ba9212e7aa2604f798ebd342def3f1a48027ef96323c28518853ae52588de"
       },
-      "extracted": 60
+      "extracted": 66
     },
     {
       "id": "theme-Plyxen-steam-rice",
       "kind": "theme",
       "name": "steam-rice",
       "repository": "Plyxen/steam-rice",
-      "revision": "9cb5bd5e2b3c610446c0f836509c20ceea7668ae",
+      "revision": "999230a7162d7897c71326e93cff43f11add13c1",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "rootColorSource": {
-        "url": "https://raw.githubusercontent.com/Plyxen/steam-rice/9cb5bd5e2b3c610446c0f836509c20ceea7668ae/colours.css",
+        "url": "https://raw.githubusercontent.com/Plyxen/steam-rice/999230a7162d7897c71326e93cff43f11add13c1/colours.css",
         "sha256": "ce163b13c9811eaa856dbe77c438c714668576bac17e800991fc78bf8fec37d9"
       },
       "extracted": 65
@@ -390,28 +390,18 @@
       "extracted": 26
     },
     {
-      "id": "theme-OHHIM-Steam360-Blades",
-      "kind": "theme",
-      "name": "Xbox 360 Blades",
-      "repository": "OHHIM/Steam360-Blades",
-      "revision": "0db0251048b088ca448d2bac576c36e42f0c5020",
-      "extraction": "official-skin-config",
-      "source": "https://steambrew.app/api/v2",
-      "extracted": 20
-    },
-    {
       "id": "theme-Blackhagwag-PlayStation-5-Theme",
       "kind": "theme",
       "name": "PlayStation 5",
       "repository": "Blackhagwag/PlayStation-5-Theme",
-      "revision": "3fdb252da2263f17d98235517cd83254415743d4",
+      "revision": "e99dbc550887096ef87546beda666024dba9df85",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "rootColorSource": {
-        "url": "https://raw.githubusercontent.com/Blackhagwag/PlayStation-5-Theme/3fdb252da2263f17d98235517cd83254415743d4/css/root.css",
+        "url": "https://raw.githubusercontent.com/Blackhagwag/PlayStation-5-Theme/e99dbc550887096ef87546beda666024dba9df85/css/root.css",
         "sha256": "de7d60fa4187b27b5fc7999e219a1a44dcb0d7bc2fe7a088f12926e18acac33b"
       },
-      "extracted": 86
+      "extracted": 116
     },
     {
       "id": "theme-Plaer1-LCARS",
@@ -438,11 +428,11 @@
       "kind": "theme",
       "name": "Lumina",
       "repository": "Fisnetia/lumina",
-      "revision": "b4daa1cabc58b1d3a830bb4d058bc32d7ac833d0",
+      "revision": "02023808a358c190ea9863071bbb51a9bdbebd67",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
       "rootColorSource": {
-        "url": "https://raw.githubusercontent.com/Fisnetia/lumina/b4daa1cabc58b1d3a830bb4d058bc32d7ac833d0/css/root-colors.css",
+        "url": "https://raw.githubusercontent.com/Fisnetia/lumina/02023808a358c190ea9863071bbb51a9bdbebd67/css/root-colors.css",
         "sha256": "6828f164fd253c05727b6c6387455f9e05a3e86f613a31be95c786862c3d0459"
       },
       "extracted": 59
@@ -452,21 +442,97 @@
       "kind": "theme",
       "name": "Classic VGUI",
       "repository": "MattFor/steam-classic-vgui",
-      "revision": "5c5a7f5904bab06b3e7f0ca86caa1dc3bb8eb688",
+      "revision": "4650061c6994ac95e4c3acd53e3fcb0447e2564b",
       "extraction": "official-skin-config",
       "source": "https://steambrew.app/api/v2",
-      "extracted": 13
+      "rootColorSource": {
+        "url": "https://raw.githubusercontent.com/MattFor/steam-classic-vgui/4650061c6994ac95e4c3acd53e3fcb0447e2564b/css/config/colors.css",
+        "sha256": "7237f1519e918ea06d981110a98dc7d16e8c26f2dc0d187f68ccbdb885c69c93"
+      },
+      "extracted": 34
+    },
+    {
+      "id": "theme-nonsonoAxel-Penumbra",
+      "kind": "theme",
+      "name": "Penumbra",
+      "repository": "nonsonoAxel/Penumbra",
+      "revision": "b729db488707367245590eb049a3762e627bf29a",
+      "extraction": "official-skin-config",
+      "source": "https://steambrew.app/api/v2",
+      "rootColorSource": {
+        "url": "https://raw.githubusercontent.com/nonsonoAxel/Penumbra/b729db488707367245590eb049a3762e627bf29a/css/root-colors.css",
+        "sha256": "07347056cc5ef0b6a1ca925f744852e6398dcedd4a5e40c54251255668f9500a"
+      },
+      "extracted": 25
+    },
+    {
+      "id": "theme-xaimesf-TheReal-Xbox360-Blades",
+      "kind": "theme",
+      "name": "The Real Xbox 360 Blades",
+      "repository": "xaimesf/TheReal-Xbox360-Blades",
+      "revision": "365e269500606bbea46afd100924c3118ba2bdb8",
+      "extraction": "official-skin-config",
+      "source": "https://steambrew.app/api/v2",
+      "extracted": 1
+    },
+    {
+      "id": "theme-yusufaf-catppuccin-millennium",
+      "kind": "theme",
+      "name": "Catppuccin",
+      "repository": "yusufaf/catppuccin-millennium",
+      "revision": "515b47c9c866661068abfef78a26fafed3697f41",
+      "extraction": "official-skin-config",
+      "source": "https://steambrew.app/api/v2",
+      "extracted": 36
+    },
+    {
+      "id": "theme-Yesanith-drifter",
+      "kind": "theme",
+      "name": "Drifter",
+      "repository": "Yesanith/drifter",
+      "revision": "9d4e8445f09952d99086d9383aaf792aaf9d4ada",
+      "extraction": "official-skin-config",
+      "source": "https://steambrew.app/api/v2",
+      "rootColorSource": {
+        "url": "https://raw.githubusercontent.com/Yesanith/drifter/9d4e8445f09952d99086d9383aaf792aaf9d4ada/css/colors.css",
+        "sha256": "4addca875bde4fd2f3f8fa145c5810983f18d866e30baa00944d6e49697c4a27"
+      },
+      "extracted": 49
+    },
+    {
+      "id": "theme-Bythron-Cristal",
+      "kind": "theme",
+      "name": "Cristal",
+      "repository": "Bythron/Cristal",
+      "revision": "6e0ab167f0718eaf0834bb10168ab6d33aa01a8c",
+      "extraction": "official-skin-config",
+      "source": "https://steambrew.app/api/v2",
+      "extracted": 10
+    },
+    {
+      "id": "plugin-diemonic1-Custom-buttons",
+      "kind": "plugin",
+      "name": "Custom Buttons",
+      "repository": "diemonic1/Custom-buttons",
+      "revision": "f43778f273e7385d7e11f605fe90f8ec55b4073f",
+      "extraction": "manifest-and-static-ui",
+      "archive": {
+        "url": "https://codeload.github.com/diemonic1/Custom-buttons/zip/f43778f273e7385d7e11f605fe90f8ec55b4073f",
+        "sha256": "fe714bca7a555441a8b2e15adf6518fca6d935d9fe7adce19a80083f4b4a6ef4",
+        "localeFiles": []
+      },
+      "extracted": 9
     },
     {
       "id": "plugin-SaiyajinK-Easy-Restart-Reload-for-Steam",
       "kind": "plugin",
       "name": "Easy Restart / Reload for Steam",
       "repository": "SaiyajinK/Easy-Restart-Reload-for-Steam",
-      "revision": "01f10fdaee913393d3c8379793cabc1953bc3c06",
+      "revision": "48a7554379548f4d4d75aebd742d372a9c538c1c",
       "extraction": "manifest-and-static-ui",
       "archive": {
-        "url": "https://codeload.github.com/SaiyajinK/Easy-Restart-Reload-for-Steam/zip/01f10fdaee913393d3c8379793cabc1953bc3c06",
-        "sha256": "d9561ab15035fe4f4de04a0303a150bff67b770ac8583fc33b05ee3d13a4c686",
+        "url": "https://codeload.github.com/SaiyajinK/Easy-Restart-Reload-for-Steam/zip/48a7554379548f4d4d75aebd742d372a9c538c1c",
+        "sha256": "8d65b9b63228539a835599b4c3fd62f1337b77e8c130fcf8b28e7fb9feee8039",
         "localeFiles": []
       },
       "extracted": 19
@@ -504,14 +570,14 @@
       "kind": "plugin",
       "name": "Achievement Groups",
       "repository": "BossSloth/SteamHunter-plugin",
-      "revision": "582147fb1c7f1e471d1b377d200aaaf4af239723",
+      "revision": "6b0e09d0d0e2fe808e5a135fe744ffde355553a2",
       "extraction": "manifest-and-static-ui",
       "archive": {
-        "url": "https://codeload.github.com/BossSloth/SteamHunter-plugin/zip/582147fb1c7f1e471d1b377d200aaaf4af239723",
-        "sha256": "1b755c6d77e8e307619319de4a7b0bf9afbd532da770b431bdeb3eb5b47279a3",
+        "url": "https://codeload.github.com/BossSloth/SteamHunter-plugin/zip/6b0e09d0d0e2fe808e5a135fe744ffde355553a2",
+        "sha256": "7a8d06605be09248d9daad90979e2e47b91a4146f0cfb834be6b1f65c1c81fb8",
         "localeFiles": []
       },
-      "extracted": 36
+      "extracted": 62
     },
     {
       "id": "plugin-AdamRaichu-aacla",
@@ -591,11 +657,11 @@
       "kind": "plugin",
       "name": "Dota 2 Stats",
       "repository": "BambooFury/Dota-Stats",
-      "revision": "586a34da0c0c8cce1883c6d97b3208ae2eb1037b",
+      "revision": "ab4965abb5df8ee7f31c81f7a62fd66fb4337a6a",
       "extraction": "manifest-and-static-ui",
       "archive": {
-        "url": "https://codeload.github.com/BambooFury/Dota-Stats/zip/586a34da0c0c8cce1883c6d97b3208ae2eb1037b",
-        "sha256": "cb3c9f9bb1c38f9ea1be105542ecac10100634c469116392edb66168a322b228",
+        "url": "https://codeload.github.com/BambooFury/Dota-Stats/zip/ab4965abb5df8ee7f31c81f7a62fd66fb4337a6a",
+        "sha256": "5abd1d1b2bc063a6143e090e10357550512a8dfaf1e8a772631d6929a0dbe3c7",
         "localeFiles": []
       },
       "extracted": 14
@@ -643,15 +709,40 @@
       "extracted": 2
     },
     {
+      "id": "plugin-BambooFury-Game-Theme-Song",
+      "kind": "plugin",
+      "name": "Game Theme Song",
+      "repository": "BambooFury/Game-Theme-Song",
+      "revision": "6256ec93dfc07aece4ef8b87ad9cc8fc575e1ce3",
+      "extraction": "manifest-and-static-ui",
+      "archive": {
+        "url": "https://codeload.github.com/BambooFury/Game-Theme-Song/zip/6256ec93dfc07aece4ef8b87ad9cc8fc575e1ce3",
+        "sha256": "2ef7f03115dcf5889dda56dcfeb1d234ca90b1fbd3102507b01142b464a774fe",
+        "localeFiles": [
+          "Game-Theme-Song-6256ec93dfc07aece4ef8b87ad9cc8fc575e1ce3/frontend/core/languages/french/french.json",
+          "Game-Theme-Song-6256ec93dfc07aece4ef8b87ad9cc8fc575e1ce3/frontend/core/languages/german/german.json",
+          "Game-Theme-Song-6256ec93dfc07aece4ef8b87ad9cc8fc575e1ce3/frontend/core/languages/italian/italian.json",
+          "Game-Theme-Song-6256ec93dfc07aece4ef8b87ad9cc8fc575e1ce3/frontend/core/languages/japanese/japanese.json",
+          "Game-Theme-Song-6256ec93dfc07aece4ef8b87ad9cc8fc575e1ce3/frontend/core/languages/latam/latam.json",
+          "Game-Theme-Song-6256ec93dfc07aece4ef8b87ad9cc8fc575e1ce3/frontend/core/languages/polish/polish.json",
+          "Game-Theme-Song-6256ec93dfc07aece4ef8b87ad9cc8fc575e1ce3/frontend/core/languages/russian/russian.json",
+          "Game-Theme-Song-6256ec93dfc07aece4ef8b87ad9cc8fc575e1ce3/frontend/core/languages/schinese/schinese.json",
+          "Game-Theme-Song-6256ec93dfc07aece4ef8b87ad9cc8fc575e1ce3/frontend/core/languages/spanish/spanish.json",
+          "Game-Theme-Song-6256ec93dfc07aece4ef8b87ad9cc8fc575e1ce3/frontend/core/languages/ukrainian/ukrainian.json"
+        ]
+      },
+      "extracted": 6
+    },
+    {
       "id": "plugin-BlythT-Gratitude-Millennium-Plugin",
       "kind": "plugin",
       "name": "Gratitude - Gifted Games Reminder",
       "repository": "BlythT/Gratitude-Millennium-Plugin",
-      "revision": "e68498469ed4261d75b94cc296c2c20896d19b88",
+      "revision": "7f610867157b9dcf45477fefcae87d87f0a0277f",
       "extraction": "manifest-and-static-ui",
       "archive": {
-        "url": "https://codeload.github.com/BlythT/Gratitude-Millennium-Plugin/zip/e68498469ed4261d75b94cc296c2c20896d19b88",
-        "sha256": "c93c2fe967d3024699d2eb7a9592893c8729256c28b0accd17c24ab7b6779824",
+        "url": "https://codeload.github.com/BlythT/Gratitude-Millennium-Plugin/zip/7f610867157b9dcf45477fefcae87d87f0a0277f",
+        "sha256": "42d11591c3ad0162e31a7dd81e17f95445202dc8bae6344009faaa95c08dc465",
         "localeFiles": []
       },
       "extracted": 3
@@ -996,8 +1087,8 @@
     }
   ],
   "counts": {
-    "themes": 40,
-    "plugins": 38,
-    "extracted": 2786
+    "themes": 44,
+    "plugins": 40,
+    "extracted": 3019
   }
 }

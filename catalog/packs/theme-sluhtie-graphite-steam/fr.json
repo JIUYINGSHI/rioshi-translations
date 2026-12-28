@@ -1,5 +1,6 @@
 {
   "Appearance": "Apparence",
+  "Compact": "Compacte",
   "Corners": "Coins",
   "Font": "Police",
   "Grid": "Grille",
@@ -8,6 +9,7 @@
   "Inter": "Inter",
   "Library": "Bibliothèque",
   "Navigation": "Navigation",
+  "Normal": "Normale",
   "Rounded": "Arrondi",
   "Sharp": "Pointu",
   "Steam": "Vapeur",

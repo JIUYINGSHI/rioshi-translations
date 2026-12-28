@@ -1,5 +1,6 @@
 {
   "Appearance": "外观",
+  "Compact": "紧凑型",
   "Corners": "角球",
   "Font": "字体",
   "Grid": "网格",
@@ -8,6 +9,7 @@
   "Inter": "Inter",
   "Library": "库",
   "Navigation": "导航",
+  "Normal": "正常",
   "Rounded": "圆形",
   "Sharp": "夏普",
   "Steam": "蒸汽",

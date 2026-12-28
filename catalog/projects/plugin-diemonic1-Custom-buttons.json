@@ -1,0 +1,25 @@
+{
+  "id": "plugin-diemonic1-Custom-buttons",
+  "kind": "plugin",
+  "name": "Custom Buttons",
+  "repository": "diemonic1/Custom-buttons",
+  "revision": "f43778f273e7385d7e11f605fe90f8ec55b4073f",
+  "texts": [
+    "A plugin for adding custom buttons that allow you to open URL directly from the Steam client",
+    "Custom Buttons",
+    "Diablo II\nInfamous: Second Son",
+    "drop down submenu of the game context menu",
+    "game context menu buttons",
+    "game page buttons",
+    "game properties buttons",
+    "store menu buttons",
+    "title bar buttons"
+  ],
+  "native": {},
+  "extraction": "manifest-and-static-ui",
+  "archive": {
+    "url": "https://codeload.github.com/diemonic1/Custom-buttons/zip/f43778f273e7385d7e11f605fe90f8ec55b4073f",
+    "sha256": "fe714bca7a555441a8b2e15adf6518fca6d935d9fe7adce19a80083f4b4a6ef4",
+    "localeFiles": []
+  }
+}

@@ -3,7 +3,7 @@
   "kind": "plugin",
   "name": "Dota 2 Stats",
   "repository": "BambooFury/Dota-Stats",
-  "revision": "586a34da0c0c8cce1883c6d97b3208ae2eb1037b",
+  "revision": "ab4965abb5df8ee7f31c81f7a62fd66fb4337a6a",
   "texts": [
     "Activity",
     "Could not load Dota 2 stats.",
@@ -23,8 +23,8 @@
   "native": {},
   "extraction": "manifest-and-static-ui",
   "archive": {
-    "url": "https://codeload.github.com/BambooFury/Dota-Stats/zip/586a34da0c0c8cce1883c6d97b3208ae2eb1037b",
-    "sha256": "cb3c9f9bb1c38f9ea1be105542ecac10100634c469116392edb66168a322b228",
+    "url": "https://codeload.github.com/BambooFury/Dota-Stats/zip/ab4965abb5df8ee7f31c81f7a62fd66fb4337a6a",
+    "sha256": "5abd1d1b2bc063a6143e090e10357550512a8dfaf1e8a772631d6929a0dbe3c7",
     "localeFiles": []
   }
 }

@@ -1,5 +1,6 @@
 {
   "Appearance": "Aussehen",
+  "Compact": "Kompakt",
   "Corners": "Ecken",
   "Font": "Schriftart",
   "Grid": "Gitter",
@@ -8,6 +9,7 @@
   "Inter": "Inter",
   "Library": "Bibliothek",
   "Navigation": "Navigation",
+  "Normal": "Normal",
   "Rounded": "Abgerundet",
   "Sharp": "Scharf",
   "Steam": "Dampf",

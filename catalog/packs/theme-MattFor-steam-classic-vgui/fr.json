@@ -1,4 +1,6 @@
 {
+  "Custom": "Personnalisé",
+  "Dark": "Sombre",
   "Disable Avatar Frames": "Désactiver les cadres d'avatar",
   "Disable Avatar Status Lines": "Désactiver les lignes d'état de l'avatar",
   "Disable Chat Tab PFPs": "Désactiver les PFP de l'onglet Chat",
@@ -9,6 +11,11 @@
   "Disable the logo that shows up on the downloads page for the currently downloading game": "Désactivez le logo qui apparaît sur la page de téléchargement du jeu en cours de téléchargement",
   "Disable the profile pictures in tabs for steam chat": "Désactivez les photos de profil dans les onglets du chat Steam",
   "Disable the yellow line and \"New Message\" text in chats": "Désactivez la ligne jaune et le texte « Nouveau message » dans les discussions",
+  "Grey": "Gris",
+  "Library": "Bibliothèque",
+  "Look": "Regardez",
   "false": "faux",
-  "true": "vrai"
+  "no": "non",
+  "true": "vrai",
+  "yes": "oui"
 }

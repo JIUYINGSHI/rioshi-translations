@@ -3,7 +3,7 @@
   "kind": "theme",
   "name": "steam-rice",
   "repository": "Plyxen/steam-rice",
-  "revision": "9cb5bd5e2b3c610446c0f836509c20ceea7668ae",
+  "revision": "999230a7162d7897c71326e93cff43f11add13c1",
   "texts": [
     "A dot that lights up under the mouse, instead of - [] x. The buttons keep their size and place.",
     "Alpine",
@@ -75,7 +75,7 @@
   "extraction": "official-skin-config",
   "source": "https://steambrew.app/api/v2",
   "rootColorSource": {
-    "url": "https://raw.githubusercontent.com/Plyxen/steam-rice/9cb5bd5e2b3c610446c0f836509c20ceea7668ae/colours.css",
+    "url": "https://raw.githubusercontent.com/Plyxen/steam-rice/999230a7162d7897c71326e93cff43f11add13c1/colours.css",
     "sha256": "ce163b13c9811eaa856dbe77c438c714668576bac17e800991fc78bf8fec37d9"
   }
 }

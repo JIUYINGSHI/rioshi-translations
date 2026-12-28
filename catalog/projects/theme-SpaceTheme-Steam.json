@@ -3,7 +3,7 @@
   "kind": "theme",
   "name": "SpaceTheme for Steam",
   "repository": "SpaceTheme/Steam",
-  "revision": "a4a32ec19c6597cb739cbf347bd33bf5451cb47a",
+  "revision": "bc5878c12d97bbf43103ff08f4c5b283ad128920",
   "texts": [
     "Add shelf button",
     "Always show download bar",
@@ -164,7 +164,7 @@
   "extraction": "official-skin-config",
   "source": "https://steambrew.app/api/v2",
   "rootColorSource": {
-    "url": "https://raw.githubusercontent.com/SpaceTheme/Steam/a4a32ec19c6597cb739cbf347bd33bf5451cb47a/src/css/root.css",
+    "url": "https://raw.githubusercontent.com/SpaceTheme/Steam/bc5878c12d97bbf43103ff08f4c5b283ad128920/src/css/root.css",
     "sha256": "1ca442b1fd8a329d66f2b62f00fba3f85cb21750dd3841a031e140681fe75291"
   }
 }

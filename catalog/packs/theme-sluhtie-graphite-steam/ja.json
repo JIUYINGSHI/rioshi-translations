@@ -1,5 +1,6 @@
 {
   "Appearance": "外観",
+  "Compact": "コンパクト",
   "Corners": "コーナー",
   "Font": "フォント",
   "Grid": "グリッド",
@@ -8,6 +9,7 @@
   "Inter": "Inter",
   "Library": "図書館",
   "Navigation": "ナビゲーション",
+  "Normal": "ノーマル",
   "Rounded": "丸い",
   "Sharp": "シャープ",
   "Steam": "蒸気",

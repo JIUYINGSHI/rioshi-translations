@@ -1,4 +1,6 @@
 {
+  "Custom": "カスタム",
+  "Dark": "暗い",
   "Disable Avatar Frames": "アバターフレームを無効にする",
   "Disable Avatar Status Lines": "アバターのステータスラインを無効にする",
   "Disable Chat Tab PFPs": "[チャット] タブの PFP を無効にする",
@@ -9,6 +11,11 @@
   "Disable the logo that shows up on the downloads page for the currently downloading game": "現在ダウンロードしているゲームのダウンロード ページに表示されるロゴを無効にする",
   "Disable the profile pictures in tabs for steam chat": "Steam チャットのタブでプロフィール写真を無効にする",
   "Disable the yellow line and \"New Message\" text in chats": "チャット内の黄色の線と「新しいメッセージ」テキストを無効にする",
+  "Grey": "グレー",
+  "Library": "図書館",
+  "Look": "見てください",
   "false": "偽",
-  "true": "本当の"
+  "no": "いいえ",
+  "true": "本当の",
+  "yes": "はい"
 }

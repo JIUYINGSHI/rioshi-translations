@@ -1,5 +1,6 @@
 {
   "Appearance": "Aparência",
+  "Compact": "Compacto",
   "Corners": "Cantos",
   "Font": "Fonte",
   "Grid": "Grade",
@@ -8,6 +9,7 @@
   "Inter": "Inter",
   "Library": "Biblioteca",
   "Navigation": "Navegação",
+  "Normal": "Normais",
   "Rounded": "Arredondado",
   "Sharp": "Afiado",
   "Steam": "Vapor",

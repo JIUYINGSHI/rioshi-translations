@@ -1,0 +1,13 @@
+{
+  "id": "theme-xaimesf-TheReal-Xbox360-Blades",
+  "kind": "theme",
+  "name": "The Real Xbox 360 Blades",
+  "repository": "xaimesf/TheReal-Xbox360-Blades",
+  "revision": "365e269500606bbea46afd100924c3118ba2bdb8",
+  "texts": [
+    "Turns Steam Big Picture into the Xbox 360 Blades dashboard: swipeable Marketplace, Home, Games, Media and System blades with their animations, sounds, Guide menu and message boxes."
+  ],
+  "native": {},
+  "extraction": "official-skin-config",
+  "source": "https://steambrew.app/api/v2"
+}

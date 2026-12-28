@@ -1,9 +1,7 @@
 {
-  "% on": "% an",
   "Achievement Groups": "Errungenschaftsgruppen",
   "An error occurred:": "Es ist ein Fehler aufgetreten:",
   "Cache duration": "Cache-Dauer",
-  "Cache was last updated on": "Der Cache wurde zuletzt am aktualisiert",
   "Clear Cache": "Cache leeren",
   "Clears the SteamHunters cache for this game.": "Löscht den SteamHunters-Cache für dieses Spiel.",
   "Click to show spoiler": "Klicken Sie, um den Spoiler anzuzeigen",
@@ -15,7 +13,6 @@
   "HLTB playercount data has temporarily been added to this plugin. This toggles if it will be displayed in the game details section. It has nothing to do with the achievements.": "HLTB-Spielerzahldaten wurden vorübergehend zu diesem Plugin hinzugefügt. Dies schaltet um, ob es im Abschnitt mit den Spieldetails angezeigt wird. Es hat nichts mit den Erfolgen zu tun.",
   "Hide hidden achievements": "Versteckte Errungenschaften ausblenden",
   "Hides the name and description of hidden achievements until clicked (like Steam's spoiler protection).": "Versteckt den Namen und die Beschreibung versteckter Erfolge, bis darauf geklickt wird (wie der Spoilerschutz von Steam).",
-  "How long achievement data is stored locally (in days) before being re-fetched from SteamHunters.": "Wie lange Erfolgsdaten lokal gespeichert werden (in Tagen), bevor sie erneut von SteamHunters abgerufen werden.",
   "Please try again later or create an issue on GitHub with your browser logs/console output attached.": "Bitte versuchen Sie es später erneut oder erstellen Sie ein Problem auf GitHub mit angehängten Browserprotokollen/Konsolenausgaben.",
   "Preferences": "Einstellungen",
   "Preview": "Vorschau",
@@ -32,6 +29,7 @@
   "This is a preview of how an achievement with everything will look with your current preferences.": "Dies ist eine Vorschau, wie ein Erfolg mit allem und Ihren aktuellen Präferenzen aussehen wird.",
   "This is a preview of how an achievement with everything will look with your current preferences. This achievement is hidden and has an extra long description that should wrap to multiple lines.": "Dies ist eine Vorschau, wie ein Erfolg mit allem und Ihren aktuellen Präferenzen aussehen wird. Dieser Erfolg ist ausgeblendet und verfügt über eine besonders lange Beschreibung, die mehrere Zeilen umfassen sollte.",
   "URL of a proxy server to use for API requests. For a list see": "URL eines Proxyservers, der für API-Anfragen verwendet werden soll. Eine Liste finden Sie unter",
+  "Unlocked": "Freigeschaltet",
   "Use this if achievement data seems outdated or incorrect.": "Verwenden Sie diese Option, wenn Leistungsdaten veraltet oder falsch erscheinen.",
   "achievements grouped by": "Erfolge gruppiert nach",
   "sorted by": "sortiert nach"

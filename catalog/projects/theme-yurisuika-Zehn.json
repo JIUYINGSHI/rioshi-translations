@@ -3,7 +3,7 @@
   "kind": "theme",
   "name": "Zehn",
   "repository": "yurisuika/Zehn",
-  "revision": "03395e9cf78a76b2a832e2ced351e2f7e2bb9e21",
+  "revision": "36abd354dc202b557ab02268ab8d3a8eb91f00d4",
   "texts": [
     "Adjust how much color is blended into the background.",
     "Adjust how much color is blended into the foreground.",
@@ -20,6 +20,7 @@
     "Bottom",
     "Bottom Left",
     "Bottom Right",
+    "Card Scaling",
     "Chat",
     "Choose the size of the navbar (the titlebar of the library window).",
     "Choose the size of window titlebars.",
@@ -36,6 +37,7 @@
     "Embed Size",
     "Fade",
     "Features",
+    "Fixed",
     "Flat",
     "Foreground Color Mix",
     "General",
@@ -54,6 +56,7 @@
     "Round",
     "Scale and Layout",
     "Scrollbar Style",
+    "Select how cards are sized and positioned in the library grid.\n\nAuto sizing may conflict with Steam's forced layout.",
     "Select how content is displayed on the library.",
     "Select the avatar shape.",
     "Select the color space used in blending.",
@@ -99,7 +102,7 @@
   "extraction": "official-skin-config",
   "source": "https://steambrew.app/api/v2",
   "rootColorSource": {
-    "url": "https://raw.githubusercontent.com/yurisuika/Zehn/03395e9cf78a76b2a832e2ced351e2f7e2bb9e21/option/colors.css",
+    "url": "https://raw.githubusercontent.com/yurisuika/Zehn/36abd354dc202b557ab02268ab8d3a8eb91f00d4/option/colors.css",
     "sha256": "f8aac85563d6127e11875289d5a2f7efae662eac4bd4ce6a1c529df0645fc105"
   }
 }

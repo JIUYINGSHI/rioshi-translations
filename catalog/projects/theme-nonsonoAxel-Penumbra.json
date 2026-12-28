@@ -1,0 +1,41 @@
+{
+  "id": "theme-nonsonoAxel-Penumbra",
+  "kind": "theme",
+  "name": "Penumbra",
+  "repository": "nonsonoAxel/Penumbra",
+  "revision": "b729db488707367245590eb049a3762e627bf29a",
+  "texts": [
+    "Applies a soft blur to the background trailer and hero artwork on Store game pages.",
+    "Automatically plays the muted background trailer on Store game pages.",
+    "Balanced",
+    "Bento 4 columns",
+    "Blurred",
+    "Community",
+    "Community Chip Performance",
+    "Community Hub Masonry",
+    "Cover only",
+    "Hero Background Blur (/app/)",
+    "Hidden",
+    "On",
+    "On · Icons only",
+    "On · Nav centered",
+    "Search bar position in the Store header matching the client URL bar and header layout. Managed from Aura Studio (Appearance -> URL in Header & Header). On: search aligns with the URL bar. Hidden: search sits on the right next to Wishlist. Nav centered: URL on the left, search stays on the right next to Wishlist.",
+    "Sharp",
+    "Steam grid",
+    "Steam redesigned in dark glass: a new library home, game pages, Store, profiles and friends, with an eclipse at startup.",
+    "Store",
+    "Store & Community",
+    "Trailer Autoplay (/app/)",
+    "URL in Header (Store)",
+    "Ultra Fast (no blur)",
+    "Ultra Fast mode also removes the remaining blurs (Hub header, scroll-to-top button) on Hub and Workshop for the lightest possible scrolling. Repeated chips already have no blur.",
+    "Uses the 4-column Bento grid on Community Hub pages."
+  ],
+  "native": {},
+  "extraction": "official-skin-config",
+  "source": "https://steambrew.app/api/v2",
+  "rootColorSource": {
+    "url": "https://raw.githubusercontent.com/nonsonoAxel/Penumbra/b729db488707367245590eb049a3762e627bf29a/css/root-colors.css",
+    "sha256": "07347056cc5ef0b6a1ca925f744852e6398dcedd4a5e40c54251255668f9500a"
+  }
+}

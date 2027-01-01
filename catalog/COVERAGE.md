@@ -16,7 +16,7 @@ Coverage counts refer to statically extracted display texts, not a claim that ev
 | [Proton Universal Prefix](https://github.com/BlafKing/steam-proton-universal) | plugin | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Gratitude - Gifted Games Reminder](https://github.com/BlythT/Gratitude-Millennium-Plugin) | plugin | 3 | 2 | 2 | 2 | 2 | 2 | 2 |
 | [Extendium](https://github.com/BossSloth/Extendium) | plugin | 67 | 67 | 67 | 67 | 67 | 67 | 67 |
-| [Achievement Groups](https://github.com/BossSloth/SteamHunter-plugin) | plugin | 62 | 34 | 34 | 34 | 34 | 34 | 34 |
+| [Achievement Groups](https://github.com/BossSloth/SteamHunter-plugin) | plugin | 62 | 56 | 34 | 34 | 34 | 34 | 34 |
 | [Game Renamer](https://github.com/Inceptofn/Steam-GameRenamer-Plugin) | plugin | 12 | 12 | 12 | 12 | 12 | 12 | 12 |
 | [CSWatch Plugin](https://github.com/Leon135/cswatch-plugin) | plugin | 2 | 2 | 2 | 2 | 2 | 2 | 2 |
 | [Easy Restart / Reload for Steam](https://github.com/SaiyajinK/Easy-Restart-Reload-for-Steam) | plugin | 19 | 19 | 19 | 19 | 19 | 19 | 19 |
@@ -42,7 +42,7 @@ Coverage counts refer to statically extracted display texts, not a claim that ev
 | [ProtonDB Status](https://github.com/nyakuoff/protondb-badge) | plugin | 3 | 3 | 3 | 3 | 3 | 3 | 3 |
 | [Microsoft Office 2007 Styled Theme plugin](https://github.com/ricewind012/aerothemesteam) | plugin | 18 | 18 | 18 | 18 | 18 | 18 | 18 |
 | [Browser History](https://github.com/ricewind012/steam-browser-history) | plugin | 3 | 3 | 3 | 3 | 3 | 3 | 3 |
-| [Change Window Params](https://github.com/ricewind012/steam-change-window-params) | plugin | 52 | 44 | 51 | 44 | 44 | 44 | 44 |
+| [Change Window Params](https://github.com/ricewind012/steam-change-window-params) | plugin | 52 | 52 | 51 | 44 | 44 | 44 | 44 |
 | [Player Count](https://github.com/swindlesmccoop/playercount-badge) | plugin | 3 | 3 | 3 | 3 | 3 | 3 | 3 |
 | [ProtonDB](https://github.com/unicxrn/protondb-millennium) | plugin | 18 | 18 | 18 | 18 | 18 | 18 | 18 |
 | [Valve Internal Enabler](https://github.com/veygax/valve-internal-enabler) | plugin | 2 | 2 | 2 | 2 | 2 | 2 | 2 |
@@ -97,7 +97,7 @@ Coverage counts refer to statically extracted display texts, not a claim that ev
 ## Per-language totals
 
 - en: 2664/2664, 0 missing; 0 machine draft entries.
-- zh-CN: 1732/2664, 932 missing; 1739 machine draft entries.
+- zh-CN: 1762/2664, 902 missing; 1739 machine draft entries.
 - es: 1739/2664, 925 missing; 1752 machine draft entries.
 - fr: 1732/2664, 932 missing; 1794 machine draft entries.
 - de: 1732/2664, 932 missing; 1793 machine draft entries.

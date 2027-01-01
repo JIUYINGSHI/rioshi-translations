@@ -320,7 +320,7 @@ const MILLENNIUM_IS_CLIENT_MODULE = true;
         name: "\u7B80\u4F53\u4E2D\u6587",
         full: true,
         path: "locales/zh-CN.json",
-        entries: 1919,
+        entries: 1949,
         status: "partial-catalog-coverage"
       },
       {
